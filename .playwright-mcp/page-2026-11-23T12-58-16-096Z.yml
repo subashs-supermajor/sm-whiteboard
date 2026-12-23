@@ -1,0 +1,64 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - button "Return to Home" [ref=e6] [cursor=pointer]
+          - navigation "Breadcrumb" [ref=e12]:
+            - button "Home" [ref=e13] [cursor=pointer]
+            - generic [ref=e14]: /
+            - button "Moodboard" [ref=e16] [cursor=pointer]
+        - button "Refer a friend, get more space" [ref=e22] [cursor=pointer]
+      - generic:
+        - heading "Moodboard" [level=1]
+      - generic [ref=e28]:
+        - button "Templates" [ref=e29] [cursor=pointer]
+        - button "Search (Cmd+K)" [ref=e34] [cursor=pointer]
+        - button "Notifications" [ref=e39] [cursor=pointer]
+        - button "Export" [ref=e46] [cursor=pointer]
+        - button "Import" [ref=e53] [cursor=pointer]
+        - button "Share" [ref=e58] [cursor=pointer]
+        - button "Help & Shortcuts" [ref=e66] [cursor=pointer]
+        - button "U" [ref=e71] [cursor=pointer]
+    - generic [ref=e72]:
+      - complementary [ref=e73]:
+        - generic [ref=e74]:
+          - button "Add note" [ref=e76]:
+            - generic [ref=e84]: Note
+          - button "Add link" [ref=e86]:
+            - generic [ref=e93]: Link
+          - button "Add to-do" [ref=e95]:
+            - generic [ref=e104]: To-do
+          - button "Connect cards with a line" [ref=e106]:
+            - generic [ref=e111]: Line
+          - button "Add a board" [ref=e113]:
+            - generic [ref=e120]: Board
+          - button "Add column" [ref=e122]:
+            - generic [ref=e128]: Column
+          - button "More tools" [ref=e130] [cursor=pointer]
+          - button "Add image" [ref=e137]
+          - button "Upload an image" [ref=e146]:
+            - generic [ref=e151]: Upload
+          - button "Add draw" [ref=e153]:
+            - generic [ref=e159]: Draw
+        - button "0 Trash" [ref=e162] [cursor=pointer]
+      - main [ref=e167]:
+        - generic [ref=e168]:
+          - generic [ref=e169]:
+            - button "Undo (Ctrl+Z)" [disabled] [ref=e170]
+            - button "Redo (Ctrl+Shift+Z)" [disabled] [ref=e174]
+            - button "Zoom Out" [ref=e179] [cursor=pointer]
+            - button "100%" [ref=e181] [cursor=pointer]
+            - button "Zoom In" [ref=e182] [cursor=pointer]
+            - button "Reset to origin (0, 0)" [ref=e185] [cursor=pointer]
+            - button "Reset to Demo Data" [ref=e190] [cursor=pointer]
+          - generic:
+            - generic:
+              - generic: Drag tool to create
+              - generic: •
+              - generic: Shift+drag to marquee select
+              - generic: •
+              - generic: Drag canvas to pan
+              - generic: •
+              - generic: Scroll to zoom
+  - alert [ref=e196]

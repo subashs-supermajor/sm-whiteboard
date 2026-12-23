@@ -1,0 +1,386 @@
+[    1281ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[    2944ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://hphrpknrpchlofwedhfl.supabase.co/rest/v1/user_notifications?select=id%2Ckind%2Cboard_id%2Cworkspace_id%2Cinvite_id%2Ctitle%2Cbody%2Ccreated_at%2Cread_at&order=created_at.desc&limit=30:1
+[   17456ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[   18003ms] [LOG] [Fast Refresh] done in 547ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[   65490ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[   66233ms] [LOG] [Fast Refresh] done in 744ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[   74006ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[   75563ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://hphrpknrpchlofwedhfl.supabase.co/rest/v1/user_notifications?select=id%2Ckind%2Cboard_id%2Cworkspace_id%2Cinvite_id%2Ctitle%2Cbody%2Ccreated_at%2Cread_at&order=created_at.desc&limit=30:1
+[   75701ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[   75988ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:120
+[   76420ms] [ERROR] Permissions policy violation: focus-without-user-activation is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:3671
+[  119025ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  119798ms] [LOG] [Fast Refresh] done in 774ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  135192ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[  136780ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://hphrpknrpchlofwedhfl.supabase.co/rest/v1/user_notifications?select=id%2Ckind%2Cboard_id%2Cworkspace_id%2Cinvite_id%2Ctitle%2Cbody%2Ccreated_at%2Cread_at&order=created_at.desc&limit=30:1
+[  186626ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  187169ms] [LOG] [Fast Refresh] done in 545ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  192601ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[  194176ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://hphrpknrpchlofwedhfl.supabase.co/rest/v1/user_notifications?select=id%2Ckind%2Cboard_id%2Cworkspace_id%2Cinvite_id%2Ctitle%2Cbody%2Ccreated_at%2Cread_at&order=created_at.desc&limit=30:1
+[  221169ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  221599ms] [LOG] [Fast Refresh] done in 430ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  227337ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[  228874ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://hphrpknrpchlofwedhfl.supabase.co/rest/v1/user_notifications?select=id%2Ckind%2Cboard_id%2Cworkspace_id%2Cinvite_id%2Ctitle%2Cbody%2Ccreated_at%2Cread_at&order=created_at.desc&limit=30:1
+[  259593ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[  260944ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://hphrpknrpchlofwedhfl.supabase.co/rest/v1/user_notifications?select=id%2Ckind%2Cboard_id%2Cworkspace_id%2Cinvite_id%2Ctitle%2Cbody%2Ccreated_at%2Cread_at&order=created_at.desc&limit=30:1
+[  260991ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[  260991ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[  261200ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:120
+[  261613ms] [ERROR] Permissions policy violation: focus-without-user-activation is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:3671
+[  298817ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  299427ms] [LOG] [Fast Refresh] done in 610ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  313912ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[  315436ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://hphrpknrpchlofwedhfl.supabase.co/rest/v1/user_notifications?select=id%2Ckind%2Cboard_id%2Cworkspace_id%2Cinvite_id%2Ctitle%2Cbody%2Ccreated_at%2Cread_at&order=created_at.desc&limit=30:1
+[  363819ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  364778ms] [LOG] [Fast Refresh] done in 959ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  371242ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[  373011ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://hphrpknrpchlofwedhfl.supabase.co/rest/v1/user_notifications?select=id%2Ckind%2Cboard_id%2Cworkspace_id%2Cinvite_id%2Ctitle%2Cbody%2Ccreated_at%2Cread_at&order=created_at.desc&limit=30:1
+[  472912ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  474183ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  474242ms] [LOG] [Fast Refresh] done in 59ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  474247ms] Error: cannot add `presence` callbacks for realtime:presence-board-4a36e65d-df3e-42e4-b78b-c22e803a6a74 after `subscribe()`.
+    at RealtimeChannel.on (webpack-internal:///(app-pages-browser)/./node_modules/@supabase/realtime-js/dist/module/RealtimeChannel.js:431:19)
+    at CollaboratorCursors.useEffect.join (webpack-internal:///(app-pages-browser)/./src/components/canvas/CollaboratorCursors.tsx:138:24)
+[  474976ms] [LOG] [Fast Refresh] done in 793ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  487420ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[  488952ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://hphrpknrpchlofwedhfl.supabase.co/rest/v1/user_notifications?select=id%2Ckind%2Cboard_id%2Cworkspace_id%2Cinvite_id%2Ctitle%2Cbody%2Ccreated_at%2Cread_at&order=created_at.desc&limit=30:1
+[ 1045859ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1048616ms] [LOG] [Fast Refresh] done in 2757ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1056029ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1057127ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1057267ms] [LOG] [Fast Refresh] done in 140ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1059320ms] [LOG] [Fast Refresh] done in 2193ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1085303ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1086572ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1086627ms] [LOG] [Fast Refresh] done in 55ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1088111ms] [LOG] [Fast Refresh] done in 1539ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1102126ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1102592ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1102648ms] [LOG] [Fast Refresh] done in 56ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1104065ms] [LOG] [Fast Refresh] done in 1472ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1143316ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1145170ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1145276ms] [LOG] [Fast Refresh] done in 105ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1147570ms] [LOG] [Fast Refresh] done in 2399ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1155953ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1156454ms] [LOG] [Fast Refresh] done in 501ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1176325ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1177025ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1177136ms] [LOG] [Fast Refresh] done in 110ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1178523ms] [LOG] [Fast Refresh] done in 1498ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1189520ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1190523ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1190621ms] [LOG] [Fast Refresh] done in 98ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1193997ms] [LOG] [Fast Refresh] done in 3473ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1202485ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1203373ms] [LOG] [Fast Refresh] done in 887ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1272614ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1273890ms] [ERROR] ./src/components/sharing/SharedBoardView.tsx
+Module parse failed: Identifier 'current' has already been declared (581:10)
+|     const { data } = phase;
+|     const atRoot = activeBoardId === data.board.rootBoardId;
+>     const current = boards[activeBoardId];
+|     return /*#__PURE__*/ _jsxDEV("div", {
+|         className: "flex flex-col w-screen h-screen overflow-hidden bg-milanote-canvas ".concat(data.options.showDownloadLinks ? '' : 'share-hide-downloads'),
+
+Import trace for requested module:
+./src/components/sharing/SharedBoardView.tsx
+./src/app/share/[kind]/[token]/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 1273922ms] [LOG] {file: Object} @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/next-devtools/index.js:1631
+[ 1274000ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1278107ms] [LOG] [Fast Refresh] done in 4106ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1631651ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1634090ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1634536ms] [LOG] [Fast Refresh] done in 447ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1637292ms] [LOG] [Fast Refresh] done in 3202ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1673063ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1673685ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1673756ms] [LOG] [Fast Refresh] done in 71ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1674615ms] [LOG] [Fast Refresh] done in 929ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1690215ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1691273ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1691336ms] [LOG] [Fast Refresh] done in 63ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1692199ms] [LOG] [Fast Refresh] done in 925ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1722910ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1723340ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1723606ms] [LOG] [Fast Refresh] done in 266ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1723819ms] [LOG] [Fast Refresh] done in 479ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1745723ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1746860ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1747181ms] [LOG] [Fast Refresh] done in 320ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1747485ms] [LOG] [Fast Refresh] done in 624ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2087765ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2089285ms] [LOG] [Fast Refresh] done in 1520ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2124222ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2130512ms] [LOG] [Fast Refresh] done in 6290ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2130531ms] Error: cannot add `presence` callbacks for realtime:presence-board-4a36e65d-df3e-42e4-b78b-c22e803a6a74 after `subscribe()`.
+    at RealtimeChannel.on (webpack-internal:///(app-pages-browser)/./node_modules/@supabase/realtime-js/dist/module/RealtimeChannel.js:431:19)
+    at CollaboratorCursors.useEffect.join (webpack-internal:///(app-pages-browser)/./src/components/canvas/CollaboratorCursors.tsx:138:24)
+[ 2132785ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2134291ms] [LOG] [Fast Refresh] done in 1506ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2157385ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2158732ms] [LOG] [Fast Refresh] done in 1347ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2204813ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2205947ms] [LOG] [Fast Refresh] done in 1134ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2277194ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2279491ms] [LOG] [Fast Refresh] done in 2297ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2301720ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2304634ms] [LOG] [Fast Refresh] done in 2913ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2309463ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2310617ms] [LOG] [Fast Refresh] done in 1155ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2319073ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2321765ms] [LOG] [Fast Refresh] done in 2693ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2385596ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2390516ms] [LOG] [Fast Refresh] done in 4921ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2404163ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2407845ms] [ERROR] ./src/lib/supabase/server.ts
+Error:   × You're importing a component that needs "next/headers". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+  │
+
+   ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\lib\supabase\server.ts:2:1]
+ 1 │ import { createServerClient } from '@supabase/ssr'
+ 2 │ import { cookies } from 'next/headers'
+   · ──────────────────────────────────────
+ 3 │ import { getSupabaseConfig } from './config'
+ 4 │ 
+ 5 │ /**
+   ╰────
+
+Import trace for requested module:
+./src/lib/supabase/server.ts
+./src/lib/admin/adminAuth.ts
+./src/app/workspaces/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 2407867ms] [LOG] {file: Object} @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/next-devtools/index.js:1631
+[ 2458636ms] [ERROR] ./src/lib/supabase/server.ts
+Error:   × You're importing a component that needs "next/headers". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+  │
+
+   ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\lib\supabase\server.ts:2:1]
+ 1 │ import { createServerClient } from '@supabase/ssr'
+ 2 │ import { cookies } from 'next/headers'
+   · ──────────────────────────────────────
+ 3 │ import { getSupabaseConfig } from './config'
+ 4 │ 
+ 5 │ /**
+   ╰────
+
+Import trace for requested module:
+./src/lib/supabase/server.ts
+./src/lib/admin/adminAuth.ts
+./src/app/workspaces/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 2459508ms] [ERROR] ./src/lib/supabase/server.ts
+Error:   × You're importing a component that needs "next/headers". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+  │
+
+   ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\lib\supabase\server.ts:2:1]
+ 1 │ import { createServerClient } from '@supabase/ssr'
+ 2 │ import { cookies } from 'next/headers'
+   · ──────────────────────────────────────
+ 3 │ import { getSupabaseConfig } from './config'
+ 4 │ 
+ 5 │ /**
+   ╰────
+
+Import trace for requested module:
+./src/lib/supabase/server.ts
+./src/lib/admin/adminAuth.ts
+./src/app/workspaces/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 2459853ms] [ERROR] ./src/lib/supabase/server.ts
+Error:   × You're importing a component that needs "next/headers". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+  │
+
+   ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\lib\supabase\server.ts:2:1]
+ 1 │ import { createServerClient } from '@supabase/ssr'
+ 2 │ import { cookies } from 'next/headers'
+   · ──────────────────────────────────────
+ 3 │ import { getSupabaseConfig } from './config'
+ 4 │ 
+ 5 │ /**
+   ╰────
+
+Import trace for requested module:
+./src/lib/supabase/server.ts
+./src/lib/admin/adminAuth.ts
+./src/app/workspaces/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 2493313ms] [ERROR] ./src/lib/supabase/server.ts
+Error:   × You're importing a component that needs "next/headers". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+  │
+
+   ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\lib\supabase\server.ts:2:1]
+ 1 │ import { createServerClient } from '@supabase/ssr'
+ 2 │ import { cookies } from 'next/headers'
+   · ──────────────────────────────────────
+ 3 │ import { getSupabaseConfig } from './config'
+ 4 │ 
+ 5 │ /**
+   ╰────
+
+Import trace for requested module:
+./src/lib/supabase/server.ts
+./src/lib/admin/adminAuth.ts
+./src/app/workspaces/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 2493314ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2493624ms] [ERROR] ./src/lib/supabase/server.ts
+Error:   × You're importing a component that needs "next/headers". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+  │
+
+   ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\lib\supabase\server.ts:2:1]
+ 1 │ import { createServerClient } from '@supabase/ssr'
+ 2 │ import { cookies } from 'next/headers'
+   · ──────────────────────────────────────
+ 3 │ import { getSupabaseConfig } from './config'
+ 4 │ 
+ 5 │ /**
+   ╰────
+
+Import trace for requested module:
+./src/lib/supabase/server.ts
+./src/lib/admin/adminAuth.ts
+./src/app/workspaces/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 2511651ms] [ERROR] ./src/lib/supabase/server.ts
+Error:   × You're importing a component that needs "next/headers". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+  │
+
+   ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\lib\supabase\server.ts:2:1]
+ 1 │ import { createServerClient } from '@supabase/ssr'
+ 2 │ import { cookies } from 'next/headers'
+   · ──────────────────────────────────────
+ 3 │ import { getSupabaseConfig } from './config'
+ 4 │ 
+ 5 │ /**
+   ╰────
+
+Import trace for requested module:
+./src/lib/supabase/server.ts
+./src/lib/admin/adminAuth.ts
+./src/app/workspaces/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 2511653ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2512590ms] [ERROR] ./src/lib/supabase/server.ts
+Error:   × You're importing a component that needs "next/headers". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+  │
+
+   ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\lib\supabase\server.ts:2:1]
+ 1 │ import { createServerClient } from '@supabase/ssr'
+ 2 │ import { cookies } from 'next/headers'
+   · ──────────────────────────────────────
+ 3 │ import { getSupabaseConfig } from './config'
+ 4 │ 
+ 5 │ /**
+   ╰────
+
+Import trace for requested module:
+./src/lib/supabase/server.ts
+./src/lib/admin/adminAuth.ts
+./src/app/workspaces/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 2530073ms] [ERROR] ./src/lib/supabase/server.ts
+Error:   × You're importing a component that needs "next/headers". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+  │
+
+   ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\lib\supabase\server.ts:2:1]
+ 1 │ import { createServerClient } from '@supabase/ssr'
+ 2 │ import { cookies } from 'next/headers'
+   · ──────────────────────────────────────
+ 3 │ import { getSupabaseConfig } from './config'
+ 4 │ 
+ 5 │ /**
+   ╰────
+
+Import trace for requested module:
+./src/lib/supabase/server.ts
+./src/lib/admin/adminAuth.ts
+./src/app/workspaces/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 2530074ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2530953ms] [ERROR] ./src/lib/supabase/server.ts
+Error:   × You're importing a component that needs "next/headers". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+  │
+
+   ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\lib\supabase\server.ts:2:1]
+ 1 │ import { createServerClient } from '@supabase/ssr'
+ 2 │ import { cookies } from 'next/headers'
+   · ──────────────────────────────────────
+ 3 │ import { getSupabaseConfig } from './config'
+ 4 │ 
+ 5 │ /**
+   ╰────
+
+Import trace for requested module:
+./src/lib/supabase/server.ts
+./src/lib/admin/adminAuth.ts
+./src/app/workspaces/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 2618315ms] [ERROR] ./src/lib/supabase/server.ts
+Error:   × You're importing a component that needs "next/headers". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+  │
+
+   ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\lib\supabase\server.ts:2:1]
+ 1 │ import { createServerClient } from '@supabase/ssr'
+ 2 │ import { cookies } from 'next/headers'
+   · ──────────────────────────────────────
+ 3 │ import { getSupabaseConfig } from './config'
+ 4 │ 
+ 5 │ /**
+   ╰────
+
+Import trace for requested module:
+./src/lib/supabase/server.ts
+./src/lib/admin/adminAuth.ts
+./src/app/workspaces/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 2619147ms] [ERROR] ./src/lib/supabase/server.ts
+Error:   × You're importing a component that needs "next/headers". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+  │
+
+   ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\lib\supabase\server.ts:2:1]
+ 1 │ import { createServerClient } from '@supabase/ssr'
+ 2 │ import { cookies } from 'next/headers'
+   · ──────────────────────────────────────
+ 3 │ import { getSupabaseConfig } from './config'
+ 4 │ 
+ 5 │ /**
+   ╰────
+
+Import trace for requested module:
+./src/lib/supabase/server.ts
+./src/lib/admin/adminAuth.ts
+./src/app/workspaces/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 2619471ms] [ERROR] ./src/lib/supabase/server.ts
+Error:   × You're importing a component that needs "next/headers". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+  │
+
+   ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\lib\supabase\server.ts:2:1]
+ 1 │ import { createServerClient } from '@supabase/ssr'
+ 2 │ import { cookies } from 'next/headers'
+   · ──────────────────────────────────────
+ 3 │ import { getSupabaseConfig } from './config'
+ 4 │ 
+ 5 │ /**
+   ╰────
+
+Import trace for requested module:
+./src/lib/supabase/server.ts
+./src/lib/admin/adminAuth.ts
+./src/app/workspaces/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 2626313ms] [ERROR] ./src/lib/supabase/server.ts
+Error:   × You're importing a component that needs "next/headers". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+  │
+
+   ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\lib\supabase\server.ts:2:1]
+ 1 │ import { createServerClient } from '@supabase/ssr'
+ 2 │ import { cookies } from 'next/headers'
+   · ──────────────────────────────────────
+ 3 │ import { getSupabaseConfig } from './config'
+ 4 │ 
+ 5 │ /**
+   ╰────
+
+Import trace for requested module:
+./src/lib/supabase/server.ts
+./src/lib/admin/adminAuth.ts
+./src/app/workspaces/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 2626857ms] [LOG] [Fast Refresh] done in 96783ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2627913ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2628422ms] [LOG] [Fast Refresh] done in 509ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2628465ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2629482ms] [LOG] [Fast Refresh] done in 1017ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 5334129ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 5335533ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 5335933ms] [LOG] [Fast Refresh] done in 400ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 5337131ms] [LOG] [Fast Refresh] done in 1598ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14

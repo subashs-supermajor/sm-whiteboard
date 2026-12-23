@@ -1,0 +1,61 @@
+- generic [active] [ref=f1e1]:
+  - alert [ref=f1e179]: Milanote Clone — Visual Workspace
+  - generic [ref=f1e252]:
+    - banner [ref=f1e253]:
+      - generic [ref=f1e255]:
+        - button "Return to Home" [ref=f1e256] [cursor=pointer]
+        - navigation "Breadcrumb" [ref=f1e262]:
+          - button "Home" [ref=f1e264] [cursor=pointer]
+        - button "Add or open Moodboard" [ref=f1e266] [cursor=pointer]
+      - generic [ref=f1e268]:
+        - button "Search (Cmd+K)" [ref=f1e269] [cursor=pointer]
+        - button "Notifications" [ref=f1e274] [cursor=pointer]
+        - button "Synced" [ref=f1e279]
+        - button "Export" [ref=f1e284] [cursor=pointer]
+        - button "Share" [ref=f1e291] [cursor=pointer]
+        - button "Help & Shortcuts" [ref=f1e299] [cursor=pointer]
+        - button "S" [ref=f1e304] [cursor=pointer]
+    - generic [ref=f1e305]:
+      - complementary [ref=f1e306]:
+        - generic [ref=f1e307]:
+          - button "Drag me" [ref=f1e309]:
+            - generic [ref=f1e317]: Note
+          - button "Drag me" [ref=f1e319]:
+            - generic [ref=f1e326]: Link
+          - button "Drag me" [ref=f1e328]:
+            - generic [ref=f1e337]: To-do
+          - button "Drag me" [ref=f1e339]:
+            - generic [ref=f1e344]: Line
+          - button "Drag me" [ref=f1e346]:
+            - generic [ref=f1e353]: Board
+          - button "Drag me" [ref=f1e355]:
+            - generic [ref=f1e361]: Column
+          - button "More tools" [ref=f1e363] [cursor=pointer]
+          - button "Drag to add image" [ref=f1e370]:
+            - generic [ref=f1e377]: Add image
+          - button "Upload files" [ref=f1e379]:
+            - generic [ref=f1e384]: Upload
+          - button "Draw mode" [ref=f1e386]:
+            - generic [ref=f1e392]: Draw
+        - button "0 Trash" [ref=f1e395] [cursor=pointer]
+      - main [ref=f1e400]:
+        - generic [ref=f1e401]:
+          - generic [ref=f1e402]:
+            - button "Undo (Ctrl+Z)" [disabled] [ref=f1e403]
+            - button "Redo (Ctrl+Shift+Z)" [disabled] [ref=f1e407]
+            - button "Zoom Out" [ref=f1e412] [cursor=pointer]
+            - button "100%" [ref=f1e414] [cursor=pointer]
+            - button "Zoom In" [ref=f1e415] [cursor=pointer]
+            - button "Reset to origin (0, 0)" [ref=f1e418] [cursor=pointer]
+            - button "Reset to Demo Data" [ref=f1e423] [cursor=pointer]
+          - generic:
+            - generic:
+              - generic: Drag tool to create
+              - generic: •
+              - generic: Shift+drag to marquee select
+              - generic: •
+              - generic: Drag canvas to pan
+              - generic: •
+              - generic: Scroll to zoom
+              - generic: •
+              - generic: Swipe or arrow keys to move

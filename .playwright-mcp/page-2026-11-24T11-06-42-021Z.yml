@@ -1,0 +1,30 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: M
+      - generic [ref=e6]: Milanote Admin
+    - generic [ref=e7]: Control Portal
+  - main [ref=e8]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - heading "Super Admin Portal" [level=1] [ref=e14]
+        - paragraph [ref=e15]: Restricted administrative access for Milanote Clone
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - generic [ref=e18]: Admin Email Address
+          - textbox "admin@supermajor.in" [ref=e23]
+        - generic [ref=e24]:
+          - generic [ref=e25]:
+            - generic [ref=e26]: Admin Password
+            - link "Forgot password?" [ref=e27] [cursor=pointer]:
+              - /url: /admin/forgot-password
+          - generic [ref=e28]:
+            - textbox "••••••••••••" [ref=e32]
+            - button [ref=e33] [cursor=pointer]
+        - generic [ref=e38] [cursor=pointer]:
+          - checkbox "Remember admin session" [checked] [ref=e39]
+          - generic [ref=e40]: Remember admin session
+        - button "Authenticate as Super Admin" [ref=e41] [cursor=pointer]
+      - link "← Return to Workspace Canvas" [ref=e46] [cursor=pointer]:
+        - /url: /
+  - contentinfo [ref=e47]: Super Major Milanote Clone • Administrative Access Only

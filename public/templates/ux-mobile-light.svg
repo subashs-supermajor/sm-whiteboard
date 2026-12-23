@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="100%" height="100%">
+  <rect width="400" height="480" rx="16" fill="#e6e8ee" />
+  <!-- Phone 1 (Light: Courses for everyone) -->
+  <g transform="translate(30, 20)">
+    <rect width="160" height="440" rx="20" fill="#ffffff" stroke="#d5d9e2" stroke-width="2" />
+    <rect x="60" y="10" width="40" height="4" rx="2" fill="#e2e8f0" />
+    
+    <!-- Title -->
+    <text x="80" y="52" text-anchor="middle" fill="#1e293b" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700">Courses for</text>
+    <text x="80" y="67" text-anchor="middle" fill="#1e293b" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700">everyone</text>
+    
+    <!-- Student illustration -->
+    <g transform="translate(45, 90)">
+      <!-- Desk -->
+      <rect x="0" y="60" width="70" height="4" rx="2" fill="#cbd5e1" />
+      <rect x="10" y="64" width="3" height="30" fill="#94a3b8" />
+      <rect x="58" y="64" width="3" height="30" fill="#94a3b8" />
+      <!-- Chair & Person -->
+      <circle cx="28" cy="20" r="7" fill="#f87171" />
+      <path d="M 18 35 Q 28 28, 38 35 L 34 60 L 22 60 Z" fill="#3b82f6" />
+      <!-- Lamp -->
+      <line x1="56" y1="60" x2="52" y2="35" stroke="#f59e0b" stroke-width="2" />
+      <path d="M 45 35 L 59 35 L 56 26 L 48 26 Z" fill="#f59e0b" />
+    </g>
+
+    <!-- Categories pills -->
+    <rect x="20" y="210" width="55" height="22" rx="11" fill="#eff6ff" />
+    <text x="47" y="224" text-anchor="middle" fill="#3b82f6" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="8" font-weight="600">Tech</text>
+    <rect x="85" y="210" width="55" height="22" rx="11" fill="#fdf2f8" />
+    <text x="112" y="224" text-anchor="middle" fill="#db2777" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="8" font-weight="600">Design</text>
+  </g>
+
+  <!-- Phone 2 (Light: Specials this season) -->
+  <g transform="translate(210, 20)">
+    <rect width="160" height="440" rx="20" fill="#ffffff" stroke="#d5d9e2" stroke-width="2" />
+    <rect x="60" y="10" width="40" height="4" rx="2" fill="#e2e8f0" />
+    
+    <!-- Title -->
+    <text x="80" y="52" text-anchor="middle" fill="#1e293b" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700">Specials this</text>
+    <text x="80" y="66" text-anchor="middle" fill="#1e293b" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700">season</text>
+
+    <!-- Card 1: Car Repair -->
+    <rect x="18" y="85" width="124" height="42" rx="8" fill="#fef3c7" stroke="#fde68a" stroke-width="1" />
+    <rect x="26" y="93" width="26" height="26" rx="6" fill="#f59e0b" />
+    <path d="M 39 100 L 41 102 L 36 107 L 34 105 Z" stroke="#ffffff" stroke-width="2" />
+    <text x="60" y="105" fill="#92400e" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9" font-weight="700">Car Repair</text>
+    <text x="60" y="117" fill="#b45309" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="7.5">12 tutorials</text>
+
+    <!-- Card 2: Technical Drawing -->
+    <rect x="18" y="135" width="124" height="42" rx="8" fill="#e0f2fe" stroke="#bae6fd" stroke-width="1" />
+    <rect x="26" y="143" width="26" height="26" rx="6" fill="#0284c7" />
+    <polygon points="39,150 43,158 35,158" fill="#ffffff" />
+    <text x="60" y="155" fill="#075985" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9" font-weight="700">Technical</text>
+    <text x="60" y="167" fill="#0369a1" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="7.5">Drawing &amp; CAD</text>
+
+    <!-- Card 3: Poster Design -->
+    <rect x="18" y="185" width="124" height="42" rx="8" fill="#fce7f3" stroke="#fbcfe8" stroke-width="1" />
+    <rect x="26" y="193" width="26" height="26" rx="6" fill="#ec4899" />
+    <circle cx="39" cy="206" r="5" fill="#ffffff" />
+    <text x="60" y="205" fill="#9d174d" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9" font-weight="700">Poster Design</text>
+    <text x="60" y="217" fill="#be185d" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="7.5">Masterclass</text>
+  </g>
+</svg>

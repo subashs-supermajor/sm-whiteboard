@@ -1,0 +1,293 @@
+- generic [ref=f2e1]:
+  - alert [ref=f2e12]: Super Major - Moodboard
+  - generic [ref=f2e13]:
+    - banner [ref=f2e14]:
+      - generic [ref=f2e16]:
+        - link "Super Major Super Major" [ref=f2e17] [cursor=pointer]:
+          - /url: /workspaces
+          - img "Super Major" [ref=f2e19]
+          - generic [ref=f2e20]: Super Major
+        - button "sasi's Workspace" [ref=f2e23] [cursor=pointer]
+        - navigation "Breadcrumb" [ref=f2e32]:
+          - button "Home" [ref=f2e34] [cursor=pointer]
+      - generic [ref=f2e36]:
+        - button "Search (Cmd+K)" [ref=f2e37] [cursor=pointer]
+        - button "5 unread" [ref=f2e42] [cursor=pointer]
+        - button "Synced" [ref=f2e312]
+        - button "Export" [ref=f2e56] [cursor=pointer]
+        - button "Share" [ref=f2e63] [cursor=pointer]
+        - button "Keyboard Shortcuts (?)" [ref=f2e71] [cursor=pointer]
+        - generic "Sasikumar (sasi@supermajor.in)" [ref=f2e76] [cursor=pointer]: S
+    - generic [ref=f2e77]:
+      - complementary [ref=f2e78]:
+        - button "Back to tools" [ref=f2e79] [cursor=pointer]
+        - generic [ref=f2e82]:
+          - button "Change Color" [ref=f2e83] [cursor=pointer]
+          - generic [ref=f2e85]: Color
+        - generic [ref=f2e86]:
+          - button "Labels" [ref=f2e87] [cursor=pointer]
+          - generic [ref=f2e92]: Labels
+        - generic [ref=f2e93]:
+          - button "Reactions" [ref=f2e94] [cursor=pointer]
+          - generic [ref=f2e99]: Reactions
+        - generic [ref=f2e100]:
+          - button "Comment (automatically pins to this card)" [ref=f2e101] [cursor=pointer]
+          - generic [ref=f2e105]: Comment
+        - button "More actions" [ref=f2e107] [cursor=pointer]
+      - main [ref=f2e113]:
+        - generic [ref=f2e114]:
+          - generic:
+            - generic [ref=f2e115]:
+              - generic "Drag to connect" [ref=f2e116]
+              - generic "Drag to connect" [ref=f2e117]
+              - generic "Drag to connect" [ref=f2e118]
+              - generic "Drag to connect" [ref=f2e119]
+              - generic [ref=f2e120]:
+                - generic [ref=f2e121]:
+                  - button "Collapse column" [ref=f2e123] [cursor=pointer]
+                  - generic [ref=f2e126]:
+                    - generic "Double-click to rename column" [ref=f2e127]: New Column
+                    - generic [ref=f2e128]: 2 cards
+                  - button "Add note to column" [ref=f2e130] [cursor=pointer]
+                - generic [ref=f2e132]:
+                  - generic [ref=f2e133]:
+                    - generic "Drag to reorder or drag out onto canvas" [ref=f2e134]
+                    - button "Move out of column onto canvas" [ref=f2e142] [cursor=pointer]
+                    - generic [ref=f2e147]:
+                      - generic [ref=f2e148]:
+                        - button "Bold (Ctrl+B)" [ref=f2e149] [cursor=pointer]
+                        - button "Italic (Ctrl+I)" [ref=f2e152] [cursor=pointer]
+                        - button "Strikethrough" [ref=f2e155] [cursor=pointer]
+                        - button "Heading 1" [ref=f2e160] [cursor=pointer]
+                        - button "Heading 2" [ref=f2e163] [cursor=pointer]
+                        - button "Bullet List" [ref=f2e167] [cursor=pointer]
+                        - button "Numbered List" [ref=f2e169] [cursor=pointer]
+                        - button "Font Size" [ref=f2e175] [cursor=pointer]
+                        - button "Card Color" [ref=f2e179] [cursor=pointer]
+                      - textbox [ref=f2e188]:
+                        - paragraph [ref=f2e189]: New note
+                  - generic [ref=f2e190]:
+                    - generic "Drag to reorder or drag out onto canvas" [ref=f2e191]
+                    - button "Move out of column onto canvas" [ref=f2e199] [cursor=pointer]
+                    - textbox [ref=f2e207]:
+                      - paragraph [ref=f2e208]: Just a plain sentence pasted
+            - generic [ref=f2e209]:
+              - generic "Drag to connect" [ref=f2e210]
+              - generic "Drag to connect" [ref=f2e211]
+              - generic "Drag to connect" [ref=f2e212]
+              - generic "Drag to connect" [ref=f2e213]
+              - generic [ref=f2e214]:
+                - generic [ref=f2e216]:
+                  - generic "Select the card, then click again to interact" [ref=f2e217]
+                  - iframe [ref=f2e218]:
+                    - generic:
+                      - generic "Showing viewer." [ref=f3e1]:
+                        - generic "Displaying dummy.pdf."
+                        - generic [ref=f3e2]:
+                          - generic [ref=f3e3]:
+                            - generic "Page 1 of 1" [ref=f3e4]:
+                              - generic [ref=f3e5]: Page
+                              - textbox "Page is 1" [ref=f3e7]: "1"
+                              - generic [ref=f3e8]: /
+                              - generic [ref=f3e9]: "1"
+                            - generic [ref=f3e10]:
+                              - button "Zoom out" [disabled] [ref=f3e11]
+                              - button "Fit to width" [ref=f3e13] [cursor=pointer]
+                              - button "Zoom in" [ref=f3e15] [cursor=pointer]
+                          - main [ref=f3e17]:
+                            - generic [ref=f3e18]:
+                              - textbox [aria-hidden] [ref=f3e19]
+                              - document [ref=f3e21]:
+                                - generic:
+                                  - generic:
+                                    - heading "Page 1 of 1" [level=2]
+                                    - paragraph: Dummy PDF file
+                              - generic [aria-hidden] [ref=f3e23]:
+                                - textbox [ref=f3e26]:
+                                  - /placeholder: Find in document
+                                - button [ref=f3e29] [cursor=pointer]
+                                - button [ref=f3e31] [cursor=pointer]
+                                - button [ref=f3e33] [cursor=pointer]
+                        - button "Pop-out" [ref=f3e37] [cursor=pointer]
+                      - generic [ref=f3e39]: Loading dummy.pdf. Page 1 Page 1 of 1
+                - generic [ref=f2e219]:
+                  - generic [aria-hidden] [ref=f2e220]: PDF
+                  - generic [ref=f2e222]:
+                    - generic "dummy.pdf" [ref=f2e223]
+                    - generic [ref=f2e224]: PDF document
+                  - generic [ref=f2e225]:
+                    - link "Open dummy.pdf" [ref=f2e226] [cursor=pointer]:
+                      - /url: https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf
+                    - link "Download dummy.pdf" [ref=f2e231] [cursor=pointer]:
+                      - /url: https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf
+            - generic [ref=f2e235]:
+              - generic "Drag to connect" [ref=f2e236]
+              - generic "Drag to connect" [ref=f2e237]
+              - generic "Drag to connect" [ref=f2e238]
+              - generic "Drag to connect" [ref=f2e239]
+              - generic [ref=f2e240]:
+                - generic [ref=f2e242]:
+                  - generic "Select the card, then click again to interact" [ref=f2e243]
+                  - iframe [ref=f2e244]:
+                    - generic [ref=f4e3]:
+                      - link [ref=f4e5] [cursor=pointer]:
+                        - /url: //support.google.com/docs/
+                        - img "Google logo" [ref=f4e6]
+                      - generic [ref=f4e7]:
+                        - paragraph [ref=f4e8]: Sorry, the file you have requested does not exist.
+                        - paragraph [ref=f4e9]: Make sure that you have the correct URL and that the file exists.
+                        - generic [ref=f4e10]:
+                          - paragraph [ref=f4e11]:
+                            - strong [ref=f4e12]: Get stuff done with Google Drive
+                          - paragraph [ref=f4e13]: Apps in Google Drive make it easy to create, store and share online documents, spreadsheets, presentations and more.
+                          - paragraph [ref=f4e14]:
+                            - text: Learn more at
+                            - link "drive.google.com/start/apps" [ref=f4e15] [cursor=pointer]:
+                              - /url: https://drive.google.com/start/apps
+                            - text: .
+                - generic [ref=f2e245]:
+                  - generic [aria-hidden] [ref=f2e246]: DOCX
+                  - generic [ref=f2e248]:
+                    - generic "Google Doc.docx" [ref=f2e249]
+                    - generic [ref=f2e250]: Word document
+                  - generic [ref=f2e251]:
+                    - link "Open Google Doc.docx" [ref=f2e252] [cursor=pointer]:
+                      - /url: https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/edit
+                    - link "Download Google Doc.docx" [ref=f2e257] [cursor=pointer]:
+                      - /url: https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/edit
+            - generic [ref=f2e261]:
+              - generic "Drag to connect" [ref=f2e262]
+              - generic "Drag to connect" [ref=f2e263]
+              - generic "Drag to connect" [ref=f2e264]
+              - generic "Drag to connect" [ref=f2e265]
+              - generic [ref=f2e266]:
+                - button "Select Moodboard (Double-click for templates)" [ref=f2e267] [cursor=pointer]:
+                  - generic [ref=f2e268]: M
+                - generic "Click to select, double-click to rename" [ref=f2e269] [cursor=pointer]: Moodboard
+                - generic [ref=f2e270]: 0 cards
+            - generic [ref=f2e271]:
+              - generic "Drag to connect" [ref=f2e272]
+              - generic "Drag to connect" [ref=f2e273]
+              - generic "Drag to connect" [ref=f2e274]
+              - generic "Drag to connect" [ref=f2e275]
+              - generic [ref=f2e276]:
+                - button "Select Havells (Double-click for templates)" [ref=f2e277] [cursor=pointer]:
+                  - generic [ref=f2e278]: H
+                - generic "Click to select, double-click to rename" [ref=f2e279] [cursor=pointer]: Havells
+                - generic [ref=f2e280]: 31 cards
+            - generic [ref=f2e281]:
+              - generic "Drag to connect" [ref=f2e282]
+              - generic "Drag to connect" [ref=f2e283]
+              - generic "Drag to connect" [ref=f2e284]
+              - generic "Drag to connect" [ref=f2e285]
+              - generic [ref=f2e286]:
+                - button "Select Whistle (Double-click for templates)" [ref=f2e287] [cursor=pointer]:
+                  - generic [ref=f2e288]: W
+                - generic "Click to select, double-click to rename" [ref=f2e289] [cursor=pointer]: Whistle
+                - generic [ref=f2e290]: 3 cards
+          - generic [ref=f2e291]:
+            - button "Undo (Ctrl+Z)" [ref=f2e292] [cursor=pointer]
+            - button "Redo (Ctrl+Shift+Z)" [disabled] [ref=f2e296]
+            - button "Zoom Out" [ref=f2e301] [cursor=pointer]
+            - button "100%" [ref=f2e303] [cursor=pointer]
+            - button "Zoom In" [ref=f2e304] [cursor=pointer]
+            - button "Reset to origin (0, 0)" [ref=f2e307] [cursor=pointer]
+          - generic:
+            - generic:
+              - generic: Drag tool to create
+              - generic: •
+              - generic: Shift+drag to marquee select
+              - generic: •
+              - generic: Drag canvas to pan
+              - generic: •
+              - generic: Scroll to zoom
+              - generic: •
+              - generic: Swipe or arrow keys to move
+  - dialog "Share Home" [ref=f2e316]:
+    - button "Close" [ref=f2e317] [cursor=pointer]
+    - generic [ref=f2e321]:
+      - heading "Add editors" [level=2] [ref=f2e322]
+      - paragraph [ref=f2e323]:
+        - text: Anyone you invite can edit this board with a free account.
+        - button "Learn more" [ref=f2e324] [cursor=pointer]
+      - generic [ref=f2e325]: Invite editors via email
+      - generic [ref=f2e326]:
+        - generic [ref=f2e327]:
+          - combobox "Invite editors via email" [expanded] [active] [ref=f2e328]: vignesh.g@supermajor.in,
+          - generic [ref=f2e329]:
+            - generic [ref=f2e330]: People with an account
+            - listbox [ref=f2e331]:
+              - option [selected] [ref=f2e388]:
+                - button "A Aaa aaa123@gmail.com" [ref=f2e389] [cursor=pointer]:
+                  - generic [ref=f2e390]: A
+                  - generic [ref=f2e391]:
+                    - generic [ref=f2e392]: Aaa
+                    - generic [ref=f2e393]: aaa123@gmail.com
+              - option [ref=f2e394]:
+                - button "Admin admin@supermajor.in" [ref=f2e395] [cursor=pointer]:
+                  - generic [ref=f2e396]:
+                    - generic [ref=f2e397]: Admin
+                    - generic [ref=f2e398]: admin@supermajor.in
+              - option [ref=f2e399]:
+                - button "F Feri Abishek feri.abishek@supermajor.in" [ref=f2e400] [cursor=pointer]:
+                  - generic [ref=f2e401]: F
+                  - generic [ref=f2e402]:
+                    - generic [ref=f2e403]: Feri Abishek
+                    - generic [ref=f2e404]: feri.abishek@supermajor.in
+              - option [ref=f2e405]:
+                - button "K kannan.jayapandi kannan.jayapandi@supermajor.in" [ref=f2e406] [cursor=pointer]:
+                  - generic [ref=f2e407]: K
+                  - generic [ref=f2e408]:
+                    - generic [ref=f2e409]: kannan.jayapandi
+                    - generic [ref=f2e410]: kannan.jayapandi@supermajor.in
+              - option [ref=f2e411]:
+                - button "S Subash subash.s@supermajor.in" [ref=f2e412] [cursor=pointer]:
+                  - generic [ref=f2e413]: S
+                  - generic [ref=f2e414]:
+                    - generic [ref=f2e415]: Subash
+                    - generic [ref=f2e416]: subash.s@supermajor.in
+              - option [ref=f2e417]:
+                - button "V Vicky gvads1234@gmail.com" [ref=f2e418] [cursor=pointer]:
+                  - generic [ref=f2e419]: V
+                  - generic [ref=f2e420]:
+                    - generic [ref=f2e421]: Vicky
+                    - generic [ref=f2e422]: gvads1234@gmail.com
+        - button "Send invite" [ref=f2e338] [cursor=pointer]
+      - generic [ref=f2e339]:
+        - generic [ref=f2e340]: Invite editors with a link
+        - switch "Invite editors with a link" [ref=f2e341] [cursor=pointer]
+      - generic [ref=f2e344]:
+        - textbox "Share link" [ref=f2e345]:
+          - /placeholder: http://localhost:3000/share/e/…
+        - button "Copy link" [disabled] [ref=f2e346]
+      - generic [ref=f2e347]:
+        - switch "Notify me when someone edits this board" [ref=f2e348] [cursor=pointer]
+        - generic [ref=f2e350]: Notify me when someone edits this board
+    - generic [ref=f2e351]:
+      - heading "Share a read-only link" [level=2] [ref=f2e352]
+      - paragraph [ref=f2e353]:
+        - text: Perfect for sharing with clients. No signup required to view.
+        - button "Preview the link" [ref=f2e354] [cursor=pointer]
+      - generic [ref=f2e355]:
+        - generic [ref=f2e356]: Enable read-only link
+        - switch "Enable read-only link" [ref=f2e357] [cursor=pointer]
+      - generic [ref=f2e360]:
+        - textbox "Share link" [ref=f2e361]:
+          - /placeholder: http://localhost:3000/share/v/…
+        - button "Copy link" [disabled] [ref=f2e362]
+      - generic [ref=f2e363]:
+        - generic [ref=f2e364]: Allow comments, reactions & drawing
+        - switch "Allow comments, reactions & drawing" [checked] [disabled] [ref=f2e365]
+      - generic [ref=f2e367]:
+        - generic [ref=f2e368]: Show download links on files
+        - switch "Show download links on files" [checked] [disabled] [ref=f2e369]
+      - generic [ref=f2e371]:
+        - generic [ref=f2e372]: Set a welcome message
+        - switch "Set a welcome message" [disabled] [ref=f2e373]
+      - generic [ref=f2e375]:
+        - generic [ref=f2e376]: Require a password
+        - switch "Require a password" [disabled] [ref=f2e377]
+      - generic [ref=f2e379]:
+        - generic [ref=f2e380]: Generate HTML embed code
+        - switch "Generate HTML embed code" [disabled] [ref=f2e381]
+      - generic [ref=f2e383]: 0 have viewed this link

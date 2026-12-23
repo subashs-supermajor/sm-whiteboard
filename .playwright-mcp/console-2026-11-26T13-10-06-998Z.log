@@ -1,0 +1,86 @@
+[   35102ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[   40465ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[   42226ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[   42226ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[   42515ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:120
+[   42977ms] [ERROR] Permissions policy violation: focus-without-user-activation is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:3671
+[  254367ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  266414ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  266698ms] [LOG] [Fast Refresh] done in 284ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  266715ms] Error: cannot add `presence` callbacks for realtime:presence-board-29577df7-b6a3-4010-a3b5-16edc3684ac2 after `subscribe()`.
+    at RealtimeChannel.on (webpack-internal:///(app-pages-browser)/./node_modules/@supabase/realtime-js/dist/module/RealtimeChannel.js:431:19)
+    at CollaboratorCursors.useEffect.join (webpack-internal:///(app-pages-browser)/./src/components/canvas/CollaboratorCursors.tsx:138:24)
+[  267114ms] [LOG] [Fast Refresh] done in 701ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  300616ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  302566ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  302678ms] [LOG] [Fast Refresh] done in 111ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  304591ms] [LOG] [Fast Refresh] done in 2024ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  304971ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[  304971ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[  305204ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:120
+[  305617ms] [ERROR] Permissions policy violation: focus-without-user-activation is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:3671
+[  318153ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  318905ms] [LOG] [Fast Refresh] done in 752ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  334257ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  336463ms] [LOG] [Fast Refresh] done in 2205ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  351178ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  352328ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  352724ms] [LOG] [Fast Refresh] done in 395ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  353425ms] [LOG] [Fast Refresh] done in 1097ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  362706ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  363022ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  363053ms] [LOG] [Fast Refresh] done in 32ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  363751ms] [LOG] [Fast Refresh] done in 729ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  363765ms] Error: cannot add `presence` callbacks for realtime:presence-board-29577df7-b6a3-4010-a3b5-16edc3684ac2 after `subscribe()`.
+    at RealtimeChannel.on (webpack-internal:///(app-pages-browser)/./node_modules/@supabase/realtime-js/dist/module/RealtimeChannel.js:431:19)
+    at CollaboratorCursors.useEffect.join (webpack-internal:///(app-pages-browser)/./src/components/canvas/CollaboratorCursors.tsx:138:24)
+[  364097ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[  364097ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[  364313ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:120
+[  364642ms] [ERROR] Permissions policy violation: focus-without-user-activation is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:3671
+[  402446ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  404656ms] [LOG] [Fast Refresh] done in 2210ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  407598ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[  409772ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[  409914ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:120
+[  410244ms] [ERROR] Permissions policy violation: focus-without-user-activation is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:3671
+[  444231ms] TypeError: Cannot read properties of undefined (reading 'type')
+    at eval (webpack-internal:///(app-pages-browser)/./src/store/canvasStore.ts:712:28)
+    at Array.forEach (<anonymous>)
+    at eval (webpack-internal:///(app-pages-browser)/./src/store/canvasStore.ts:706:46)
+    at Array.forEach (<anonymous>)
+    at Object.deleteSelectedElements (webpack-internal:///(app-pages-browser)/./src/store/canvasStore.ts:701:32)
+    at Canvas.useEffect.onCopy (webpack-internal:///(app-pages-browser)/./src/components/canvas/Canvas.tsx:927:31)
+    at Canvas.useEffect.cut (webpack-internal:///(app-pages-browser)/./src/components/canvas/Canvas.tsx:938:46)
+[  458282ms] TypeError: Cannot read properties of undefined (reading 'type')
+    at eval (webpack-internal:///(app-pages-browser)/./src/store/canvasStore.ts:712:28)
+    at Array.forEach (<anonymous>)
+    at eval (webpack-internal:///(app-pages-browser)/./src/store/canvasStore.ts:706:46)
+    at Array.forEach (<anonymous>)
+    at Object.deleteSelectedElements (webpack-internal:///(app-pages-browser)/./src/store/canvasStore.ts:701:32)
+    at Canvas.useEffect.onCopy (webpack-internal:///(app-pages-browser)/./src/components/canvas/Canvas.tsx:927:31)
+    at Canvas.useEffect.cut (webpack-internal:///(app-pages-browser)/./src/components/canvas/Canvas.tsx:938:46)
+[  489929ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  498338ms] [LOG] [Fast Refresh] done in 8409ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  498343ms] Error: cannot add `presence` callbacks for realtime:presence-board-29577df7-b6a3-4010-a3b5-16edc3684ac2 after `subscribe()`.
+    at RealtimeChannel.on (webpack-internal:///(app-pages-browser)/./node_modules/@supabase/realtime-js/dist/module/RealtimeChannel.js:431:19)
+    at CollaboratorCursors.useEffect.join (webpack-internal:///(app-pages-browser)/./src/components/canvas/CollaboratorCursors.tsx:138:24)
+[  500073ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  501576ms] [LOG] [Fast Refresh] done in 1504ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  592468ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[  611279ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[  611279ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[  611552ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:120
+[  612003ms] [ERROR] Permissions policy violation: focus-without-user-activation is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:3671
+[  643603ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  646630ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  646733ms] [LOG] [Fast Refresh] done in 102ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  650190ms] [LOG] [Fast Refresh] done in 3559ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  852483ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  857377ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  857645ms] [LOG] [Fast Refresh] done in 268ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  864303ms] [LOG] [Fast Refresh] done in 6926ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  878759ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  879220ms] [LOG] [Fast Refresh] done in 460ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  942350ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  947502ms] [LOG] [Fast Refresh] done in 5152ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14

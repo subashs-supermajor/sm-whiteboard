@@ -1,0 +1,157 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - complementary [ref=f3e4]:
+      - link "M Milanote Admin Control Center" [ref=f3e6] [cursor=pointer]:
+        - /url: /admin/dashboard
+        - generic [ref=f3e7]: M
+        - generic [ref=f3e8]:
+          - generic [ref=f3e9]:
+            - generic [ref=f3e10]: Milanote
+            - generic [ref=f3e11]: Admin
+          - generic [ref=f3e12]: Control Center
+      - navigation [ref=f3e13]:
+        - generic [ref=f3e14]: Management
+        - link "Dashboard" [ref=f3e15] [cursor=pointer]:
+          - /url: /admin/dashboard
+        - link "Users" [ref=f3e22] [cursor=pointer]:
+          - /url: /admin/users
+        - link "Workspaces" [ref=f3e29] [cursor=pointer]:
+          - /url: /admin/workspaces
+        - link "Boards" [ref=f3e33] [cursor=pointer]:
+          - /url: /admin/boards
+        - link "Assets & Storage" [ref=f3e39] [cursor=pointer]:
+          - /url: /admin/assets
+        - link "Audit Activity" [ref=f3e46] [cursor=pointer]:
+          - /url: /admin/activity
+        - link "Roles & Access" [ref=f3e50] [cursor=pointer]:
+          - /url: /admin/roles
+        - link "App Settings" [ref=f3e55] [cursor=pointer]:
+          - /url: /admin/settings
+        - link "Admin Profile" [ref=f3e60] [cursor=pointer]:
+          - /url: /admin/profile
+      - generic [ref=f3e66]:
+        - link "Open Canvas App" [ref=f3e67] [cursor=pointer]:
+          - /url: /
+        - button "Sign Out Admin" [ref=f3e77] [cursor=pointer]
+    - generic [ref=f3e82]:
+      - banner [ref=f3e83]:
+        - generic [ref=f3e85]:
+          - generic [ref=f3e86]: Admin
+          - generic [ref=f3e87]: /
+          - heading "Activity" [level=1] [ref=f3e88]
+        - generic [ref=f3e89]:
+          - generic [ref=f3e90]: System Healthy
+          - generic [ref=f3e93]:
+            - generic [ref=f3e94]: SA
+            - generic [ref=f3e95]:
+              - generic [ref=f3e96]: sasi@supermajor.in
+              - generic [ref=f3e97]: Super Administrator
+      - main [ref=f3e98]:
+        - generic [ref=f3e99]:
+          - generic [ref=f3e100]:
+            - generic [ref=f3e101]:
+              - heading "Audit Trail & Activity" [level=1] [ref=f3e102]
+              - paragraph [ref=f3e105]: What every user does in the app, plus administrative and security actions. Records cannot be edited or deleted.
+            - generic [ref=f3e106]:
+              - button "JSON" [ref=f3e107] [cursor=pointer]
+              - button "CSV" [ref=f3e111] [cursor=pointer]
+              - button "Refresh" [ref=f3e115] [cursor=pointer]
+          - generic [ref=f3e122]:
+            - textbox "Search by action, actor, target ID, or keyword in details..." [ref=f3e127]
+            - generic [ref=f3e128]:
+              - combobox "Activity source" [ref=f3e129]:
+                - option "All activity" [selected]
+                - option "User activity"
+                - option "Admin actions"
+              - combobox [ref=f3e130]:
+                - option "All Actions" [selected]
+                - option "signed_in"
+                - option "board_created"
+                - option "board_renamed"
+                - option "board_deleted"
+                - option "board_duplicated"
+                - option "template_applied"
+                - option "card_added"
+                - option "card_deleted"
+                - option "board_imported"
+                - option "workspace_imported"
+                - option "board_exported"
+                - option "workspace_exported"
+                - option "super_admin_initialized"
+                - option "user_suspended"
+                - option "user_reactivated"
+                - option "user_role_updated"
+                - option "user_deleted"
+                - option "workspace_updated"
+                - option "workspace_deleted"
+                - option "board_updated"
+                - option "board_deleted"
+                - option "asset_deleted"
+                - option "app_settings_updated"
+                - option "admin_password_changed"
+              - combobox [ref=f3e131]:
+                - option "All Targets" [selected]
+                - option "User"
+                - option "Workspace"
+                - option "Board"
+                - option "Asset"
+                - option "App Settings"
+                - option "Auth"
+              - combobox [ref=f3e132]:
+                - option "50 logs"
+                - option "100 logs" [selected]
+                - option "250 logs"
+                - option "500 logs"
+          - table [ref=f3e141]:
+            - rowgroup [ref=f3e142]:
+              - row [ref=f3e143]:
+                - columnheader "Timestamp" [ref=f3e144]
+                - columnheader "Action" [ref=f3e145]
+                - columnheader "Actor" [ref=f3e146]
+                - columnheader "Target" [ref=f3e147]
+                - columnheader "IP Address" [ref=f3e148]
+                - columnheader "Details" [ref=f3e149]
+            - rowgroup [ref=f3e150]:
+              - row [ref=f3e151]:
+                - cell "11/24/2026, 5:05:26 PM" [ref=f3e152]
+                - cell "signed_in" [ref=f3e158]
+                - cell "User sasi@supermajor.in" [ref=f3e160]:
+                  - generic [ref=f3e161]:
+                    - generic [ref=f3e162]: User
+                    - generic "6c5bdbdf-da2b-41c2-806b-36fd18c51aef" [ref=f3e163]: sasi@supermajor.in
+                - 'cell "user #6c5bdbdf" [ref=f3e164]':
+                  - generic [ref=f3e165]:
+                    - generic [ref=f3e169]: user
+                    - generic [ref=f3e170]: "#6c5bdbdf"
+                - cell "—" [ref=f3e171]
+                - cell [ref=f3e172]:
+                  - button "Payload" [ref=f3e173] [cursor=pointer]
+              - row [ref=f3e177]:
+                - cell "11/24/2026, 5:04:09 PM" [ref=f3e178]
+                - cell "signed_in" [ref=f3e184]
+                - cell "User admin@supermajor.in" [ref=f3e186]:
+                  - generic [ref=f3e187]:
+                    - generic [ref=f3e188]: User
+                    - generic "4f067284-c3da-449f-a132-b8db46e14ad4" [ref=f3e189]: admin@supermajor.in
+                - 'cell "user #4f067284" [ref=f3e190]':
+                  - generic [ref=f3e191]:
+                    - generic [ref=f3e195]: user
+                    - generic [ref=f3e196]: "#4f067284"
+                - cell "—" [ref=f3e197]
+                - cell [ref=f3e198]:
+                  - button "Payload" [ref=f3e199] [cursor=pointer]
+              - row [ref=f3e203]:
+                - cell "11/20/2026, 2:18:38 PM" [ref=f3e204]
+                - cell "super_admin_account_created" [ref=f3e210]
+                - cell "Admin admin@supermajor.in" [ref=f3e212]:
+                  - generic [ref=f3e213]:
+                    - generic [ref=f3e214]: Admin
+                    - generic "4f067284-c3da-449f-a132-b8db46e14ad4" [ref=f3e215]: admin@supermajor.in
+                - 'cell "user #4f067284" [ref=f3e216]':
+                  - generic [ref=f3e217]:
+                    - generic [ref=f3e221]: user
+                    - generic [ref=f3e222]: "#4f067284"
+                - cell "—" [ref=f3e223]
+                - cell [ref=f3e224]:
+                  - button "Payload" [ref=f3e225] [cursor=pointer]
+  - alert [ref=f3e139]

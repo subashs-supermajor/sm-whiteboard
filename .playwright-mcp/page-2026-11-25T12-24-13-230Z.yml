@@ -1,0 +1,16 @@
+- generic [ref=f3e2]:
+  - main [ref=f3e3]:
+    - generic [ref=f3e4]:
+      - generic [ref=f3e5]:
+        - heading "Reset password" [level=1] [ref=f3e6]
+        - paragraph [ref=f3e7]: Enter your email and we'll send you a recovery link
+      - generic [ref=f3e8]:
+        - generic [ref=f3e9]:
+          - generic [ref=f3e10]: Email address
+          - textbox "name@company.com" [active] [ref=f3e15]
+        - button "Send Recovery Link" [ref=f3e16] [cursor=pointer]
+      - generic [ref=f3e20]:
+        - text: Remember your password?
+        - link "Back to Login" [ref=f3e21] [cursor=pointer]:
+          - /url: /login
+  - contentinfo [ref=f3e22]: Visual Workspace Clone • Phase 2.11 Cloud Authentication

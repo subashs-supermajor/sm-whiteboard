@@ -1,0 +1,93 @@
+- generic [ref=f2e2]:
+  - complementary [ref=f2e4]:
+    - link "M Milanote Admin Control Center" [ref=f2e6] [cursor=pointer]:
+      - /url: /admin/dashboard
+      - generic [ref=f2e7]: M
+      - generic [ref=f2e8]:
+        - generic [ref=f2e9]:
+          - generic [ref=f2e10]: Milanote
+          - generic [ref=f2e11]: Admin
+        - generic [ref=f2e12]: Control Center
+    - navigation [ref=f2e13]:
+      - generic [ref=f2e14]: Management
+      - link "Dashboard" [ref=f2e15] [cursor=pointer]:
+        - /url: /admin/dashboard
+      - link "Users" [ref=f2e22] [cursor=pointer]:
+        - /url: /admin/users
+      - link "Workspaces" [ref=f2e29] [cursor=pointer]:
+        - /url: /admin/workspaces
+      - link "Boards" [ref=f2e33] [cursor=pointer]:
+        - /url: /admin/boards
+      - link "Assets & Storage" [ref=f2e39] [cursor=pointer]:
+        - /url: /admin/assets
+      - link "Audit Activity" [ref=f2e46] [cursor=pointer]:
+        - /url: /admin/activity
+      - link "Roles & Access" [ref=f2e50] [cursor=pointer]:
+        - /url: /admin/roles
+      - link "App Settings" [ref=f2e55] [cursor=pointer]:
+        - /url: /admin/settings
+      - link "Admin Profile" [ref=f2e60] [cursor=pointer]:
+        - /url: /admin/profile
+    - generic [ref=f2e66]:
+      - link "Open Canvas App" [ref=f2e67] [cursor=pointer]:
+        - /url: /
+      - button "Sign Out Admin" [ref=f2e77] [cursor=pointer]
+  - generic [ref=f2e82]:
+    - banner [ref=f2e83]:
+      - generic [ref=f2e85]:
+        - generic [ref=f2e86]: Admin
+        - generic [ref=f2e87]: /
+        - heading "Dashboard" [level=1] [ref=f2e88]
+      - generic [ref=f2e89]:
+        - generic [ref=f2e90]: System Healthy
+        - generic [ref=f2e93]:
+          - generic [ref=f2e94]: SA
+          - generic [ref=f2e95]:
+            - generic [ref=f2e96]: admin@supermajor.in
+            - generic [ref=f2e97]: Super Administrator
+    - main [ref=f2e98]:
+      - generic [ref=f2e99]:
+        - generic [ref=f2e100]:
+          - generic [ref=f2e101]:
+            - generic [ref=f2e102]: Super Administrator Console
+            - heading "System Overview & Metrics" [level=1] [ref=f2e106]
+            - paragraph [ref=f2e107]: Real-time multi-tenant monitoring across all users, workspaces, and canvas boards.
+          - button "Refresh" [disabled] [ref=f2e109] [cursor=pointer]
+        - generic [ref=f2e116]:
+          - generic [ref=f2e117]:
+            - generic [ref=f2e118]: Total Users
+            - generic [ref=f2e125]: ...
+            - generic [ref=f2e126]: Registered accounts
+          - generic [ref=f2e127]:
+            - generic [ref=f2e128]: Active
+            - generic [ref=f2e134]: ...
+            - generic [ref=f2e135]: In good standing
+          - generic [ref=f2e136]:
+            - generic [ref=f2e137]: Suspended
+            - generic [ref=f2e144]: ...
+            - generic [ref=f2e145]: Access restricted
+          - generic [ref=f2e146]:
+            - generic [ref=f2e147]: Workspaces
+            - generic [ref=f2e151]: ...
+            - generic [ref=f2e152]: Organization spaces
+          - generic [ref=f2e153]:
+            - generic [ref=f2e154]: Total Boards
+            - generic [ref=f2e160]: ...
+            - generic [ref=f2e161]: Root & nested boards
+          - generic [ref=f2e162]:
+            - generic [ref=f2e163]: Cloud Files
+            - generic [ref=f2e170]: ...
+            - generic "0 B" [ref=f2e171]: 0 B used
+        - generic [ref=f2e172]:
+          - generic [ref=f2e173]:
+            - generic [ref=f2e174]:
+              - heading "Recent User Registrations" [level=2] [ref=f2e181]
+              - link "View All" [ref=f2e182] [cursor=pointer]:
+                - /url: /admin/users
+            - generic [ref=f2e187]: Loading user directory...
+          - generic [ref=f2e189]:
+            - generic [ref=f2e190]:
+              - heading "Recent Administrative Activity" [level=2] [ref=f2e194]
+              - link "View Audit Logs" [ref=f2e195] [cursor=pointer]:
+                - /url: /admin/activity
+            - generic [ref=f2e200]: Loading audit trail...

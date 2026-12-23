@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="100%" height="100%">
+  <rect width="400" height="480" rx="16" fill="#e6e8ee" />
+  <!-- Phone 1 (Dark) -->
+  <g transform="translate(30, 20)">
+    <rect width="160" height="440" rx="20" fill="#1b1c31" stroke="#2a2c47" stroke-width="3" />
+    <!-- Notch/Speaker -->
+    <rect x="60" y="10" width="40" height="4" rx="2" fill="#2e3152" />
+    
+    <!-- Night Sky Illustration -->
+    <path d="M 15 130 Q 30 110, 50 115 Q 80 95, 110 110 Q 135 105, 145 130 Z" fill="#2d3056" opacity="0.6" />
+    <path d="M 10 145 Q 40 125, 75 135 Q 115 120, 150 145 Z" fill="#272948" />
+    <!-- Moon -->
+    <circle cx="125" cy="55" r="9" fill="#fcd34d" />
+    <circle cx="122" cy="53" r="8" fill="#1b1c31" />
+    <!-- Clouds -->
+    <ellipse cx="45" cy="50" rx="18" ry="7" fill="#ffffff" opacity="0.15" />
+    <ellipse cx="60" cy="52" rx="12" ry="6" fill="#ffffff" opacity="0.15" />
+    
+    <!-- House & Tree -->
+    <!-- Tree -->
+    <ellipse cx="40" cy="115" rx="12" ry="16" fill="#38bdf8" opacity="0.8" />
+    <rect x="38" y="125" width="4" height="15" fill="#1e293b" />
+    <!-- House -->
+    <polygon points="90,85 65,105 115,105" fill="#f43f5e" />
+    <rect x="70" y="105" width="40" height="35" fill="#f8fafc" />
+    <rect x="83" y="122" width="14" height="18" fill="#0f172a" />
+    <rect x="98" y="88" width="6" height="12" fill="#991b1b" />
+    <rect x="75" y="110" width="8" height="8" rx="1" fill="#38bdf8" />
+
+    <!-- Text -->
+    <text x="80" y="195" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700">Home schooling</text>
+    <text x="80" y="215" text-anchor="middle" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="8">Learn from comfort of home</text>
+    
+    <!-- Input box -->
+    <rect x="20" y="240" width="120" height="26" rx="6" fill="#252744" stroke="#333659" stroke-width="1" />
+    <text x="30" y="257" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9">subash@supermajor.in</text>
+    
+    <!-- Button -->
+    <rect x="20" y="278" width="120" height="26" rx="6" fill="#ff5252" />
+    <text x="80" y="295" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="700">START</text>
+  </g>
+
+  <!-- Phone 2 (Dark screen 2) -->
+  <g transform="translate(210, 20)">
+    <rect width="160" height="440" rx="20" fill="#1b1c31" stroke="#2a2c47" stroke-width="3" />
+    <rect x="60" y="10" width="40" height="4" rx="2" fill="#2e3152" />
+
+    <!-- Search/Cards inside dark mobile screen -->
+    <rect x="18" y="40" width="124" height="26" rx="6" fill="#252744" />
+    <circle cx="32" cy="53" r="4" fill="#64748b" />
+    <line x1="35" y1="56" x2="39" y2="60" stroke="#64748b" stroke-width="1.5" />
+    <text x="46" y="56" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9">Search lessons...</text>
+
+    <!-- Card 1 -->
+    <rect x="18" y="80" width="124" height="65" rx="8" fill="#252744" />
+    <rect x="26" y="90" width="30" height="30" rx="6" fill="#38bdf8" opacity="0.3" />
+    <polygon points="41,98 35,108 47,108" fill="#38bdf8" />
+    <text x="64" y="102" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="600">Physics 101</text>
+    <text x="64" y="115" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="8">8 modules left</text>
+    <rect x="26" y="130" width="108" height="4" rx="2" fill="#1e2038" />
+    <rect x="26" y="130" width="65" height="4" rx="2" fill="#38bdf8" />
+
+    <!-- Card 2 -->
+    <rect x="18" y="155" width="124" height="65" rx="8" fill="#252744" />
+    <rect x="26" y="165" width="30" height="30" rx="6" fill="#ec4899" opacity="0.3" />
+    <circle cx="41" cy="180" r="7" fill="#ec4899" />
+    <text x="64" y="177" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="600">UI/UX Design</text>
+    <text x="64" y="190" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="8">14 projects</text>
+    <rect x="26" y="205" width="108" height="4" rx="2" fill="#1e2038" />
+    <rect x="26" y="205" width="90" height="4" rx="2" fill="#ec4899" />
+  </g>
+</svg>

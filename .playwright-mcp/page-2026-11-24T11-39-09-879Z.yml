@@ -1,0 +1,124 @@
+- generic [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - complementary [ref=f4e4]:
+      - link "M Milanote Admin Control Center" [ref=f4e6] [cursor=pointer]:
+        - /url: /admin/dashboard
+        - generic [ref=f4e7]: M
+        - generic [ref=f4e8]:
+          - generic [ref=f4e9]:
+            - generic [ref=f4e10]: Milanote
+            - generic [ref=f4e11]: Admin
+          - generic [ref=f4e12]: Control Center
+      - navigation [ref=f4e13]:
+        - generic [ref=f4e14]: Management
+        - link "Dashboard" [ref=f4e15] [cursor=pointer]:
+          - /url: /admin/dashboard
+        - link "Users" [ref=f4e22] [cursor=pointer]:
+          - /url: /admin/users
+        - link "Workspaces" [ref=f4e29] [cursor=pointer]:
+          - /url: /admin/workspaces
+        - link "Boards" [ref=f4e33] [cursor=pointer]:
+          - /url: /admin/boards
+        - link "Assets & Storage" [ref=f4e39] [cursor=pointer]:
+          - /url: /admin/assets
+        - link "Audit Activity" [ref=f4e46] [cursor=pointer]:
+          - /url: /admin/activity
+        - link "Roles & Access" [ref=f4e50] [cursor=pointer]:
+          - /url: /admin/roles
+        - link "App Settings" [ref=f4e55] [cursor=pointer]:
+          - /url: /admin/settings
+        - link "Admin Profile" [ref=f4e60] [cursor=pointer]:
+          - /url: /admin/profile
+      - generic [ref=f4e66]:
+        - link "Open Canvas App" [ref=f4e67] [cursor=pointer]:
+          - /url: /
+        - button "Sign Out Admin" [ref=f4e77] [cursor=pointer]
+    - generic [ref=f4e82]:
+      - banner [ref=f4e83]:
+        - generic [ref=f4e85]:
+          - generic [ref=f4e86]: Admin
+          - generic [ref=f4e87]: /
+          - heading "Workspaces" [level=1] [ref=f4e88]
+        - generic [ref=f4e89]:
+          - generic [ref=f4e90]: System Healthy
+          - generic [ref=f4e93]:
+            - generic [ref=f4e94]: SA
+            - generic [ref=f4e95]:
+              - generic [ref=f4e96]: sasi@supermajor.in
+              - generic [ref=f4e97]: Super Administrator
+      - main [ref=f4e98]:
+        - generic [ref=f4e99]:
+          - generic [ref=f4e100]:
+            - generic [ref=f4e101]:
+              - heading "Workspace Management" [level=1] [ref=f4e102]
+              - paragraph [ref=f4e106]: Overview of all workspaces, team organizations, member allocations, and root permissions.
+            - button "Reload" [ref=f4e107] [cursor=pointer]
+          - textbox "Search workspaces by name, slug or owner email..." [ref=f4e119]
+          - table [ref=f4e122]:
+            - rowgroup [ref=f4e123]:
+              - row [ref=f4e124]:
+                - columnheader "Workspace Name & Slug" [ref=f4e125]
+                - columnheader "Owner" [ref=f4e126]
+                - columnheader "Members" [ref=f4e127]
+                - columnheader "Boards" [ref=f4e128]
+                - columnheader "Created" [ref=f4e129]
+                - columnheader "Actions" [ref=f4e130]
+            - rowgroup [ref=f4e131]:
+              - row [ref=f4e134]:
+                - cell "sasi's Workspace /sasi-workspace" [ref=f4e135]:
+                  - generic [ref=f4e141]:
+                    - generic [ref=f4e142]: sasi's Workspace
+                    - generic [ref=f4e143]: /sasi-workspace
+                - cell "Sasikumar sasi@supermajor.in" [ref=f4e144]:
+                  - generic [ref=f4e145]: Sasikumar
+                  - generic [ref=f4e146]: sasi@supermajor.in
+                - cell "1" [ref=f4e147]
+                - cell [ref=f4e155]:
+                  - link "0 boards" [ref=f4e156] [cursor=pointer]:
+                    - /url: /admin/boards?workspaceId=afe9b935-8ab0-4d2a-9ff6-a940fbfa85c1
+                - cell "Nov 24, 2026" [ref=f4e162]
+                - cell [ref=f4e163]:
+                  - generic [ref=f4e164]:
+                    - button "Edit Workspace" [ref=f4e165] [cursor=pointer]
+                    - button "Delete Workspace" [active] [ref=f4e168] [cursor=pointer]
+              - row [ref=f4e172]:
+                - cell "sasi's Workspace /sasi-workspace" [ref=f4e173]:
+                  - generic [ref=f4e179]:
+                    - generic [ref=f4e180]: sasi's Workspace
+                    - generic [ref=f4e181]: /sasi-workspace
+                - cell "Sasikumar sasi@supermajor.in" [ref=f4e182]:
+                  - generic [ref=f4e183]: Sasikumar
+                  - generic [ref=f4e184]: sasi@supermajor.in
+                - cell "1" [ref=f4e185]
+                - cell [ref=f4e193]:
+                  - link "1 boards" [ref=f4e194] [cursor=pointer]:
+                    - /url: /admin/boards?workspaceId=9ef9b585-0010-4de1-9ac2-95e5100b8d85
+                - cell "Nov 24, 2026" [ref=f4e200]
+                - cell [ref=f4e201]:
+                  - generic [ref=f4e202]:
+                    - button "Edit Workspace" [ref=f4e203] [cursor=pointer]
+                    - button "Delete Workspace" [ref=f4e206] [cursor=pointer]
+              - row [ref=f4e210]:
+                - cell "admin's Workspace /admin-workspace" [ref=f4e211]:
+                  - generic [ref=f4e217]:
+                    - generic [ref=f4e218]: admin's Workspace
+                    - generic [ref=f4e219]: /admin-workspace
+                - cell "Admin admin@supermajor.in" [ref=f4e220]:
+                  - generic [ref=f4e221]: Admin
+                  - generic [ref=f4e222]: admin@supermajor.in
+                - cell "1" [ref=f4e223]
+                - cell [ref=f4e231]:
+                  - link "1 boards" [ref=f4e232] [cursor=pointer]:
+                    - /url: /admin/boards?workspaceId=59a0ba18-48e5-4b70-8356-1c8dbd53d4fa
+                - cell "Nov 24, 2026" [ref=f4e238]
+                - cell [ref=f4e239]:
+                  - generic [ref=f4e240]:
+                    - button "Edit Workspace" [ref=f4e241] [cursor=pointer]
+                    - button "Delete Workspace" [ref=f4e244] [cursor=pointer]
+          - generic [ref=f4e250]:
+            - heading "Delete Workspace" [level=2] [ref=f4e255]
+            - paragraph [ref=f4e256]: Deleting this workspace will cascade-delete all boards, columns, and elements within it.
+            - generic [ref=f4e257]:
+              - button "Cancel" [ref=f4e258] [cursor=pointer]
+              - button "Delete Permanently" [ref=f4e259] [cursor=pointer]
+  - alert [ref=f4e248]

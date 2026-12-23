@@ -1,0 +1,640 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --canvas-bg: #ebedee;
+  --grid-size: 60px;
+  --grid-color: #d1d3d6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  user-select: none;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--canvas-bg);
+  color: #1b2536;
+  touch-action: manipulation;
+  overscroll-behavior: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Super Major Moodboard 60px dot grid pattern */
+.canvas-grid {
+  background-color: var(--canvas-bg);
+  background-image: radial-gradient(var(--grid-color) 1.5px, transparent 1.5px);
+  background-size: var(--grid-size) var(--grid-size);
+}
+
+/* Custom scrollbar for dropdowns/modals */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d3d6;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a3a7ae;
+}
+
+/* TipTap ProseMirror Base Styling */
+.ProseMirror {
+  outline: none;
+}
+
+.ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  color: #9ca3af;
+  pointer-events: none;
+  height: 0;
+}
+
+.ProseMirror ul {
+  list-style-type: disc;
+  padding-left: 1.25rem;
+  margin: 0.35rem 0;
+}
+
+.ProseMirror ol {
+  list-style-type: decimal;
+  padding-left: 1.25rem;
+  margin: 0.35rem 0;
+}
+
+.ProseMirror h1 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0.5rem 0 0.25rem 0;
+}
+
+.ProseMirror h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 0.4rem 0 0.2rem 0;
+}
+
+.ProseMirror p {
+  margin: 0.35rem 0;
+  line-height: 1.6;
+}
+
+/* Slightly tighter line spacing for cards inside columns across all templates */
+[data-column-drop-id] .ProseMirror p {
+  margin: 0.2rem 0;
+  line-height: 1.38;
+}
+
+[data-column-drop-id] .ProseMirror h1,
+[data-column-drop-id] .ProseMirror h2,
+[data-column-drop-id] .ProseMirror h3,
+[data-column-drop-id] .ProseMirror h4 {
+  line-height: 1.25;
+}
+
+[data-column-drop-id] .ProseMirror ul li,
+[data-column-drop-id] .ProseMirror ol li {
+  line-height: 1.42 !important;
+}
+
+.ProseMirror blockquote {
+  border-left: 2px solid #9ca3af;
+  padding-left: 0.5rem;
+  font-style: italic;
+  margin: 0.35rem 0;
+}
+
+/* ========================================================= */
+/* Milanote Document Editor: Editorial Typography & Spacing  */
+/* ========================================================= */
+.milanote-document-editor,
+.prose-doc {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  font-size: 15.5px !important;
+  line-height: 1.8 !important;
+  letter-spacing: 0.012em !important;
+  word-spacing: 0.04em !important;
+  color: #1e293b !important;
+}
+
+.milanote-document-editor p,
+.prose-doc p {
+  margin-top: 0 !important;
+  margin-bottom: 1.15rem !important;
+  line-height: 1.8 !important;
+  letter-spacing: 0.012em !important;
+  word-spacing: 0.04em !important;
+}
+
+.milanote-document-editor p:last-child,
+.prose-doc p:last-child {
+  margin-bottom: 0 !important;
+}
+
+/* Blank paragraph spacing (preserves user line gaps) */
+.milanote-document-editor p:empty,
+.prose-doc p:empty,
+.milanote-document-editor p:has(br:only-child),
+.prose-doc p:has(br:only-child) {
+  min-height: 1.6em !important;
+  margin-bottom: 0.75rem !important;
+}
+
+.milanote-document-editor h1,
+.prose-doc h1 {
+  font-size: 1.75rem !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  margin-top: 2rem !important;
+  margin-bottom: 0.85rem !important;
+  color: #0f172a !important;
+  letter-spacing: -0.02em !important;
+}
+
+.milanote-document-editor h2,
+.prose-doc h2 {
+  font-size: 1.35rem !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+  margin-top: 1.75rem !important;
+  margin-bottom: 0.75rem !important;
+  color: #1e293b !important;
+  letter-spacing: -0.015em !important;
+}
+
+.milanote-document-editor h3,
+.prose-doc h3 {
+  font-size: 1.15rem !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+  margin-top: 1.35rem !important;
+  margin-bottom: 0.5rem !important;
+  color: #334155 !important;
+  letter-spacing: -0.01em !important;
+}
+
+.milanote-document-editor ul,
+.prose-doc ul {
+  list-style-type: disc !important;
+  padding-left: 1.5rem !important;
+  margin-top: 0.5rem !important;
+  margin-bottom: 1.15rem !important;
+}
+
+.milanote-document-editor ol,
+.prose-doc ol {
+  list-style-type: decimal !important;
+  padding-left: 1.5rem !important;
+  margin-top: 0.5rem !important;
+  margin-bottom: 1.15rem !important;
+}
+
+.milanote-document-editor li,
+.prose-doc li {
+  margin-bottom: 0.45rem !important;
+  line-height: 1.75 !important;
+  letter-spacing: 0.01em !important;
+  word-spacing: 0.03em !important;
+}
+
+.milanote-document-editor li p,
+.prose-doc li p {
+  margin-bottom: 0.25rem !important;
+}
+
+.milanote-document-editor blockquote,
+.prose-doc blockquote {
+  border-left: 3.5px solid #94a3b8 !important;
+  padding-left: 1.15rem !important;
+  margin: 1.25rem 0 !important;
+  font-style: italic !important;
+  color: #475569 !important;
+  line-height: 1.75 !important;
+}
+
+.milanote-document-editor code,
+.prose-doc code {
+  background-color: #f1f5f9 !important;
+  padding: 0.2rem 0.4rem !important;
+  border-radius: 0.25rem !important;
+  font-size: 0.88em !important;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+  color: #0f172a !important;
+}
+
+.milanote-document-editor pre,
+.prose-doc pre {
+  background-color: #0f172a !important;
+  color: #f8fafc !important;
+  border-radius: 0.5rem !important;
+  padding: 0.85rem 1.15rem !important;
+  margin: 1.25rem 0 !important;
+  overflow-x: auto !important;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+  font-size: 0.88em !important;
+  line-height: 1.6 !important;
+}
+
+.milanote-document-editor pre code,
+.prose-doc pre code {
+  background-color: transparent !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  color: inherit !important;
+}
+
+/* ========================================================= */
+/* Milanote Note Card Editor: Enhanced Typography & Line Gap */
+/* ========================================================= */
+.milanote-note-editor p {
+  margin-top: 0 !important;
+  margin-bottom: 0.55rem !important;
+  line-height: 1.68 !important;
+  letter-spacing: 0.01em !important;
+  word-spacing: 0.025em !important;
+}
+
+.milanote-note-editor p:last-child {
+  margin-bottom: 0 !important;
+}
+
+.milanote-note-editor p:empty,
+.milanote-note-editor p:has(br:only-child) {
+  min-height: 1.4em !important;
+  margin-bottom: 0.4rem !important;
+}
+
+/* ========================================================= */
+/* Milanote Document & Note Table Styling                     */
+/* ========================================================= */
+.milanote-document-editor table,
+.prose-doc table,
+.milanote-note-editor table,
+.ProseMirror table {
+  border-collapse: collapse !important;
+  table-layout: auto !important;
+  width: 100% !important;
+  margin: 1.25rem 0 !important;
+  border-radius: 8px !important;
+  border: 1px solid #cbd5e1 !important;
+  overflow: hidden !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04) !important;
+}
+
+.milanote-document-editor th,
+.prose-doc th,
+.milanote-note-editor th,
+.ProseMirror th {
+  background-color: #f1f5f9 !important;
+  color: #0f172a !important;
+  font-weight: 700 !important;
+  font-size: 0.9em !important;
+  text-align: left !important;
+  padding: 0.65rem 0.85rem !important;
+  border: 1px solid #cbd5e1 !important;
+  letter-spacing: 0.01em !important;
+}
+
+.milanote-document-editor td,
+.prose-doc td,
+.milanote-note-editor td,
+.ProseMirror td {
+  border: 1px solid #e2e8f0 !important;
+  padding: 0.6rem 0.85rem !important;
+  vertical-align: top !important;
+  font-size: 0.92em !important;
+  line-height: 1.6 !important;
+  color: #334155 !important;
+  min-width: 75px !important;
+}
+
+.milanote-document-editor td p,
+.prose-doc td p,
+.milanote-note-editor td p,
+.ProseMirror td p {
+  margin: 0 !important;
+  line-height: 1.5 !important;
+}
+
+.milanote-document-editor th p,
+.prose-doc th p,
+.milanote-note-editor th p,
+.ProseMirror th p {
+  margin: 0 !important;
+  font-weight: 700 !important;
+}
+
+.milanote-document-editor tr:nth-child(even) td,
+.prose-doc tr:nth-child(even) td,
+.milanote-note-editor tr:nth-child(even) td,
+.ProseMirror tr:nth-child(even) td {
+  background-color: #f8fafc !important;
+}
+
+.milanote-document-editor tr:hover td,
+.prose-doc tr:hover td,
+.milanote-note-editor tr:hover td,
+.ProseMirror tr:hover td {
+  background-color: #f1f5f9 !important;
+}
+
+.milanote-document-editor .tableWrapper,
+.prose-doc .tableWrapper,
+.milanote-note-editor .tableWrapper,
+.ProseMirror .tableWrapper {
+  overflow-x: auto !important;
+  margin: 1.25rem 0 !important;
+}
+
+/* Document Card Preview on Canvas (Image d8e70910: Single-Page Responsive Preview) */
+.document-card-preview {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 9.5px;
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+  word-spacing: 0.02em;
+  overflow: hidden;
+}
+
+.document-card-preview h1,
+.document-card-preview h2 {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  color: #2b6cb0 !important;
+  margin-top: 0.35rem !important;
+  margin-bottom: 0.15rem !important;
+  line-height: 1.3 !important;
+}
+
+.document-card-preview h3,
+.document-card-preview h4 {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  font-size: 10.5px !important;
+  font-weight: 700 !important;
+  color: #2b6cb0 !important;
+  margin-top: 0.35rem !important;
+  margin-bottom: 0.12rem !important;
+  line-height: 1.3 !important;
+}
+
+.document-card-preview p {
+  margin-top: 0 !important;
+  margin-bottom: 0.25rem !important;
+  color: #2c3e50 !important;
+  line-height: 1.45 !important;
+  font-size: 9.5px !important;
+}
+
+.document-card-preview p:last-child {
+  margin-bottom: 0 !important;
+}
+
+.document-card-preview ul {
+  list-style-type: disc !important;
+  padding-left: 1.15rem !important;
+  margin-top: 0.2rem !important;
+  margin-bottom: 0.35rem !important;
+}
+
+.document-card-preview ol {
+  list-style-type: decimal !important;
+  padding-left: 1.15rem !important;
+  margin-top: 0.2rem !important;
+  margin-bottom: 0.35rem !important;
+}
+
+.document-card-preview li {
+  margin-bottom: 0.15rem !important;
+  line-height: 1.4 !important;
+  color: #374151 !important;
+}
+
+.document-card-preview pre {
+  background-color: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 4px !important;
+  padding: 0.3rem 0.5rem !important;
+  font-size: 8.5px !important;
+  margin: 0.3rem 0 !important;
+  overflow-x: auto !important;
+}
+
+.document-card-preview table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  font-size: 8.5px !important;
+  margin: 0.35rem 0 !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+.document-card-preview th {
+  background-color: #f1f5f9 !important;
+  border: 1px solid #cbd5e1 !important;
+  padding: 0.25rem 0.4rem !important;
+  font-weight: 700 !important;
+  text-align: left !important;
+}
+
+.document-card-preview td {
+  border: 1px solid #e2e8f0 !important;
+  padding: 0.2rem 0.4rem !important;
+}
+
+/* Responsive Card Elements (Inside and Outside) */
+[data-element-id] {
+  box-sizing: border-box;
+}
+
+.milanote-note-editor {
+  word-break: break-word !important;
+  overflow-wrap: break-word !important;
+  max-width: 100% !important;
+}
+
+.milanote-note-editor table,
+.prose-doc table {
+  max-width: 100% !important;
+}
+
+[data-column-child-id] {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* ---------------- Settings → Appearance ---------------- */
+/* Interface size: header, toolbars and settings windows scale together */
+:root {
+  --ui-scale: 1;
+}
+.ui-chrome {
+  zoom: var(--ui-scale);
+}
+/* Side toolbars fill the height below the header (100% already allows for zoom) */
+.ui-chrome-fill {
+  align-self: stretch;
+  height: 100%;
+}
+
+/* Headings in the Milanote (serif) font can be switched off */
+html.plain-headings .font-serif {
+  font-family: inherit !important;
+}
+
+/* Dark mode: the page is inverted; photos, videos and embeds keep their colours */
+html.theme-dark {
+  filter: invert(0.9) hue-rotate(180deg);
+  background-color: #ebedee;
+}
+html.theme-dark img,
+html.theme-dark video,
+html.theme-dark iframe,
+html.theme-dark [style*='url('],
+html.theme-dark .keep-colors {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+/* Shared board links with "Show download links on files" switched off */
+.share-hide-downloads [data-download-link] {
+  display: none !important;
+}
+
+/* Image editor: light sweeping across the picture while its background is found */
+@keyframes bgscan {
+  0% {
+    left: -35%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+/* While a card is dragged, embedded players must not catch the mouse */
+body.card-dragging iframe,
+body.card-dragging video {
+  pointer-events: none;
+}
+
+/* AI assistant replies */
+.ai-reply p { margin: 0 0 0.5em; line-height: 1.5; }
+.ai-reply h1, .ai-reply h2 { font-weight: 700; margin: 0.6em 0 0.3em; font-size: 13.5px; }
+.ai-reply ul, .ai-reply ol { margin: 0 0 0.5em; padding-left: 1.2em; }
+.ai-reply ul { list-style: disc; }
+.ai-reply ol { list-style: decimal; }
+.ai-reply li p { margin: 0 0 0.2em; }
+.ai-reply code { background: #f1f3f5; border-radius: 3px; padding: 0 3px; font-size: 11.5px; }
+.ai-reply > :last-child { margin-bottom: 0; }
+
+/* Touch screens: handles and small card buttons get a finger-sized hit area */
+@media (pointer: coarse) {
+  .touch-hit::after {
+    content: '';
+    position: absolute;
+    inset: -12px;
+  }
+  .touch-btn {
+    padding: 8px;
+  }
+}
+
+
+/* ============================================================
+   Real-device touch & iPhone fixes
+   ============================================================ */
+
+/* iOS Safari: lock ONLY the canvas app root (not admin pages) so elastic
+   scroll-bounce doesn't appear. Admin pages use body.admin-layout instead. */
+body:not(.admin-layout) {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+}
+
+/* Remove grey tap flash on all interactive elements (iPhone Safari) */
+button,
+[role="button"],
+a,
+input,
+select,
+textarea,
+label {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Anchor connection dots: 44×44 touch target on coarse screens */
+@media (pointer: coarse) {
+  /* Connection anchor dots get a bigger invisible hit wrapper */
+  [title="Drag to connect"] {
+    min-width: 44px;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Resize handles: larger touch target */
+  [title="Resize element"],
+  [title="Resize width"],
+  [title="Resize height"],
+  [title="Drag to resize"] {
+    min-width: 36px;
+    min-height: 36px;
+  }
+
+  /* Move-out-of-column button: always visible + bigger tap area */
+  [aria-label="Move card out of column"] {
+    opacity: 1 !important;
+    min-width: 36px;
+    min-height: 36px;
+  }
+}
+
+/* Full-page document editor (opened from a document card) */
+.doc-page {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 19px;
+  line-height: 1.45;
+  color: #1f2937;
+}
+.doc-page > :not(:first-child) { margin-top: 0.55em; }
+.doc-page p { margin: 0; }
+.doc-page h1 { font-size: 1.75em; font-weight: 700; line-height: 1.25; margin-top: 1.1em; color: #111827; }
+.doc-page h2 { font-size: 1.4em; font-weight: 700; line-height: 1.3; margin-top: 1em; color: #111827; }
+.doc-page h3 { font-size: 1.15em; font-weight: 600; line-height: 1.35; margin-top: 0.9em; color: #111827; }
+.doc-page > :first-child { margin-top: 0; }
+.doc-page strong { font-weight: 600; color: #374151; }
+.doc-page ul { list-style: disc; padding-left: 2.2em; }
+.doc-page ol { list-style: decimal; padding-left: 2.2em; }
+.doc-page li { padding-left: 0.4em; margin: 0.35em 0; }
+.doc-page li p { margin: 0; }
+.doc-page > ul + :not(:first-child), .doc-page > ol + :not(:first-child) { margin-top: 1.6em; }
+.doc-page > h1:not(:first-child), .doc-page > h2:not(:first-child) { margin-top: 1.1em; }
+.doc-page blockquote { border-left: 3px solid #d1d5db; padding-left: 0.9em; color: #4b5563; }
+.doc-page a { color: #2563eb; text-decoration: underline; }
+.doc-page mark { background: #d9f99d; padding: 0 2px; border-radius: 2px; }
+.doc-page code { background: #f3f4f6; border-radius: 4px; padding: 0.1em 0.3em; font-size: 0.88em; }
+.doc-page pre { background: #f3f4f6; border-radius: 8px; padding: 0.8em 1em; font-size: 0.85em; overflow-x: auto; }
+.doc-page hr { border: 0; border-top: 1px solid #e5e7eb; margin: 1.4em 0; }
+.doc-page table { border-collapse: collapse; width: 100%; font-size: 0.9em; }
+.doc-page td, .doc-page th { border: 1px solid #d1d5db; padding: 0.35em 0.6em; vertical-align: top; }
+.doc-page th { background: #f9fafb; font-weight: 600; }
+.doc-page p.is-editor-empty:first-child::before { content: attr(data-placeholder); color: #9ca3af; float: left; height: 0; pointer-events: none; }

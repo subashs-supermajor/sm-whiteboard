@@ -1,0 +1,93 @@
+- generic [ref=e2]:
+  - complementary [ref=e4]:
+    - link "M Milanote Admin Control Center" [ref=e6] [cursor=pointer]:
+      - /url: /admin/dashboard
+      - generic [ref=e7]: M
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - generic [ref=e10]: Milanote
+          - generic [ref=e11]: Admin
+        - generic [ref=e12]: Control Center
+    - navigation [ref=e13]:
+      - generic [ref=e14]: Management
+      - link "Dashboard" [ref=e15] [cursor=pointer]:
+        - /url: /admin/dashboard
+      - link "Users" [ref=e22] [cursor=pointer]:
+        - /url: /admin/users
+      - link "Workspaces" [ref=e29] [cursor=pointer]:
+        - /url: /admin/workspaces
+      - link "Boards" [ref=e33] [cursor=pointer]:
+        - /url: /admin/boards
+      - link "Assets & Storage" [ref=e39] [cursor=pointer]:
+        - /url: /admin/assets
+      - link "Audit Activity" [ref=e46] [cursor=pointer]:
+        - /url: /admin/activity
+      - link "Roles & Access" [ref=e50] [cursor=pointer]:
+        - /url: /admin/roles
+      - link "App Settings" [ref=e55] [cursor=pointer]:
+        - /url: /admin/settings
+      - link "Admin Profile" [ref=e60] [cursor=pointer]:
+        - /url: /admin/profile
+    - generic [ref=e66]:
+      - link "Open Canvas App" [ref=e67] [cursor=pointer]:
+        - /url: /
+      - button "Sign Out Admin" [ref=e77] [cursor=pointer]
+  - generic [ref=e82]:
+    - banner [ref=e83]:
+      - generic [ref=e85]:
+        - generic [ref=e86]: Admin
+        - generic [ref=e87]: /
+        - heading "Dashboard" [level=1] [ref=e88]
+      - generic [ref=e89]:
+        - generic [ref=e90]: System Healthy
+        - generic [ref=e93]:
+          - generic [ref=e94]: SA
+          - generic [ref=e95]:
+            - generic [ref=e96]: admin@supermajor.in
+            - generic [ref=e97]: Super Administrator
+    - main [ref=e98]:
+      - generic [ref=e99]:
+        - generic [ref=e100]:
+          - generic [ref=e101]:
+            - generic [ref=e102]: Super Administrator Console
+            - heading "System Overview & Metrics" [level=1] [ref=e106]
+            - paragraph [ref=e107]: Real-time multi-tenant monitoring across all users, workspaces, and canvas boards.
+          - button "Refresh" [disabled] [ref=e109] [cursor=pointer]
+        - generic [ref=e116]:
+          - generic [ref=e117]:
+            - generic [ref=e118]: Total Users
+            - generic [ref=e125]: ...
+            - generic [ref=e126]: Registered accounts
+          - generic [ref=e127]:
+            - generic [ref=e128]: Active
+            - generic [ref=e134]: ...
+            - generic [ref=e135]: In good standing
+          - generic [ref=e136]:
+            - generic [ref=e137]: Suspended
+            - generic [ref=e144]: ...
+            - generic [ref=e145]: Access restricted
+          - generic [ref=e146]:
+            - generic [ref=e147]: Workspaces
+            - generic [ref=e151]: ...
+            - generic [ref=e152]: Organization spaces
+          - generic [ref=e153]:
+            - generic [ref=e154]: Total Boards
+            - generic [ref=e160]: ...
+            - generic [ref=e161]: Root & nested boards
+          - generic [ref=e162]:
+            - generic [ref=e163]: Cloud Files
+            - generic [ref=e170]: ...
+            - generic "0 B" [ref=e171]: 0 B used
+        - generic [ref=e172]:
+          - generic [ref=e173]:
+            - generic [ref=e174]:
+              - heading "Recent User Registrations" [level=2] [ref=e181]
+              - link "View All" [ref=e182] [cursor=pointer]:
+                - /url: /admin/users
+            - generic [ref=e187]: Loading user directory...
+          - generic [ref=e189]:
+            - generic [ref=e190]:
+              - heading "Recent Administrative Activity" [level=2] [ref=e194]
+              - link "View Audit Logs" [ref=e195] [cursor=pointer]:
+                - /url: /admin/activity
+            - generic [ref=e200]: Loading audit trail...

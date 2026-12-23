@@ -1,0 +1,379 @@
+[    1158ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[    2440ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://hphrpknrpchlofwedhfl.supabase.co/rest/v1/user_notifications?select=id%2Ckind%2Cboard_id%2Cworkspace_id%2Cinvite_id%2Ctitle%2Cbody%2Ccreated_at%2Cread_at&order=created_at.desc&limit=30:1
+[    2680ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[    2680ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[    2781ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:120
+[    3103ms] [ERROR] Permissions policy violation: focus-without-user-activation is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:3671
+[   48925ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[   50051ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[   50051ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[   50144ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://hphrpknrpchlofwedhfl.supabase.co/rest/v1/user_notifications?select=id%2Ckind%2Cboard_id%2Cworkspace_id%2Cinvite_id%2Ctitle%2Cbody%2Ccreated_at%2Cread_at&order=created_at.desc&limit=30:1
+[   50243ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:120
+[   50534ms] [ERROR] Permissions policy violation: focus-without-user-activation is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:3671
+[  103084ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  103601ms] [LOG] [Fast Refresh] done in 517ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  109656ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[  110752ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://hphrpknrpchlofwedhfl.supabase.co/rest/v1/user_notifications?select=id%2Ckind%2Cboard_id%2Cworkspace_id%2Cinvite_id%2Ctitle%2Cbody%2Ccreated_at%2Cread_at&order=created_at.desc&limit=30:1
+[  110914ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[  110914ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[  111094ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:120
+[  111383ms] [ERROR] Permissions policy violation: focus-without-user-activation is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:3671
+[  149172ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  149497ms] [LOG] [Fast Refresh] done in 324ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  149656ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  149890ms] [LOG] [Fast Refresh] done in 235ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  149958ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  150431ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  150442ms] [LOG] [Fast Refresh] done in 11ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  150961ms] [LOG] [Fast Refresh] done in 530ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  163808ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[  164866ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://hphrpknrpchlofwedhfl.supabase.co/rest/v1/user_notifications?select=id%2Ckind%2Cboard_id%2Cworkspace_id%2Cinvite_id%2Ctitle%2Cbody%2Ccreated_at%2Cread_at&order=created_at.desc&limit=30:1
+[  164996ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[  164996ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[  165177ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:120
+[  165460ms] [ERROR] Permissions policy violation: focus-without-user-activation is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:3671
+[  188640ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  188896ms] [LOG] [Fast Refresh] done in 256ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  189057ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  189278ms] [LOG] [Fast Refresh] done in 220ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  189414ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  189687ms] [LOG] [Fast Refresh] done in 273ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  200102ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[  201214ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://hphrpknrpchlofwedhfl.supabase.co/rest/v1/user_notifications?select=id%2Ckind%2Cboard_id%2Cworkspace_id%2Cinvite_id%2Ctitle%2Cbody%2Ccreated_at%2Cread_at&order=created_at.desc&limit=30:1
+[  201363ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[  201363ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[  201522ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:120
+[  201815ms] [ERROR] Permissions policy violation: focus-without-user-activation is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:3671
+[  203712ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  204458ms] [LOG] [Fast Refresh] done in 746ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  204591ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ http://localhost:3000/api/ai/chat:1
+[  204823ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://localhost:3000/api/ai/chat:1
+[  205044ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://localhost:3000/api/ai/chat:1
+[  206060ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[  207086ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://hphrpknrpchlofwedhfl.supabase.co/rest/v1/user_notifications?select=id%2Ckind%2Cboard_id%2Cworkspace_id%2Cinvite_id%2Ctitle%2Cbody%2Ccreated_at%2Cread_at&order=created_at.desc&limit=30:1
+[  207251ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[  207251ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[  207414ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:120
+[  207690ms] [ERROR] Permissions policy violation: focus-without-user-activation is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:3671
+[  581196ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  584356ms] [LOG] [Fast Refresh] done in 3160ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  585494ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  588008ms] [LOG] [Fast Refresh] done in 2513ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  611552ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  612182ms] [LOG] [Fast Refresh] done in 629ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  756873ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  757961ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  758193ms] [LOG] [Fast Refresh] done in 231ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  758355ms] [LOG] [Fast Refresh] done in 394ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  788367ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  791758ms] [LOG] [Fast Refresh] done in 3391ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  794096ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  794835ms] [LOG] [Fast Refresh] done in 740ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  796797ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  797917ms] [LOG] [Fast Refresh] done in 1120ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  821979ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  822750ms] [LOG] [Fast Refresh] done in 771ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1020532ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1022576ms] [LOG] [Fast Refresh] done in 2044ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1022868ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1023672ms] [LOG] [Fast Refresh] done in 805ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1025549ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1026374ms] [LOG] [Fast Refresh] done in 824ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1028709ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1029616ms] [LOG] [Fast Refresh] done in 908ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1029631ms] Error: cannot add `presence` callbacks for realtime:presence-board-29577df7-b6a3-4010-a3b5-16edc3684ac2 after `subscribe()`.
+    at RealtimeChannel.on (webpack-internal:///(app-pages-browser)/./node_modules/@supabase/realtime-js/dist/module/RealtimeChannel.js:431:19)
+    at CollaboratorCursors.useEffect.join (webpack-internal:///(app-pages-browser)/./src/components/canvas/CollaboratorCursors.tsx:138:24)
+[ 1031763ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1032520ms] [LOG] [Fast Refresh] done in 757ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1232447ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1233727ms] [LOG] [Fast Refresh] done in 1281ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1234565ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1234834ms] [ERROR] ./src/components/sidebar/BoardContextSidebar.tsx
+Error:   × Expected ';', '}' or <eof>
+    ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\components\sidebar\BoardContextSidebar.tsx:77:1]
+ 74 │   { name: 'Dark Slate', hex: '#1e293b' },
+ 75 │   { name: 'Deep Navy', hex: '#0f172a' },
+ 76 │ ]
+ 77 │   { name: 'Emerald', hex: '#10b981' },
+    ·           ───────┬───────
+    ·                  ╰── This is the expression part of an expression statement
+ 78 │   { name: 'Warm Amber', hex: '#f59e0b' },
+ 79 │   { name: 'Violet', hex: '#8b5cf6' },
+ 79 │   { name: 'Mauve Pink', hex: '#d3abb4' },
+    ╰────
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sidebar/BoardContextSidebar.tsx
+./src/components/sidebar/Toolbar.tsx
+./src/app/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 1234845ms] [LOG] {file: Object} @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/next-devtools/index.js:1631
+[ 1235066ms] [ERROR] ./src/components/sidebar/BoardContextSidebar.tsx
+Error:   × Expected ';', '}' or <eof>
+    ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\components\sidebar\BoardContextSidebar.tsx:77:1]
+ 74 │   { name: 'Dark Slate', hex: '#1e293b' },
+ 75 │   { name: 'Deep Navy', hex: '#0f172a' },
+ 76 │ ]
+ 77 │   { name: 'Emerald', hex: '#10b981' },
+    ·           ───────┬───────
+    ·                  ╰── This is the expression part of an expression statement
+ 78 │   { name: 'Warm Amber', hex: '#f59e0b' },
+ 79 │   { name: 'Violet', hex: '#8b5cf6' },
+ 79 │   { name: 'Mauve Pink', hex: '#d3abb4' },
+    ╰────
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sidebar/BoardContextSidebar.tsx
+./src/components/sidebar/Toolbar.tsx
+./src/app/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 1237085ms] [ERROR] ./src/components/sidebar/BoardContextSidebar.tsx
+Error:   × Expected ';', '}' or <eof>
+    ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\components\sidebar\BoardContextSidebar.tsx:77:1]
+ 74 │   { name: 'Dark Slate', hex: '#1e293b' },
+ 75 │   { name: 'Deep Navy', hex: '#0f172a' },
+ 76 │ ]
+ 77 │   { name: 'Emerald', hex: '#10b981' },
+    ·           ───────┬───────
+    ·                  ╰── This is the expression part of an expression statement
+ 78 │   { name: 'Warm Amber', hex: '#f59e0b' },
+ 79 │   { name: 'Violet', hex: '#8b5cf6' },
+ 79 │   { name: 'Mauve Pink', hex: '#d3abb4' },
+    ╰────
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sidebar/BoardContextSidebar.tsx
+./src/components/sidebar/Toolbar.tsx
+./src/app/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 1237086ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1237362ms] [ERROR] ./src/components/sidebar/BoardContextSidebar.tsx
+Error:   × Expected ';', '}' or <eof>
+    ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\components\sidebar\BoardContextSidebar.tsx:77:1]
+ 74 │   { name: 'Dark Slate', hex: '#1e293b' },
+ 75 │   { name: 'Deep Navy', hex: '#0f172a' },
+ 76 │ ]
+ 77 │   { name: 'Emerald', hex: '#10b981' },
+    ·           ───────┬───────
+    ·                  ╰── This is the expression part of an expression statement
+ 78 │   { name: 'Warm Amber', hex: '#f59e0b' },
+ 79 │   { name: 'Violet', hex: '#8b5cf6' },
+ 79 │   { name: 'Mauve Pink', hex: '#d3abb4' },
+    ╰────
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sidebar/BoardContextSidebar.tsx
+./src/components/sidebar/Toolbar.tsx
+./src/app/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 1239583ms] [ERROR] ./src/components/sidebar/BoardContextSidebar.tsx
+Error:   × Expected ';', '}' or <eof>
+    ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\components\sidebar\BoardContextSidebar.tsx:77:1]
+ 74 │   { name: 'Dark Slate', hex: '#1e293b' },
+ 75 │   { name: 'Deep Navy', hex: '#0f172a' },
+ 76 │ ]
+ 77 │   { name: 'Emerald', hex: '#10b981' },
+    ·           ───────┬───────
+    ·                  ╰── This is the expression part of an expression statement
+ 78 │   { name: 'Warm Amber', hex: '#f59e0b' },
+ 79 │   { name: 'Violet', hex: '#8b5cf6' },
+ 79 │   { name: 'Mauve Pink', hex: '#d3abb4' },
+    ╰────
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sidebar/BoardContextSidebar.tsx
+./src/components/sidebar/Toolbar.tsx
+./src/app/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 1239584ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1239820ms] [ERROR] ./src/components/sidebar/BoardContextSidebar.tsx
+Error:   × Expected ';', '}' or <eof>
+    ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\components\sidebar\BoardContextSidebar.tsx:77:1]
+ 74 │   { name: 'Dark Slate', hex: '#1e293b' },
+ 75 │   { name: 'Deep Navy', hex: '#0f172a' },
+ 76 │ ]
+ 77 │   { name: 'Emerald', hex: '#10b981' },
+    ·           ───────┬───────
+    ·                  ╰── This is the expression part of an expression statement
+ 78 │   { name: 'Warm Amber', hex: '#f59e0b' },
+ 79 │   { name: 'Violet', hex: '#8b5cf6' },
+ 79 │   { name: 'Mauve Pink', hex: '#d3abb4' },
+    ╰────
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sidebar/BoardContextSidebar.tsx
+./src/components/sidebar/Toolbar.tsx
+./src/app/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 1264012ms] [ERROR] ./src/components/sidebar/BoardContextSidebar.tsx
+Error:   × Expected ';', '}' or <eof>
+    ╭─[C:\Users\HP\Desktop\Super Major\Super Major company work\Work Files\Internal Tools Product\Clone-Milanote\src\components\sidebar\BoardContextSidebar.tsx:77:1]
+ 74 │   { name: 'Dark Slate', hex: '#1e293b' },
+ 75 │   { name: 'Deep Navy', hex: '#0f172a' },
+ 76 │ ]
+ 77 │   { name: 'Emerald', hex: '#10b981' },
+    ·           ───────┬───────
+    ·                  ╰── This is the expression part of an expression statement
+ 78 │   { name: 'Warm Amber', hex: '#f59e0b' },
+ 79 │   { name: 'Violet', hex: '#8b5cf6' },
+ 79 │   { name: 'Mauve Pink', hex: '#d3abb4' },
+    ╰────
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sidebar/BoardContextSidebar.tsx
+./src/components/sidebar/Toolbar.tsx
+./src/app/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ 1264013ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1264590ms] [LOG] [Fast Refresh] done in 577ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1301411ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1301796ms] [LOG] [Fast Refresh] done in 385ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1303711ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1304126ms] [LOG] [Fast Refresh] done in 415ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1307059ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1307319ms] [LOG] [Fast Refresh] done in 260ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1310498ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1310750ms] [LOG] [Fast Refresh] done in 252ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1313221ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1313490ms] [LOG] [Fast Refresh] done in 268ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1497610ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1498127ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1498860ms] [LOG] [Fast Refresh] done in 732ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1500006ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1500041ms] [LOG] [Fast Refresh] done in 34ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1501639ms] [LOG] [Fast Refresh] done in 1632ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1602735ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1603865ms] [LOG] [Fast Refresh] done in 1129ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1604705ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1605833ms] [LOG] [Fast Refresh] done in 1128ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1777649ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1781510ms] [LOG] [Fast Refresh] done in 3861ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1781802ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1783390ms] [LOG] [Fast Refresh] done in 1588ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1791068ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1794527ms] [LOG] [Fast Refresh] done in 3459ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1805879ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1807395ms] [LOG] [Fast Refresh] done in 1515ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1808281ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1809372ms] [LOG] [Fast Refresh] done in 1092ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1811183ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1811974ms] [LOG] [Fast Refresh] done in 791ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1813160ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1814426ms] [LOG] [Fast Refresh] done in 1266ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1851452ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1852975ms] [LOG] [Fast Refresh] done in 1523ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1853441ms] ReferenceError: inter is not defined
+    at RootLayout (about://React/Server/webpack-internal:///(rsc)/./src/app/layout.tsx?7:46:20)
+    at resolveErrorDev (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-server-dom-webpack/cjs/react-server-dom-webpack-client.browser.development.js:2425:46)
+    at processFullStringRow (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-server-dom-webpack/cjs/react-server-dom-webpack-client.browser.development.js:2911:23)
+    at processFullBinaryRow (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-server-dom-webpack/cjs/react-server-dom-webpack-client.browser.development.js:2854:7)
+    at processBinaryChunk (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-server-dom-webpack/cjs/react-server-dom-webpack-client.browser.development.js:3057:15)
+    at progress (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-server-dom-webpack/cjs/react-server-dom-webpack-client.browser.development.js:3323:13)
+[ 1853886ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1854352ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:114
+[ 1855854ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[ 1856659ms] [LOG] [Fast Refresh] done in 1795689404259ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1857900ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://hphrpknrpchlofwedhfl.supabase.co/rest/v1/user_notifications?select=id%2Ckind%2Cboard_id%2Cworkspace_id%2Cinvite_id%2Ctitle%2Cbody%2Ccreated_at%2Cread_at&order=created_at.desc&limit=30:1
+[ 1858505ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[ 1858505ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[ 1858786ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1858799ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:120
+[ 1859200ms] [ERROR] Permissions policy violation: focus-without-user-activation is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:3671
+[ 1860471ms] [LOG] [Fast Refresh] done in 1685ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1861466ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1862594ms] [LOG] [Fast Refresh] done in 1129ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1864333ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1865382ms] [LOG] [Fast Refresh] done in 1050ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 1866314ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 1867402ms] [LOG] [Fast Refresh] done in 1087ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2099111ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2101860ms] [LOG] [Fast Refresh] done in 2749ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2101870ms] Error: cannot add `presence` callbacks for realtime:presence-board-29577df7-b6a3-4010-a3b5-16edc3684ac2 after `subscribe()`.
+    at RealtimeChannel.on (webpack-internal:///(app-pages-browser)/./node_modules/@supabase/realtime-js/dist/module/RealtimeChannel.js:431:19)
+    at CollaboratorCursors.useEffect.join (webpack-internal:///(app-pages-browser)/./src/components/canvas/CollaboratorCursors.tsx:138:24)
+[ 2101948ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2104553ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2104607ms] [LOG] [Fast Refresh] done in 55ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2106214ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2106255ms] [LOG] [Fast Refresh] done in 42ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2106848ms] [LOG] [Fast Refresh] done in 635ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2108208ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2109137ms] [LOG] [Fast Refresh] done in 928ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2109386ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2110331ms] [LOG] [Fast Refresh] done in 946ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2284172ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2285084ms] [LOG] [Fast Refresh] done in 912ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2321654ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2322098ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2322315ms] [LOG] [Fast Refresh] done in 218ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2322418ms] [LOG] [Fast Refresh] done in 320ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2334942ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2335958ms] [LOG] [Fast Refresh] done in 1017ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2336744ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2338153ms] [LOG] [Fast Refresh] done in 1409ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2377604ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2378211ms] [LOG] [Fast Refresh] done in 607ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2449834ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2450849ms] [LOG] [Fast Refresh] done in 1014ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 2451872ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 2452986ms] [LOG] [Fast Refresh] done in 1114ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 3206844ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[ 3208153ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://hphrpknrpchlofwedhfl.supabase.co/rest/v1/user_notifications?select=id%2Ckind%2Cboard_id%2Cworkspace_id%2Cinvite_id%2Ctitle%2Cbody%2Ccreated_at%2Cread_at&order=created_at.desc&limit=30:1
+[ 3208278ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[ 3208278ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[ 3208440ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:120
+[ 3208807ms] [ERROR] Permissions policy violation: focus-without-user-activation is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:3671
+[ 3213393ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[ 3213869ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://hphrpknrpchlofwedhfl.supabase.co/rest/v1/user_notifications?select=id%2Ckind%2Cboard_id%2Cworkspace_id%2Cinvite_id%2Ctitle%2Cbody%2Ccreated_at%2Cread_at&order=created_at.desc&limit=30:1
+[ 3217559ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[ 3222359ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[ 3226480ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[ 3230735ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[ 3234598ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 3235869ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[ 3236151ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 3236440ms] [LOG] [Fast Refresh] done in 288ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 3237187ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/api/admin/assets?:1
+[ 3240187ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[ 3243989ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 3244637ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[ 3244883ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 3245161ms] [LOG] [Fast Refresh] done in 279ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 3248418ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 3249523ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[ 3253359ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 3254988ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[ 3258087ms] [WARNING] The resource http://localhost:3000/_next/image?url=%2Ffav-icon.png&w=256&q=75 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/workspace-invite:1
+[ 3259084ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 3261790ms] [LOG] [Fast Refresh] done in 2706ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 3262776ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[ 3274215ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/api/admin/assets:1
+[ 3286242ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 3286563ms] [LOG] [Fast Refresh] done in 321ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 3288005ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 3288296ms] [LOG] [Fast Refresh] done in 291ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 3288605ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/api/workspace-invite?token=abc:1
+[ 3289770ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 3290662ms] [ERROR] Failed to load resource: the server responded with a status of 405 (Method Not Allowed) @ http://localhost:3000/api/profiles/badges:1
+[ 3290669ms] [LOG] [Fast Refresh] done in 900ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 3290898ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 3291231ms] [LOG] [Fast Refresh] done in 334ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 3293049ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 3293332ms] [LOG] [Fast Refresh] done in 282ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[ 3293614ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[ 3293906ms] [LOG] [Fast Refresh] done in 293ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14

@@ -1,0 +1,8 @@
+{
+  // globals.css uses Tailwind's @tailwind / @apply / @layer rules, which
+  // VS Code's built-in CSS checker does not know
+  "css.lint.unknownAtRules": "ignore",
+  "files.associations": {
+    "*.css": "tailwindcss"
+  }
+}

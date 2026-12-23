@@ -1,0 +1,39 @@
+const ws = new WebSocket('ws://127.0.0.1:9222/devtools/page/2F55E56EE3F9D44731D7AF817C69EE25');
+
+ws.onopen = () => {
+  let id = 1;
+
+  function call(method, params = {}) {
+    return new Promise((resolve) => {
+      const msgId = id++;
+      const handler = (evt) => {
+        const data = JSON.parse(evt.data);
+        if (data.id === msgId) {
+          ws.removeEventListener('message', handler);
+          resolve(data.result);
+        }
+      };
+      ws.addEventListener('message', handler);
+      ws.send(JSON.stringify({ id: msgId, method, params }));
+    });
+  }
+
+  async function run() {
+    const res = await call('Runtime.evaluate', {
+      expression: `(() => {
+        const picker = document.querySelector('.BoardTemplatePickerDefault') || document.querySelector('.TemplatePicker') || document.body;
+        const allButtons = Array.from(picker.querySelectorAll('button')).map(b => ({
+          text: b.textContent.trim(),
+          className: b.className,
+          rect: b.getBoundingClientRect()
+        }));
+        return allButtons;
+      })()`,
+      returnByValue: true
+    });
+    console.log('Template picker buttons:', JSON.stringify(res, null, 2));
+    ws.close();
+  }
+
+  run();
+};

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b2620"/>
+      <stop offset="1" stop-color="#140c0a"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="#f4f4f2"/>
+  <!-- cropped, abstract dark form with a collar -->
+  <path d="M70 0 H240 V120 C215 150 180 160 150 150 C120 140 110 120 112 95 C90 90 75 70 70 40 Z" fill="url(#skin)"/>
+  <path d="M112 95 C130 105 160 108 190 98" fill="none" stroke="#5a3a30" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+  <path d="M0 170 C40 130 95 140 118 165 L118 240 H0 Z" fill="#ffffff" stroke="#e1e1de" stroke-width="2"/>
+  <path d="M30 160 C60 175 70 200 72 240" fill="none" stroke="#dcdcd8" stroke-width="3"/>
+  <!-- bold red geometry -->
+  <circle cx="122" cy="186" r="11" fill="#e03a1e"/>
+  <rect x="150" y="155" width="24" height="24" fill="#e03a1e"/>
+  <rect x="174" y="155" width="24" height="24" fill="#e03a1e"/>
+  <rect x="150" y="179" width="24" height="24" fill="#e03a1e"/>
+  <rect x="198" y="179" width="24" height="24" fill="#e03a1e"/>
+  <rect x="174" y="203" width="24" height="24" fill="#e03a1e"/>
+  <rect x="198" y="131" width="24" height="24" fill="#e03a1e"/>
+</svg>

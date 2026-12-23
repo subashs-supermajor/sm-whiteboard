@@ -1,0 +1,60 @@
+- generic [active] [ref=f6e1]:
+  - generic [ref=f6e2]:
+    - banner [ref=f6e3]:
+      - generic [ref=f6e5]:
+        - button "Return to Home" [ref=f6e6] [cursor=pointer]
+        - navigation "Breadcrumb" [ref=f6e12]:
+          - button "Home" [ref=f6e14] [cursor=pointer]
+      - generic [ref=f6e16]:
+        - button "Search (Cmd+K)" [ref=f6e17] [cursor=pointer]
+        - button "Notifications" [ref=f6e22] [cursor=pointer]
+        - button "Synced" [ref=f6e26]
+        - button "Export" [ref=f6e31] [cursor=pointer]
+        - button "Share" [ref=f6e38] [cursor=pointer]
+        - button "Help & Shortcuts" [ref=f6e46] [cursor=pointer]
+        - button "S" [ref=f6e51] [cursor=pointer]
+    - generic [ref=f6e52]:
+      - complementary [ref=f6e53]:
+        - generic [ref=f6e54]:
+          - button "Drag me" [ref=f6e56]:
+            - generic [ref=f6e64]: Note
+          - button "Drag me" [ref=f6e66]:
+            - generic [ref=f6e73]: Link
+          - button "Drag me" [ref=f6e75]:
+            - generic [ref=f6e84]: To-do
+          - button "Drag me" [ref=f6e86]:
+            - generic [ref=f6e91]: Line
+          - button "Drag me" [ref=f6e93]:
+            - generic [ref=f6e100]: Board
+          - button "Drag me" [ref=f6e102]:
+            - generic [ref=f6e108]: Column
+          - button "More tools" [ref=f6e110] [cursor=pointer]
+          - button "Drag to add image" [ref=f6e117]:
+            - generic [ref=f6e124]: Add image
+          - button "Upload files" [ref=f6e126]:
+            - generic [ref=f6e131]: Upload
+          - button "Draw mode" [ref=f6e133]:
+            - generic [ref=f6e139]: Draw
+        - button "0 Trash" [ref=f6e142] [cursor=pointer]
+      - main [ref=f6e147]:
+        - generic [ref=f6e148]:
+          - generic [ref=f6e149]:
+            - button "Undo (Ctrl+Z)" [disabled] [ref=f6e150]
+            - button "Redo (Ctrl+Shift+Z)" [disabled] [ref=f6e154]
+            - button "Zoom Out" [ref=f6e159] [cursor=pointer]
+            - button "100%" [ref=f6e161] [cursor=pointer]
+            - button "Zoom In" [ref=f6e162] [cursor=pointer]
+            - button "Reset to origin (0, 0)" [ref=f6e165] [cursor=pointer]
+            - button "Reset to Demo Data" [ref=f6e170] [cursor=pointer]
+          - generic:
+            - generic:
+              - generic: Drag tool to create
+              - generic: •
+              - generic: Shift+drag to marquee select
+              - generic: •
+              - generic: Drag canvas to pan
+              - generic: •
+              - generic: Scroll to zoom
+              - generic: •
+              - generic: Swipe or arrow keys to move
+  - alert [ref=f6e176]

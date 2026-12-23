@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "rea": {"env":{"REA_MCP_TOOL_FAMILIES":"browser,pcap,session,javascript-runtime"},
+      "command": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "C:\\Users\\HP\\AppData\\Local\\npm-cache\\_npx\\af752b90495482d7\\node_modules\\rea-agents\\scripts\\rea.mjs",
+        "mcp"
+      ]
+    }
+  }
+}

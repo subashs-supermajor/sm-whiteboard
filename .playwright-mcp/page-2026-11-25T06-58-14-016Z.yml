@@ -1,0 +1,177 @@
+- generic [active] [ref=f31e1]:
+  - generic [ref=f31e2]:
+    - banner [ref=f31e3]:
+      - generic [ref=f31e5]:
+        - button "Return to Home" [ref=f31e6] [cursor=pointer]
+        - navigation "Breadcrumb" [ref=f31e12]:
+          - button "Home" [ref=f31e14] [cursor=pointer]
+      - generic [ref=f31e16]:
+        - button "Search (Cmd+K)" [ref=f31e17] [cursor=pointer]
+        - button "Notifications" [ref=f31e22] [cursor=pointer]
+        - button "Synced" [ref=f31e26]
+        - button "Export" [ref=f31e31] [cursor=pointer]
+        - button "Share" [ref=f31e38] [cursor=pointer]
+        - button "Help & Shortcuts" [ref=f31e46] [cursor=pointer]
+        - button "S" [ref=f31e51] [cursor=pointer]
+    - generic [ref=f31e52]:
+      - complementary [ref=f31e53]:
+        - generic [ref=f31e54]:
+          - button "Drag me" [ref=f31e56]:
+            - generic [ref=f31e64]: Note
+          - button "Drag me" [ref=f31e66]:
+            - generic [ref=f31e73]: Link
+          - button "Drag me" [ref=f31e75]:
+            - generic [ref=f31e84]: To-do
+          - button "Drag me" [ref=f31e86]:
+            - generic [ref=f31e91]: Line
+          - button "Drag me" [ref=f31e93]:
+            - generic [ref=f31e100]: Board
+          - button "Drag me" [ref=f31e102]:
+            - generic [ref=f31e108]: Column
+          - button "More tools" [ref=f31e110] [cursor=pointer]
+          - button "Drag to add image" [ref=f31e117]:
+            - generic [ref=f31e124]: Add image
+          - button "Upload files" [ref=f31e126]:
+            - generic [ref=f31e131]: Upload
+          - button "Draw mode" [ref=f31e133]:
+            - generic [ref=f31e139]: Draw
+        - button "0 Trash" [ref=f31e142] [cursor=pointer]
+      - main [ref=f31e147]:
+        - generic [ref=f31e148]:
+          - generic:
+            - generic [ref=f31e149]:
+              - generic "Drag to connect" [ref=f31e150]
+              - generic "Drag to connect" [ref=f31e151]
+              - generic "Drag to connect" [ref=f31e152]
+              - generic "Drag to connect" [ref=f31e153]
+              - generic [ref=f31e154]:
+                - generic [ref=f31e155]:
+                  - generic [ref=f31e156]:
+                    - generic "Double-click to rename column" [ref=f31e157]: New Column
+                    - generic [ref=f31e158]: 2 cards
+                  - button "Add note to column" [ref=f31e160] [cursor=pointer]
+                - generic [ref=f31e162]:
+                  - generic [ref=f31e163]:
+                    - generic "Drag to reorder or drag out onto canvas" [ref=f31e164]
+                    - button "Move out of column onto canvas" [ref=f31e172] [cursor=pointer]
+                    - textbox [ref=f31e180]:
+                      - paragraph [ref=f31e181]: New note
+                  - generic [ref=f31e182]:
+                    - generic "Drag to reorder or drag out onto canvas" [ref=f31e183]
+                    - button "Move out of column onto canvas" [ref=f31e191] [cursor=pointer]
+                    - textbox [ref=f31e199]:
+                      - paragraph [ref=f31e200]: Just a plain sentence pasted
+            - generic [ref=f31e201]:
+              - generic "Drag to connect" [ref=f31e202]
+              - generic "Drag to connect" [ref=f31e203]
+              - generic "Drag to connect" [ref=f31e204]
+              - generic "Drag to connect" [ref=f31e205]
+              - generic [ref=f31e206]:
+                - generic [ref=f31e208]:
+                  - generic "Select the card, then click again to interact" [ref=f31e209]
+                  - iframe [ref=f31e210]:
+                    - generic:
+                      - generic "Showing viewer." [ref=f32e1]:
+                        - generic "Displaying dummy.pdf."
+                        - generic [ref=f32e2]:
+                          - generic [ref=f32e3]:
+                            - generic "Page 1 of 1" [ref=f32e4]:
+                              - generic [ref=f32e5]: Page
+                              - textbox "Page is 1" [ref=f32e7]: "1"
+                              - generic [ref=f32e8]: /
+                              - generic [ref=f32e9]: "1"
+                            - generic [ref=f32e10]:
+                              - button "Zoom out" [disabled] [ref=f32e11]
+                              - button "Fit to width" [ref=f32e13] [cursor=pointer]
+                              - button "Zoom in" [ref=f32e15] [cursor=pointer]
+                          - main [ref=f32e17]:
+                            - generic [ref=f32e18]:
+                              - textbox [aria-hidden] [ref=f32e19]
+                              - document [ref=f32e21]:
+                                - generic:
+                                  - generic:
+                                    - heading "Page 1 of 1" [level=2]
+                                    - paragraph: Dummy PDF file
+                              - generic [aria-hidden] [ref=f32e23]:
+                                - textbox [ref=f32e26]:
+                                  - /placeholder: Find in document
+                                - button [ref=f32e29] [cursor=pointer]
+                                - button [ref=f32e31] [cursor=pointer]
+                                - button [ref=f32e33] [cursor=pointer]
+                        - button "Pop-out" [ref=f32e37] [cursor=pointer]
+                      - generic [ref=f32e39]: Loading dummy.pdf. Page 1 Page 1 of 1
+                - generic [ref=f31e211]:
+                  - generic [aria-hidden] [ref=f31e212]: PDF
+                  - generic [ref=f31e214]:
+                    - generic "dummy.pdf" [ref=f31e215]
+                    - generic [ref=f31e216]: PDF document
+                  - generic [ref=f31e217]:
+                    - link "Open dummy.pdf" [ref=f31e218] [cursor=pointer]:
+                      - /url: https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf
+                    - link "Download dummy.pdf" [ref=f31e223] [cursor=pointer]:
+                      - /url: https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf
+            - generic [ref=f31e227]:
+              - generic "Drag to connect" [ref=f31e228]
+              - generic "Drag to connect" [ref=f31e229]
+              - generic "Drag to connect" [ref=f31e230]
+              - generic "Drag to connect" [ref=f31e231]
+              - generic [ref=f31e232]:
+                - generic [ref=f31e234]:
+                  - generic "Select the card, then click again to interact" [ref=f31e235]
+                  - iframe [ref=f31e236]:
+                    - generic [ref=f33e3]:
+                      - link [ref=f33e5] [cursor=pointer]:
+                        - /url: //support.google.com/docs/
+                        - img "Google logo" [ref=f33e6]
+                      - generic [ref=f33e7]:
+                        - paragraph [ref=f33e8]: Sorry, the file you have requested does not exist.
+                        - paragraph [ref=f33e9]: Make sure that you have the correct URL and that the file exists.
+                        - generic [ref=f33e10]:
+                          - paragraph [ref=f33e11]:
+                            - strong [ref=f33e12]: Get stuff done with Google Drive
+                          - paragraph [ref=f33e13]: Apps in Google Drive make it easy to create, store and share online documents, spreadsheets, presentations and more.
+                          - paragraph [ref=f33e14]:
+                            - text: Learn more at
+                            - link "drive.google.com/start/apps" [ref=f33e15] [cursor=pointer]:
+                              - /url: https://drive.google.com/start/apps
+                            - text: .
+                - generic [ref=f31e237]:
+                  - generic [aria-hidden] [ref=f31e238]: DOCX
+                  - generic [ref=f31e240]:
+                    - generic "Google Doc.docx" [ref=f31e241]
+                    - generic [ref=f31e242]: Word document
+                  - generic [ref=f31e243]:
+                    - link "Open Google Doc.docx" [ref=f31e244] [cursor=pointer]:
+                      - /url: https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/edit
+                    - link "Download Google Doc.docx" [ref=f31e249] [cursor=pointer]:
+                      - /url: https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/edit
+            - generic [ref=f31e253]:
+              - generic "Drag to connect" [ref=f31e254]
+              - generic "Drag to connect" [ref=f31e255]
+              - generic "Drag to connect" [ref=f31e256]
+              - generic "Drag to connect" [ref=f31e257]
+              - generic [ref=f31e258]:
+                - button "Select Moodboard (Double-click for templates)" [ref=f31e259] [cursor=pointer]:
+                  - generic [ref=f31e260]: M
+                - generic "Click to select, double-click to rename" [ref=f31e261] [cursor=pointer]: Moodboard
+                - generic [ref=f31e262]: 0 cards
+          - generic [ref=f31e263]:
+            - button "Undo (Ctrl+Z)" [disabled] [ref=f31e264]
+            - button "Redo (Ctrl+Shift+Z)" [disabled] [ref=f31e268]
+            - button "Zoom Out" [ref=f31e273] [cursor=pointer]
+            - button "100%" [ref=f31e275] [cursor=pointer]
+            - button "Zoom In" [ref=f31e276] [cursor=pointer]
+            - button "Reset to origin (0, 0)" [ref=f31e279] [cursor=pointer]
+            - button "Reset to Demo Data" [ref=f31e284] [cursor=pointer]
+          - generic:
+            - generic:
+              - generic: Drag tool to create
+              - generic: •
+              - generic: Shift+drag to marquee select
+              - generic: •
+              - generic: Drag canvas to pan
+              - generic: •
+              - generic: Scroll to zoom
+              - generic: •
+              - generic: Swipe or arrow keys to move
+  - alert [ref=f31e290]

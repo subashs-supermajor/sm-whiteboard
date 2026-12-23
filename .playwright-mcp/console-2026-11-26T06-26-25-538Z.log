@@ -1,0 +1,24 @@
+[    1319ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25631
+[    2923ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://hphrpknrpchlofwedhfl.supabase.co/rest/v1/user_notifications?select=id%2Ckind%2Cboard_id%2Cworkspace_id%2Cinvite_id%2Ctitle%2Cbody%2Ccreated_at%2Cread_at&order=created_at.desc&limit=30:1
+[    2998ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[    2998ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[    3196ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:120
+[    3716ms] [ERROR] Permissions policy violation: focus-without-user-activation is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:3671
+[  148287ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  149667ms] [LOG] [Fast Refresh] done in 1381ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  149987ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[  149987ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[  150122ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:120
+[  150535ms] [ERROR] Permissions policy violation: focus-without-user-activation is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:3671
+[  163245ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  164057ms] [LOG] [Fast Refresh] done in 812ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  164251ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://hphrpknrpchlofwedhfl.supabase.co/rest/v1/user_notifications?select=id%2Ckind%2Cboard_id%2Cworkspace_id%2Cinvite_id%2Ctitle%2Cbody%2Ccreated_at%2Cread_at&order=created_at.desc&limit=30:1
+[  185830ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  186645ms] [LOG] [Fast Refresh] done in 815ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  187012ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/preview:1
+[  187071ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:120
+[  187414ms] [ERROR] Permissions policy violation: focus-without-user-activation is not allowed in this document. @ https://www.gstatic.com/_/apps-viewer/_/js/k=apps-viewer.standalone.en_US.RrR0p_UsJ_w.O/am=AAAAAAY/d=1/rs=AC2dHMIefSZEJVicNV0B409CyESp5pJPsA/m=main:3671
+[  197064ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  197339ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:197
+[  197364ms] [LOG] [Fast Refresh] done in 26ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14
+[  197929ms] [LOG] [Fast Refresh] done in 591ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:14

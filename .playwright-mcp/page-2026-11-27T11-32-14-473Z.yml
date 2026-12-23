@@ -1,0 +1,17 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "SM Canvas SM Canvas" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img "SM Canvas" [ref=e6]
+        - generic [ref=e7]: SM Canvas
+      - generic [ref=e9]: Workspaces
+    - button "Notifications" [ref=e12] [cursor=pointer]
+  - main [ref=e16]:
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e19]: Workspace Hub
+        - heading "Choose your Workspace" [level=1] [ref=e24]
+        - paragraph [ref=e25]: Select a workspace to open your visual boards and work with your team.
+      - button "New Workspace" [ref=e26] [cursor=pointer]
+    - generic [ref=e29]: Loading your workspaces...

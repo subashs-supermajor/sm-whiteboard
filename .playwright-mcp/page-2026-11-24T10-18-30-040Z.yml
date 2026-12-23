@@ -1,0 +1,141 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e5]:
+        - button "Return to Home" [ref=e6] [cursor=pointer]
+        - navigation "Breadcrumb" [ref=e12]:
+          - button "Home" [ref=e13] [cursor=pointer]
+          - generic [ref=e14]: /
+          - button "Whistle-Project" [ref=e16] [cursor=pointer]
+      - heading "Whistle-Project" [level=1] [ref=e22]
+      - generic [ref=e23]:
+        - button "Templates" [ref=e24] [cursor=pointer]
+        - button "Search (Cmd+K)" [ref=e29] [cursor=pointer]
+        - button "Notifications" [ref=e34] [cursor=pointer]
+        - button "Export" [ref=e41] [cursor=pointer]
+        - button "Share" [ref=e48] [cursor=pointer]
+        - button "Help & Shortcuts" [ref=e56] [cursor=pointer]
+        - button "U" [ref=e61] [cursor=pointer]
+    - generic [ref=e62]:
+      - complementary [ref=e63]:
+        - generic [ref=e64]:
+          - button "Drag to add note" [ref=e66]:
+            - generic [ref=e74]: Note
+          - button "Drag to add link" [ref=e76]:
+            - generic [ref=e83]: Link
+          - button "Drag to add to-do" [ref=e85]:
+            - generic [ref=e94]: To-do
+          - button "Drag to connect cards" [ref=e96]:
+            - generic [ref=e101]: Line
+          - button "Drag to add board" [ref=e103]:
+            - generic [ref=e110]: Board
+          - button "Drag to add column" [ref=e112]:
+            - generic [ref=e118]: Column
+          - button "More tools" [ref=e120] [cursor=pointer]
+          - button "Drag to add image" [ref=e127]:
+            - generic [ref=e134]: Add image
+          - button "Upload files" [ref=e136]:
+            - generic [ref=e141]: Upload
+          - button "Draw mode" [ref=e143]:
+            - generic [ref=e149]: Draw
+        - button "0 Trash" [ref=e152] [cursor=pointer]
+      - main [ref=e157]:
+        - generic [ref=e158]:
+          - generic:
+            - img:
+              - generic: Guides
+            - generic [ref=e162]:
+              - generic "Drag to connect" [ref=e163]
+              - generic "Drag to connect" [ref=e164]
+              - generic "Drag to connect" [ref=e165]
+              - generic "Drag to connect" [ref=e166]
+            - generic [ref=e168]:
+              - generic "Drag to connect" [ref=e169]
+              - generic "Drag to connect" [ref=e170]
+              - generic "Drag to connect" [ref=e171]
+              - generic "Drag to connect" [ref=e172]
+            - generic [ref=e174]:
+              - generic "Drag to connect" [ref=e175]
+              - generic "Drag to connect" [ref=e176]
+              - generic "Drag to connect" [ref=e177]
+              - generic "Drag to connect" [ref=e178]
+              - generic [ref=e179]:
+                - img "Milanote — The tool for creative projects" [ref=e181]
+                - generic [ref=e182]:
+                  - generic [ref=e183]:
+                    - generic [ref=e184]:
+                      - heading "Milanote — The tool for creative projects" [level=4] [ref=e185]
+                      - button "Edit URL" [ref=e186] [cursor=pointer]
+                    - paragraph [ref=e189]: Visual boards, sticky notes, columns, and mind maps for creative planning and research.
+                  - generic [ref=e190]:
+                    - generic [ref=e191]: milanote.com
+                    - link "Open link in new tab" [ref=e193] [cursor=pointer]:
+                      - /url: https://milanote.com
+            - generic [ref=e198]:
+              - generic "Drag to connect" [ref=e199]
+              - generic "Drag to connect" [ref=e200]
+              - generic "Drag to connect" [ref=e201]
+              - generic "Drag to connect" [ref=e202]
+              - generic [ref=e204]:
+                - generic [ref=e206]:
+                  - generic "Double-click to edit title" [ref=e207]: Phase 2 Milestones
+                  - generic [ref=e208]: 2/3 done
+                - generic [ref=e211]:
+                  - generic [ref=e213]:
+                    - button "Mark as incomplete" [ref=e214] [cursor=pointer]
+                    - textbox "Type a task..." [ref=e217]: Zustand persistent state store
+                    - button "Delete task" [ref=e218] [cursor=pointer]
+                  - generic [ref=e223]:
+                    - button "Mark as incomplete" [ref=e224] [cursor=pointer]
+                    - textbox "Type a task..." [ref=e227]: Polymorphic card data contracts
+                    - button "Delete task" [ref=e228] [cursor=pointer]
+                  - generic [ref=e233]:
+                    - button "Mark as completed" [ref=e234] [cursor=pointer]
+                    - textbox "Type a task..." [ref=e235]: Multi-selection & drag grouping
+                    - button "Delete task" [ref=e236] [cursor=pointer]
+            - generic [ref=e240]:
+              - generic "Drag to connect" [ref=e241]
+              - generic "Drag to connect" [ref=e242]
+              - generic "Drag to connect" [ref=e243]
+              - generic "Drag to connect" [ref=e244]
+              - generic [ref=e245]:
+                - generic [ref=e246]:
+                  - generic [ref=e247]:
+                    - generic "Double-click to rename column" [ref=e248]: Project Resources
+                    - generic [ref=e249]: 2 cards
+                  - button "Add note to column" [ref=e251] [cursor=pointer]
+                - generic [ref=e253]:
+                  - generic [ref=e254]:
+                    - generic "Drag to reorder or drag out onto canvas" [ref=e255]
+                    - button "Move out of column onto canvas" [ref=e263] [cursor=pointer]
+                  - generic [ref=e269]:
+                    - generic "Drag to reorder or drag out onto canvas" [ref=e270]
+                    - button "Move out of column onto canvas" [ref=e278] [cursor=pointer]
+            - generic [ref=e284]:
+              - generic "Drag to connect" [ref=e285]
+              - generic "Drag to connect" [ref=e286]
+              - generic "Drag to connect" [ref=e287]
+              - generic "Drag to connect" [ref=e288]
+              - generic [ref=e289]:
+                - generic [ref=e290]:
+                  - img "Abstract Gradient Architecture Inspiration"
+                  - button "Replace" [ref=e291] [cursor=pointer]
+                - generic "Double-click to edit caption" [ref=e299]: Abstract Gradient Architecture Inspiration
+          - generic [ref=e300]:
+            - button "Undo (Ctrl+Z)" [disabled] [ref=e301]
+            - button "Redo (Ctrl+Shift+Z)" [disabled] [ref=e305]
+            - button "Zoom Out" [ref=e310] [cursor=pointer]
+            - button "100%" [ref=e312] [cursor=pointer]
+            - button "Zoom In" [ref=e313] [cursor=pointer]
+            - button "Reset to origin (0, 0)" [ref=e316] [cursor=pointer]
+            - button "Reset to Demo Data" [ref=e321] [cursor=pointer]
+          - generic:
+            - generic:
+              - generic: Drag tool to create
+              - generic: •
+              - generic: Shift+drag to marquee select
+              - generic: •
+              - generic: Drag canvas to pan
+              - generic: •
+              - generic: Scroll to zoom
+  - alert [ref=e327]

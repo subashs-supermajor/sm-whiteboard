@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 338" width="450" height="338">
+  <rect width="450" height="338" fill="#d6d7df"/>
+  <defs>
+    <g id="cloud">
+      <circle cx="0" cy="0" r="9" fill="#5d6390"/>
+      <circle cx="11" cy="-5" r="11" fill="#5d6390"/>
+      <circle cx="24" cy="0" r="9" fill="#5d6390"/>
+      <rect x="-6" y="0" width="36" height="9" rx="4.5" fill="#5d6390"/>
+    </g>
+    <g id="house">
+      <rect x="22" y="14" width="8" height="34" fill="#3f8f45"/>
+      <circle cx="26" cy="10" r="14" fill="#4aa64f"/>
+      <circle cx="17" cy="18" r="10" fill="#3f8f45"/>
+      <path d="M36 30 L58 12 L80 30 Z" fill="#e8505b"/>
+      <rect x="40" y="29" width="36" height="22" fill="#f4f1ea"/>
+      <rect x="54" y="36" width="9" height="15" fill="#5d8fd6"/>
+      <rect x="44" y="34" width="7" height="7" fill="#5d8fd6"/>
+      <rect x="66" y="34" width="7" height="7" fill="#5d8fd6"/>
+      <rect x="10" y="50" width="78" height="4" rx="2" fill="#3f8f45"/>
+    </g>
+  </defs>
+
+  <!-- Phone 1: welcome screen -->
+  <g transform="translate(70 22)">
+    <rect width="140" height="294" rx="14" fill="#36326a"/>
+    <rect x="8" y="8" width="16" height="4" rx="2" fill="#ffffff" opacity="0.5"/>
+    <rect x="116" y="8" width="16" height="4" rx="2" fill="#ffffff" opacity="0.5"/>
+    <use href="#cloud" x="22" y="70"/>
+    <use href="#cloud" x="88" y="78"/>
+    <use href="#house" x="22" y="78"/>
+    <text x="70" y="172" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff">Home schooling</text>
+    <text x="70" y="186" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.5" fill="#c9c8e6">Learn in the comfort</text>
+    <text x="70" y="195" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.5" fill="#c9c8e6">of your home</text>
+    <rect x="12" y="232" width="116" height="20" rx="3" fill="#ff6b81"/>
+    <text x="70" y="245" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="7" font-weight="700" fill="#ffffff">START</text>
+    <text x="70" y="270" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.5" fill="#c9c8e6">Read more</text>
+  </g>
+
+  <!-- Phone 2: sign in -->
+  <g transform="translate(240 22)">
+    <rect width="140" height="294" rx="14" fill="#36326a"/>
+    <rect x="8" y="8" width="16" height="4" rx="2" fill="#ffffff" opacity="0.5"/>
+    <rect x="116" y="8" width="16" height="4" rx="2" fill="#ffffff" opacity="0.5"/>
+    <use href="#cloud" x="18" y="70"/>
+    <use href="#cloud" x="84" y="74"/>
+    <use href="#house" x="22" y="78"/>
+    <rect x="12" y="158" width="116" height="20" rx="3" fill="#c9cad6"/>
+    <rect x="12" y="184" width="116" height="20" rx="3" fill="#c9cad6"/>
+    <rect x="12" y="232" width="116" height="20" rx="3" fill="#ff6b81"/>
+    <text x="70" y="245" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="7" font-weight="700" fill="#ffffff">SIGN IN</text>
+    <text x="70" y="270" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.5" fill="#c9c8e6">Don't have an account? Sign up</text>
+  </g>
+</svg>

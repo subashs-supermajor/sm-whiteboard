@@ -1,0 +1,15 @@
+IMDB listing
+
+Example file from the Film Marketing Plan template.
+
+This file shows how documents sit on a board next to your notes, images and links.
+
+Replace it with your own file: drag a file onto the board, or use Upload in the left toolbar.
+
+Summary
+
+Key points, decisions and next steps for the project go here.
+
+Owner: Project team
+
+Status: Draft

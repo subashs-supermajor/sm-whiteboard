@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="8" fill="#181f2c"/>
+  <defs>
+    <linearGradient id="smFaviconGrad" x1="6" y1="8" x2="26" y2="24" gradientUnits="userSpaceOnUse">
+      <stop stopColor="#38bdf8"/>
+      <stop offset="0.5" stopColor="#6366f1"/>
+      <stop offset="1" stopColor="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <path
+    d="M22 10.5C22 8.5 19.5 7 16 7C11.5 7 9 9.5 9 12.5C9 18 23 14 23 20C23 23.5 19.5 25 15.5 25C11 25 8.5 23 8.5 21"
+    stroke="url(#smFaviconGrad)"
+    strokeWidth="2.8"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+  />
+  <circle cx="23.5" cy="8.5" r="1.5" fill="#38bdf8"/>
+</svg>

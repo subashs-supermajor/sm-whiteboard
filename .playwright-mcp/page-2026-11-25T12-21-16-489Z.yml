@@ -1,0 +1,29 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - main [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - img "Super Major" [ref=e7]
+          - heading "Welcome back" [level=1] [ref=e8]
+          - paragraph [ref=e9]: Log in to your Milanote visual workspace
+        - generic [ref=e10]:
+          - generic [ref=e11]:
+            - generic [ref=e12]: Email address
+            - textbox "name@company.com" [ref=e17]
+          - generic [ref=e18]:
+            - generic [ref=e19]:
+              - generic [ref=e20]: Password
+              - link "Forgot password?" [ref=e21] [cursor=pointer]:
+                - /url: /forgot-password
+            - generic [ref=e22]:
+              - textbox "••••••••••••" [ref=e26]
+              - button "Show password" [ref=e27] [cursor=pointer]
+          - button "Log in to Workspace" [ref=e31] [cursor=pointer]
+        - generic [ref=e35]:
+          - text: Don't have an account?
+          - link "Create one now" [ref=e36] [cursor=pointer]:
+            - /url: /register
+        - link "← Return to Local Workspace" [ref=e38] [cursor=pointer]:
+          - /url: /
+    - contentinfo [ref=e39]: Visual Workspace Clone • Phase 2.11 Cloud Authentication
+  - alert [ref=e40]

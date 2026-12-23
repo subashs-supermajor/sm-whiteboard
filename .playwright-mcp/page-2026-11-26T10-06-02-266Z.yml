@@ -1,0 +1,231 @@
+- generic [active] [ref=e1]:
+  - alert [ref=e12]
+  - generic [ref=e13]:
+    - banner [ref=e14]:
+      - generic [ref=e16]:
+        - link "Super Major Super Major" [ref=e17] [cursor=pointer]:
+          - /url: /workspaces
+          - img "Super Major" [ref=e19]
+          - generic [ref=e20]: Super Major
+        - button "sasi's Workspace" [ref=e23] [cursor=pointer]
+        - navigation "Breadcrumb" [ref=e32]:
+          - button "Home" [ref=e34] [cursor=pointer]
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - button "Undo" [disabled] [ref=e38]
+          - button "Redo" [disabled] [ref=e42]
+        - button "AI" [pressed] [ref=e46] [cursor=pointer]
+        - button "Search (Cmd+K)" [ref=e51] [cursor=pointer]
+        - button "8 unread notifications" [ref=e56] [cursor=pointer]:
+          - generic "8 unread notifications" [ref=e60]: "8"
+        - button "Synced" [ref=e61]
+        - button "Export" [ref=e66] [cursor=pointer]
+        - button "Share" [ref=e73] [cursor=pointer]
+        - button "Keyboard Shortcuts (?)" [ref=e81] [cursor=pointer]
+        - generic "Sasikumar (sasi@supermajor.in)" [ref=e86] [cursor=pointer]: S
+    - generic [ref=e87]:
+      - complementary [ref=e88]:
+        - generic [ref=e89]:
+          - button "Drag me" [ref=e91]:
+            - generic [ref=e99]: Note
+          - button "Drag me" [ref=e101]:
+            - generic [ref=e108]: Link
+          - button "Drag me" [ref=e110]:
+            - generic [ref=e119]: To-do
+          - button "Drag me" [ref=e121]:
+            - generic [ref=e126]: Line
+          - button "Drag me" [ref=e128]:
+            - generic [ref=e135]: Board
+          - button "Drag me" [ref=e137]:
+            - generic [ref=e143]: Column
+          - button "More tools" [ref=e145] [cursor=pointer]
+          - button "Drag to add image" [ref=e152]:
+            - generic [ref=e159]: Add image
+          - button "Upload files" [ref=e161]:
+            - generic [ref=e166]: Upload
+          - button "Draw mode" [ref=e168]:
+            - generic [ref=e174]: Draw
+        - button "0 Trash" [ref=e177] [cursor=pointer]
+      - main [ref=e182]:
+        - generic [ref=e183]:
+          - generic:
+            - generic [ref=e184]:
+              - generic "Drag to connect" [ref=e185]
+              - generic "Drag to connect" [ref=e186]
+              - generic "Drag to connect" [ref=e187]
+              - generic "Drag to connect" [ref=e188]
+              - generic [ref=e189]:
+                - generic [ref=e190]:
+                  - button "Collapse column" [ref=e192] [cursor=pointer]
+                  - generic [ref=e195]:
+                    - generic "Double-click to rename column" [ref=e196]: New Column
+                    - generic [ref=e197]: 2 cards
+                  - button "Add note to column" [ref=e199] [cursor=pointer]
+                - generic [ref=e201]:
+                  - generic [ref=e202]:
+                    - generic "Drag to reorder or drag out onto canvas" [ref=e203]
+                    - button "Move out of column onto canvas" [ref=e211] [cursor=pointer]
+                    - textbox [ref=e219]:
+                      - paragraph [ref=e220]: New note
+                  - generic [ref=e221]:
+                    - generic "Drag to reorder or drag out onto canvas" [ref=e222]
+                    - button "Move out of column onto canvas" [ref=e230] [cursor=pointer]
+                    - textbox [ref=e238]:
+                      - paragraph [ref=e239]: Just a plain sentence pasted
+              - generic "Drag to resize" [ref=e240]
+            - generic [ref=e244]:
+              - generic "Drag to connect" [ref=e245]
+              - generic "Drag to connect" [ref=e246]
+              - generic "Drag to connect" [ref=e247]
+              - generic "Drag to connect" [ref=e248]
+              - generic "Double-click to open full file" [ref=e249] [cursor=pointer]:
+                - generic [ref=e251]:
+                  - generic "Select the card, then click again to interact" [ref=e252]
+                  - iframe [ref=e253]:
+                    - generic [ref=f1e3]:
+                      - link [ref=f1e5] [cursor=pointer]:
+                        - /url: //support.google.com/docs/
+                        - img "Google logo" [ref=f1e6]
+                      - generic [ref=f1e7]:
+                        - paragraph [ref=f1e8]: Sorry, the file you have requested does not exist.
+                        - paragraph [ref=f1e9]: Make sure that you have the correct URL and that the file exists.
+                        - generic [ref=f1e10]:
+                          - paragraph [ref=f1e11]:
+                            - strong [ref=f1e12]: Get stuff done with Google Drive
+                          - paragraph [ref=f1e13]: Apps in Google Drive make it easy to create, store and share online documents, spreadsheets, presentations and more.
+                          - paragraph [ref=f1e14]:
+                            - text: Learn more at
+                            - link "drive.google.com/start/apps" [ref=f1e15] [cursor=pointer]:
+                              - /url: https://drive.google.com/start/apps
+                            - text: .
+                - generic [ref=e254]:
+                  - generic [ref=e257]: W
+                  - generic [ref=e258]:
+                    - generic "Google Doc.docx" [ref=e259]
+                    - generic [ref=e260]:
+                      - link "Download" [ref=e261]:
+                        - /url: https://docs.google.com/document/d/1AbCdEfGhIjKlMnOpQrStUv/edit
+                      - generic [ref=e262]: "-"
+                      - button "Open" [ref=e263]
+              - generic "Drag to resize" [ref=e264]
+            - generic [ref=e268]:
+              - generic "Drag to connect" [ref=e269]
+              - generic "Drag to connect" [ref=e270]
+              - generic "Drag to connect" [ref=e271]
+              - generic "Drag to connect" [ref=e272]
+              - generic [ref=e273]:
+                - button "Select Moodboard (Double-click for templates)" [ref=e274] [cursor=pointer]
+                - generic "Click to select, double-click to rename" [ref=e279] [cursor=pointer]: Moodboard
+                - generic [ref=e280]: 0 cards
+              - generic "Drag to resize" [ref=e281]
+            - generic [ref=e285]:
+              - generic "Drag to connect" [ref=e286]
+              - generic "Drag to connect" [ref=e287]
+              - generic "Drag to connect" [ref=e288]
+              - generic "Drag to connect" [ref=e289]
+              - generic [ref=e290]:
+                - button "Select Havells (Double-click for templates)" [ref=e291] [cursor=pointer]
+                - generic "Click to select, double-click to rename" [ref=e298] [cursor=pointer]: Havells
+                - generic [ref=e299]: 31 cards
+              - generic "Drag to resize" [ref=e300]
+            - generic [ref=e304]:
+              - generic "Drag to connect" [ref=e305]
+              - generic "Drag to connect" [ref=e306]
+              - generic "Drag to connect" [ref=e307]
+              - generic "Drag to connect" [ref=e308]
+              - generic [ref=e309]:
+                - button "Select Whistle (Double-click for templates)" [ref=e310] [cursor=pointer]
+                - generic "Click to select, double-click to rename" [ref=e313] [cursor=pointer]: Whistle
+                - generic [ref=e314]: 2 cards
+              - generic "Drag to resize" [ref=e315]
+            - generic [ref=e319]:
+              - generic "Drag to connect" [ref=e320]
+              - generic "Drag to connect" [ref=e321]
+              - generic "Drag to connect" [ref=e322]
+              - generic "Drag to connect" [ref=e323]
+              - generic "Double-click to open full file" [ref=e324] [cursor=pointer]:
+                - generic [ref=e326]:
+                  - generic "Select the card, then click again to interact" [ref=e327]
+                  - iframe [ref=e328]:
+                    - generic:
+                      - generic "Showing viewer." [ref=f2e1]:
+                        - generic "Displaying dummy.pdf."
+                        - generic [ref=f2e2]:
+                          - generic [ref=f2e3]:
+                            - generic "Page 1 of 1" [ref=f2e4]:
+                              - generic [ref=f2e5]: Page
+                              - textbox "Page is 1" [ref=f2e7]: "1"
+                              - generic [ref=f2e8]: /
+                              - generic [ref=f2e9]: "1"
+                            - generic [ref=f2e10]:
+                              - button "Zoom out" [disabled] [ref=f2e11]
+                              - button "Fit to width" [ref=f2e13] [cursor=pointer]
+                              - button "Zoom in" [ref=f2e15] [cursor=pointer]
+                          - main [ref=f2e17]:
+                            - generic [ref=f2e18]:
+                              - textbox [aria-hidden] [ref=f2e19]
+                              - document [ref=f2e21]:
+                                - generic:
+                                  - generic:
+                                    - heading "Page 1 of 1" [level=2]
+                                    - paragraph: Dummy PDF file
+                              - generic [aria-hidden] [ref=f2e23]:
+                                - textbox [ref=f2e26]:
+                                  - /placeholder: Find in document
+                                - button [ref=f2e29] [cursor=pointer]
+                                - button [ref=f2e31] [cursor=pointer]
+                                - button [ref=f2e33] [cursor=pointer]
+                        - button "Pop-out" [ref=f2e37] [cursor=pointer]
+                      - generic [ref=f2e39]: Loading dummy.pdf. Page 1 Page 1 of 1
+                - generic [ref=e329]:
+                  - generic [ref=e332]: pdf
+                  - generic [ref=e333]:
+                    - generic "dummy.pdf" [ref=e334]
+                    - generic [ref=e335]:
+                      - link "Download" [ref=e336]:
+                        - /url: https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf
+                      - generic [ref=e337]: "-"
+                      - button "Open" [ref=e338]
+              - generic "Drag to resize" [ref=e339]
+      - complementary "AI assistant" [ref=e343]:
+        - generic [ref=e344]:
+          - generic [ref=e348]: AI assistant
+          - button "Close" [ref=e349] [cursor=pointer]
+        - generic [ref=e353]:
+          - combobox "AI" [ref=e354] [cursor=pointer]:
+            - option "Claude (no key)" [disabled] [selected]
+            - option "ChatGPT (no key)" [disabled]
+            - option "Gemini (no key)" [disabled]
+          - combobox "Model" [ref=e355] [cursor=pointer]:
+            - option "Claude Opus 5.5 · Best all-round quality" [selected]
+            - option "Claude Sonnet 5.5 · Fast and capable"
+            - option "Claude Haiku 5.5 · Fastest, lowest cost"
+            - option "Claude Fable 5.2 · Most capable, highest cost"
+        - generic [ref=e357]:
+          - paragraph [ref=e358]: No AI is set up yet
+          - paragraph [ref=e359]:
+            - text: Add at least one API key to
+            - code [ref=e360]: .env.local
+            - text: ", then restart the app:"
+          - list [ref=e361]:
+            - listitem [ref=e362]:
+              - code [ref=e363]: ANTHROPIC_API_KEY
+              - text: for Claude
+            - listitem [ref=e364]:
+              - code [ref=e365]: OPENAI_API_KEY
+              - text: for ChatGPT
+            - listitem [ref=e366]:
+              - code [ref=e367]: GEMINI_API_KEY
+              - text: for Gemini
+        - generic [ref=e369] [cursor=pointer]:
+          - checkbox "Let the AI read this board" [checked] [ref=e370]
+          - text: Let the AI read this board
+        - generic [ref=e371]:
+          - generic [ref=e372]:
+            - textbox "Ask anything…" [disabled] [ref=e373]
+            - generic [ref=e374]:
+              - generic [ref=e375]:
+                - button "Chat" [ref=e376] [cursor=pointer]
+                - button "Create cards" [ref=e379] [cursor=pointer]
+              - button "Send (Enter)" [disabled] [ref=e385]
+          - paragraph [ref=e388]: Claude can make mistakes. Check important facts.

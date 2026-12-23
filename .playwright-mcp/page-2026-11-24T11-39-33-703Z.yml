@@ -1,0 +1,72 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - complementary [ref=f4e4]:
+      - link "M Milanote Admin Control Center" [ref=f4e6] [cursor=pointer]:
+        - /url: /admin/dashboard
+        - generic [ref=f4e7]: M
+        - generic [ref=f4e8]:
+          - generic [ref=f4e9]:
+            - generic [ref=f4e10]: Milanote
+            - generic [ref=f4e11]: Admin
+          - generic [ref=f4e12]: Control Center
+      - navigation [ref=f4e13]:
+        - generic [ref=f4e14]: Management
+        - link "Dashboard" [ref=f4e15] [cursor=pointer]:
+          - /url: /admin/dashboard
+        - link "Users" [ref=f4e22] [cursor=pointer]:
+          - /url: /admin/users
+        - link "Workspaces" [ref=f4e29] [cursor=pointer]:
+          - /url: /admin/workspaces
+        - link "Boards" [ref=f4e33] [cursor=pointer]:
+          - /url: /admin/boards
+        - link "Assets & Storage" [ref=f4e39] [cursor=pointer]:
+          - /url: /admin/assets
+        - link "Audit Activity" [ref=f4e46] [cursor=pointer]:
+          - /url: /admin/activity
+        - link "Roles & Access" [ref=f4e50] [cursor=pointer]:
+          - /url: /admin/roles
+        - link "App Settings" [ref=f4e55] [cursor=pointer]:
+          - /url: /admin/settings
+        - link "Admin Profile" [ref=f4e60] [cursor=pointer]:
+          - /url: /admin/profile
+      - generic [ref=f4e66]:
+        - link "Open Canvas App" [ref=f4e67] [cursor=pointer]:
+          - /url: /
+        - button "Sign Out Admin" [ref=f4e77] [cursor=pointer]
+    - generic [ref=f4e82]:
+      - banner [ref=f4e83]:
+        - generic [ref=f4e85]:
+          - generic [ref=f4e86]: Admin
+          - generic [ref=f4e87]: /
+          - heading "Workspaces" [level=1] [ref=f4e88]
+        - generic [ref=f4e89]:
+          - generic [ref=f4e90]: System Healthy
+          - generic [ref=f4e93]:
+            - generic [ref=f4e94]: SA
+            - generic [ref=f4e95]:
+              - generic [ref=f4e96]: sasi@supermajor.in
+              - generic [ref=f4e97]: Super Administrator
+      - main [ref=f4e98]:
+        - generic [ref=f4e99]:
+          - generic [ref=f4e100]:
+            - generic [ref=f4e101]:
+              - heading "Workspace Management" [level=1] [ref=f4e102]
+              - paragraph [ref=f4e106]: Overview of all workspaces, team organizations, member allocations, and root permissions.
+            - button "Reload" [disabled] [ref=f4e107] [cursor=pointer]
+          - generic [ref=f4e260]:
+            - generic [ref=f4e261]: Workspace deleted successfully.
+            - button [ref=f4e262] [cursor=pointer]
+          - textbox "Search workspaces by name, slug or owner email..." [ref=f4e119]
+          - table [ref=f4e122]:
+            - rowgroup [ref=f4e123]:
+              - row [ref=f4e124]:
+                - columnheader "Workspace Name & Slug" [ref=f4e125]
+                - columnheader "Owner" [ref=f4e126]
+                - columnheader "Members" [ref=f4e127]
+                - columnheader "Boards" [ref=f4e128]
+                - columnheader "Created" [ref=f4e129]
+                - columnheader "Actions" [ref=f4e130]
+            - rowgroup [ref=f4e131]:
+              - row [ref=f4e266]:
+                - cell "Loading workspaces..." [ref=f4e267]
+  - alert [ref=f4e248]

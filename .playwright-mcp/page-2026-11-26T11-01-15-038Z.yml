@@ -1,0 +1,19 @@
+- generic [active] [ref=f43e1]:
+  - generic [ref=f43e2]:
+    - banner [ref=f43e3]:
+      - generic [ref=f43e4]:
+        - link "Super Major Super Major" [ref=f43e5] [cursor=pointer]:
+          - /url: /
+          - img "Super Major" [ref=f43e6]
+          - generic [ref=f43e7]: Super Major
+        - generic [ref=f43e9]: Workspaces
+      - button "Notifications" [ref=f43e12] [cursor=pointer]
+    - main [ref=f43e16]:
+      - generic [ref=f43e17]:
+        - generic [ref=f43e18]:
+          - generic [ref=f43e19]: Workspace Hub
+          - heading "Choose your Workspace" [level=1] [ref=f43e24]
+          - paragraph [ref=f43e25]: Select a workspace to open your visual boards and work with your team.
+        - button "New Workspace" [ref=f43e26] [cursor=pointer]
+      - generic [ref=f43e29]: Loading your workspaces...
+  - alert [ref=f43e33]

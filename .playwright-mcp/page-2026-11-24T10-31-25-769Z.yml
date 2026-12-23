@@ -1,0 +1,94 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - button "Return to Home" [ref=e6] [cursor=pointer]
+          - navigation "Breadcrumb" [ref=e12]:
+            - button "Home" [ref=e14] [cursor=pointer]
+          - button "Add or open Moodboard" [ref=e18] [cursor=pointer]
+        - button "Refer a friend, get more space" [ref=e21] [cursor=pointer]
+      - generic [ref=e27]:
+        - button "Templates" [ref=e28] [cursor=pointer]
+        - button "Search (Cmd+K)" [ref=e33] [cursor=pointer]
+        - button "Notifications" [ref=e38] [cursor=pointer]
+        - button "Export" [ref=e45] [cursor=pointer]
+        - button "Share" [ref=e52] [cursor=pointer]
+        - button "Help & Shortcuts" [ref=e60] [cursor=pointer]
+        - button "U" [ref=e65] [cursor=pointer]
+    - generic [ref=e66]:
+      - complementary [ref=e67]:
+        - generic [ref=e68]:
+          - button "Drag to add note" [ref=e70]:
+            - generic [ref=e78]: Note
+          - button "Drag to add link" [ref=e80]:
+            - generic [ref=e87]: Link
+          - button "Drag to add to-do" [ref=e89]:
+            - generic [ref=e98]: To-do
+          - button "Drag to connect cards" [ref=e100]:
+            - generic [ref=e105]: Line
+          - button "Drag to add board" [ref=e107]:
+            - generic [ref=e114]: Board
+          - button "Drag to add column" [ref=e116]:
+            - generic [ref=e122]: Column
+          - button "More tools" [ref=e124] [cursor=pointer]
+          - button "Drag to add image" [ref=e131]:
+            - generic [ref=e138]: Add image
+          - button "Upload files" [ref=e140]:
+            - generic [ref=e145]: Upload
+          - button "Draw mode" [ref=e147]:
+            - generic [ref=e153]: Draw
+        - button "0 Trash" [ref=e156] [cursor=pointer]
+      - main [ref=e161]:
+        - generic [ref=e162]:
+          - generic:
+            - generic [ref=e163]:
+              - generic "Drag to connect" [ref=e164]
+              - generic "Drag to connect" [ref=e165]
+              - generic "Drag to connect" [ref=e166]
+              - generic "Drag to connect" [ref=e167]
+              - generic [ref=e168]:
+                - button "Open Mood Board" [ref=e169] [cursor=pointer]:
+                  - generic [ref=e170]: M
+                - generic "Double-click to rename" [ref=e171]: Mood Board
+                - generic [ref=e172]: 8 cards
+            - generic [ref=e173]:
+              - generic "Drag to connect" [ref=e174]
+              - generic "Drag to connect" [ref=e175]
+              - generic "Drag to connect" [ref=e176]
+              - generic "Drag to connect" [ref=e177]
+              - generic [ref=e178]:
+                - button "Open Whistle Final" [ref=e179] [cursor=pointer]:
+                  - generic [ref=e180]: W
+                - generic "Double-click to rename" [ref=e181]: Whistle Final
+                - generic [ref=e182]: 13 cards
+            - generic [ref=e183]:
+              - generic "Drag to connect" [ref=e184]
+              - generic "Drag to connect" [ref=e185]
+              - generic "Drag to connect" [ref=e186]
+              - generic "Drag to connect" [ref=e187]
+              - generic [ref=e188]:
+                - button "Open Weekly Plan" [ref=e189] [cursor=pointer]:
+                  - generic [ref=e190]: W
+                - generic "Double-click to rename" [ref=e191]: Weekly Plan
+                - generic [ref=e192]: 21 cards
+          - generic [ref=e193]:
+            - button "Undo (Ctrl+Z)" [disabled] [ref=e194]
+            - button "Redo (Ctrl+Shift+Z)" [disabled] [ref=e198]
+            - button "Zoom Out" [ref=e203] [cursor=pointer]
+            - button "100%" [ref=e205] [cursor=pointer]
+            - button "Zoom In" [ref=e206] [cursor=pointer]
+            - button "Reset to origin (0, 0)" [ref=e209] [cursor=pointer]
+            - button "Reset to Demo Data" [ref=e214] [cursor=pointer]
+          - generic:
+            - generic:
+              - generic: Drag tool to create
+              - generic: •
+              - generic: Shift+drag to marquee select
+              - generic: •
+              - generic: Drag canvas to pan
+              - generic: •
+              - generic: Scroll to zoom
+              - generic: •
+              - generic: Swipe or arrow keys to move
+  - alert [ref=e220]

@@ -1,0 +1,121 @@
+- generic [active] [ref=f43e1]:
+  - generic [ref=f43e2]:
+    - banner [ref=f43e3]:
+      - generic [ref=f43e4]:
+        - link "Super Major Super Major" [ref=f43e5] [cursor=pointer]:
+          - /url: /
+          - img "Super Major" [ref=f43e6]
+          - generic [ref=f43e7]: Super Major
+        - generic [ref=f43e9]: Workspaces
+      - generic [ref=f43e10]:
+        - generic [ref=f43e34]:
+          - button "1 Online" [ref=f43e35] [cursor=pointer]
+          - button "DB Storage %" [ref=f43e45] [cursor=pointer]:
+            - generic [ref=f43e50]: DB Storage
+            - generic [ref=f43e51]: "%"
+        - button "8 unread notifications" [ref=f43e52] [cursor=pointer]:
+          - generic "8 unread notifications" [ref=f43e53]: "8"
+        - button "S" [ref=f43e55] [cursor=pointer]
+    - main [ref=f43e16]:
+      - generic [ref=f43e56]:
+        - generic [ref=f43e64]:
+          - generic [ref=f43e65]:
+            - generic [ref=f43e66]: Active Users
+            - generic [ref=f43e67]: 1 Online Now
+          - paragraph [ref=f43e68]: Real-time active status for Super Admins (sasi@supermajor.in)
+        - generic [ref=f43e69]:
+          - generic [ref=f43e70]: Sasikumar (You)
+          - button "View all (9) →" [ref=f43e73] [cursor=pointer]
+      - generic [ref=f43e17]:
+        - generic [ref=f43e18]:
+          - generic [ref=f43e19]: Workspace Hub
+          - heading "Choose your Workspace" [level=1] [ref=f43e24]
+          - paragraph [ref=f43e25]: Select a workspace to open your visual boards and work with your team.
+        - button "New Workspace" [ref=f43e26] [cursor=pointer]
+      - textbox "Search workspaces..." [ref=f43e78]
+      - generic [ref=f43e29]:
+        - generic [ref=f43e79]:
+          - generic [ref=f43e80]:
+            - generic [ref=f43e81]:
+              - generic [ref=f43e82]: A
+              - generic [ref=f43e83]: Member
+            - heading "admin's Workspace" [level=3] [ref=f43e85]
+            - paragraph [ref=f43e86]: Created 11/24/2026
+          - generic [ref=f43e87]:
+            - button "View members" [ref=f43e89] [cursor=pointer]
+            - button "Open Workspace" [ref=f43e95] [cursor=pointer]
+        - generic [ref=f43e99]:
+          - generic [ref=f43e100]:
+            - generic [ref=f43e101]:
+              - generic [ref=f43e102]: S
+              - generic [ref=f43e103]: Owner
+            - heading "sasi's Workspace" [level=3] [ref=f43e105]
+            - paragraph [ref=f43e106]: Created 11/24/2026
+          - generic [ref=f43e107]:
+            - generic [ref=f43e108]:
+              - button "Manage members" [ref=f43e109] [cursor=pointer]
+              - button "Rename workspace" [ref=f43e115] [cursor=pointer]
+              - button "Delete workspace" [ref=f43e118] [cursor=pointer]
+            - button "Open Workspace" [ref=f43e122] [cursor=pointer]
+        - generic [ref=f43e126]:
+          - generic [ref=f43e127]:
+            - generic [ref=f43e128]:
+              - generic [ref=f43e129]: S
+              - generic [ref=f43e130]: Member
+            - heading "subash.s's Workspace" [level=3] [ref=f43e132]
+            - paragraph [ref=f43e133]: Created 11/24/2026
+          - generic [ref=f43e134]:
+            - button "View members" [ref=f43e136] [cursor=pointer]
+            - button "Open Workspace" [ref=f43e142] [cursor=pointer]
+        - generic [ref=f43e146]:
+          - generic [ref=f43e147]:
+            - generic [ref=f43e148]:
+              - generic [ref=f43e149]: V
+              - generic [ref=f43e150]: Member
+            - heading "vignesh.g's Workspace" [level=3] [ref=f43e152]
+            - paragraph [ref=f43e153]: Created 11/24/2026
+          - generic [ref=f43e154]:
+            - button "View members" [ref=f43e156] [cursor=pointer]
+            - button "Open Workspace" [ref=f43e162] [cursor=pointer]
+        - generic [ref=f43e166]:
+          - generic [ref=f43e167]:
+            - generic [ref=f43e168]:
+              - generic [ref=f43e169]: G
+              - generic [ref=f43e170]: Member
+            - heading "gvads1234's Workspace" [level=3] [ref=f43e172]
+            - paragraph [ref=f43e173]: Created 11/24/2026
+          - generic [ref=f43e174]:
+            - button "View members" [ref=f43e176] [cursor=pointer]
+            - button "Open Workspace" [ref=f43e182] [cursor=pointer]
+        - generic [ref=f43e186]:
+          - generic [ref=f43e187]:
+            - generic [ref=f43e188]:
+              - generic [ref=f43e189]: F
+              - generic [ref=f43e190]: Member
+            - heading "feri.abishek's Workspace" [level=3] [ref=f43e192]
+            - paragraph [ref=f43e193]: Created 11/24/2026
+          - generic [ref=f43e194]:
+            - button "View members" [ref=f43e196] [cursor=pointer]
+            - button "Open Workspace" [ref=f43e202] [cursor=pointer]
+        - generic [ref=f43e206]:
+          - generic [ref=f43e207]:
+            - generic [ref=f43e208]:
+              - generic [ref=f43e209]: T
+              - generic [ref=f43e210]: Member
+            - heading "Testing Hub" [level=3] [ref=f43e212]
+            - paragraph [ref=f43e213]: Created 11/25/2026
+          - generic [ref=f43e214]:
+            - button "View members" [ref=f43e216] [cursor=pointer]
+            - button "Open Workspace" [ref=f43e222] [cursor=pointer]
+        - generic [ref=f43e226]:
+          - generic [ref=f43e227]:
+            - generic [ref=f43e228]:
+              - generic [ref=f43e229]: A
+              - generic [ref=f43e230]: Member
+            - heading "ANISH L's Workspace" [level=3] [ref=f43e232]
+            - paragraph [ref=f43e233]: Created 11/26/2026
+          - generic [ref=f43e234]:
+            - button "View members" [ref=f43e236] [cursor=pointer]
+            - button "Open Workspace" [ref=f43e242] [cursor=pointer]
+        - button "Create new workspace" [ref=f43e246] [cursor=pointer]
+  - alert [ref=f43e33]

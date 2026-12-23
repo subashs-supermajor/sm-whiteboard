@@ -1,0 +1,33 @@
+- generic [ref=f1e1]:
+  - alert [ref=f1e179]: Log In — Milanote Clone
+  - generic [ref=f1e196]:
+    - banner [ref=f1e197]:
+      - link "Milanote" [ref=f1e198] [cursor=pointer]:
+        - /url: /
+    - main [ref=f1e205]:
+      - generic [ref=f1e206]:
+        - generic [ref=f1e207]:
+          - heading "Welcome back" [level=1] [ref=f1e208]
+          - paragraph [ref=f1e209]: Log in to your Milanote visual workspace
+        - generic [ref=f1e210]:
+          - generic [ref=f1e211]:
+            - generic [ref=f1e212]: Email address
+            - textbox "name@company.com" [active] [ref=f1e217]
+          - generic [ref=f1e218]:
+            - generic [ref=f1e219]:
+              - generic [ref=f1e220]: Password
+              - link "Forgot password?" [ref=f1e221] [cursor=pointer]:
+                - /url: /forgot-password
+            - generic [ref=f1e222]:
+              - textbox "••••••••••••" [ref=f1e226]
+              - button "Show password" [ref=f1e227] [cursor=pointer]
+          - button "Log in to Workspace" [ref=f1e231] [cursor=pointer]
+          - generic [ref=f1e235]: Or continue with
+          - button "Continue with Google" [ref=f1e240] [cursor=pointer]
+        - generic [ref=f1e247]:
+          - text: Don't have an account?
+          - link "Create one now" [ref=f1e248] [cursor=pointer]:
+            - /url: /register
+        - link "← Return to Local Workspace" [ref=f1e250] [cursor=pointer]:
+          - /url: /
+    - contentinfo [ref=f1e251]: Visual Workspace Clone • Phase 2.11 Cloud Authentication

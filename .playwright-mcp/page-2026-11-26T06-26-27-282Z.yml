@@ -1,0 +1,7 @@
+- generic [active] [ref=f8e1]:
+  - generic [ref=f8e3]:
+    - img "Super Major" [ref=f8e6]
+    - generic [ref=f8e7]:
+      - generic [ref=f8e8]: Super Major
+      - generic [ref=f8e9]: Loading
+  - alert [ref=f8e12]

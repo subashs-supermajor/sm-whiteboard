@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next'
+import { SpeedInsights } from '@vercel/speed-insights/next'
 import './globals.css'
 import { PreferencesEffects } from '@/components/settings/PreferencesEffects'
 
@@ -34,6 +35,7 @@ export default function RootLayout({
       <body className="antialiased overflow-hidden w-screen h-screen touch-none">
         <PreferencesEffects />
         {children}
+        <SpeedInsights />
       </body>
     </html>
   )

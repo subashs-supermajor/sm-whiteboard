@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { adminOrThrow, currentUser, UUID_RE } from '@/lib/sharing/shareServer'
 import { SIGNED_URL_SECONDS } from '@/lib/cloud/assetRepository'
+import { isSuperAdminEmail } from '@/lib/admin/adminShared'
 
 const MAX_PATHS = 200
 
@@ -35,12 +36,14 @@ export async function POST(req: NextRequest) {
 
     const { data: profile } = await admin
       .from('profiles')
-      .select('is_super_admin')
+      .select('app_role')
       .eq('id', user.id)
       .maybeSingle()
 
     const isSuperAdmin =
-      Boolean((profile as { is_super_admin?: boolean } | null)?.is_super_admin) ||
+      (profile as { app_role?: string } | null)?.app_role === 'super_admin' ||
+      user.app_metadata?.app_role === 'super_admin' ||
+      isSuperAdminEmail(email) ||
       (envAdmin !== '' && email === envAdmin)
 
     let allowedPaths = paths

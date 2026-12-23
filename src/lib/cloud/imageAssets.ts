@@ -53,13 +53,61 @@ export async function uploadImageToCloudIfActive(
 export const uploadMediaToCloudIfActive = uploadImageToCloudIfActive
 
 const signedUrlCache = new Map<string, { url: string; expiresAt: number }>()
+const pendingBatch = new Map<string, Array<(url: string | null) => void>>()
+let batchTimer: ReturnType<typeof setTimeout> | null = null
+
+async function flushSignBatch(): Promise<void> {
+  batchTimer = null
+  const entries = Array.from(pendingBatch.entries())
+  pendingBatch.clear()
+  if (entries.length === 0) return
+
+  const paths = entries.map(([p]) => p)
+  let urls: Record<string, string> = {}
+  try {
+    const res = await fetch('/api/assets/sign', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ storagePaths: paths }),
+    })
+    if (res.ok) {
+      const data = (await res.json()) as { urls?: Record<string, string> }
+      urls = data.urls ?? {}
+    }
+  } catch {
+    // ignore network errors
+  }
+
+  for (const [path, resolvers] of entries) {
+    const signed = urls[path] || null
+    if (signed) {
+      signedUrlCache.set(path, {
+        url: signed,
+        expiresAt: Date.now() + (SIGNED_URL_SECONDS - 60) * 1000,
+      })
+    }
+    for (const resolve of resolvers) resolve(signed)
+  }
+}
+
+function requestServerSignedUrl(storagePath: string): Promise<string | null> {
+  if (typeof window === 'undefined') return Promise.resolve(null)
+  return new Promise((resolve) => {
+    const list = pendingBatch.get(storagePath)
+    if (list) list.push(resolve)
+    else pendingBatch.set(storagePath, [resolve])
+    if (!batchTimer) {
+      batchTimer = setTimeout(() => void flushSignBatch(), 15)
+    }
+  })
+}
 
 /** Signed URL for a stored image, cached until shortly before it expires. */
 export async function resolveCloudImageUrl(storagePath: string): Promise<string | null> {
   const cached = signedUrlCache.get(storagePath)
   if (cached && cached.expiresAt > Date.now()) return cached.url
 
-  const url = await getSignedAssetUrl(storagePath, SIGNED_URL_SECONDS)
+  const url = (await getSignedAssetUrl(storagePath, SIGNED_URL_SECONDS)) ?? (await requestServerSignedUrl(storagePath))
   if (url) {
     signedUrlCache.set(storagePath, { url, expiresAt: Date.now() + (SIGNED_URL_SECONDS - 60) * 1000 })
   }

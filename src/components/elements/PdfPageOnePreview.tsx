@@ -89,7 +89,7 @@ export function PdfPageOnePreview({ src, fileName, onAspectRatio }: PdfPageOnePr
         <img
           src={pageUrl}
           alt={`${fileName} — Page ${currentPage}`}
-          className="w-full h-full object-contain select-none pointer-events-none block bg-white"
+          className="w-full h-full object-fill select-none pointer-events-none block bg-white"
         />
         {numPages > 1 && (
           <>

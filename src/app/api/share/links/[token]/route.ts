@@ -79,10 +79,13 @@ export async function POST(req: NextRequest, { params }: { params: Promise<{ tok
     const clientVisitorName = typeof body.visitorName === 'string' && body.visitorName.trim() ? body.visitorName.trim() : null
     const viewerDisplayName = viewer?.name || clientVisitorName || (user?.email ? user.email : 'Anonymous visitor')
 
+    let effectiveRole: 'editor' | 'viewer' = link.role
     if (link.role === 'editor') {
       if (!user) return NextResponse.json({ signInRequired: true, ...intro }, { status: 401 })
       // The owner opening their own link is not a new editor
-      if (board?.owner_id !== user.id) await recordEditor(admin, link.boardId, user.id, user.email)
+      if (board?.owner_id !== user.id) {
+        effectiveRole = await recordEditor(admin, link.boardId, user.id, user.email)
+      }
     }
 
     if (link.role === 'viewer' && body.countView === true && board?.owner_id !== user?.id) {
@@ -135,7 +138,7 @@ export async function POST(req: NextRequest, { params }: { params: Promise<{ tok
     data.elements = await withViewableImages(admin, data.elements)
 
     return NextResponse.json({
-      role: link.role,
+      role: effectiveRole,
       ...intro,
       board: data,
       viewer,
@@ -217,31 +220,46 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ toke
   }
 }
 
-/** The editor's access is written down so the owner can see who joined */
-async function recordEditor(admin: Admin, boardId: string, userId: string, email?: string | null) {
+/** Records acceptance and returns the invitee's effective role ('editor' | 'viewer') */
+async function recordEditor(admin: Admin, boardId: string, userId: string, email?: string | null): Promise<'editor' | 'viewer'> {
   const now = new Date().toISOString()
   if (email) {
+    const cleanEmail = email.toLowerCase()
     await admin
       .from('board_shares')
-      .update({ accepted_at: now })
+      .update({ accepted_at: now, user_id: userId })
       .eq('board_id', boardId)
       .eq('access_type', 'invite')
-      .eq('invited_email', email.toLowerCase())
+      .eq('invited_email', cleanEmail)
+      .is('revoked_at', null)
       .is('accepted_at', null)
+
+    const { data: emailShare } = await admin
+      .from('board_shares')
+      .select('role')
+      .eq('board_id', boardId)
+      .eq('access_type', 'invite')
+      .eq('invited_email', cleanEmail)
+      .is('revoked_at', null)
+      .maybeSingle()
+    if (emailShare?.role === 'viewer') return 'viewer'
+    if (emailShare?.role === 'editor') return 'editor'
   }
   const { data: existing } = await admin
     .from('board_shares')
-    .select('id')
+    .select('id, role')
     .eq('board_id', boardId)
     .eq('access_type', 'invite')
     .eq('user_id', userId)
     .is('revoked_at', null)
     .maybeSingle()
-  if (!existing) {
-    await admin
-      .from('board_shares')
-      .insert({ board_id: boardId, user_id: userId, role: 'editor', access_type: 'invite', accepted_at: now })
+  if (existing) {
+    return existing.role === 'viewer' ? 'viewer' : 'editor'
   }
+  await admin
+    .from('board_shares')
+    .insert({ board_id: boardId, user_id: userId, role: 'editor', access_type: 'invite', accepted_at: now })
+  return 'editor'
 }
 
 const MAX_SAVE_ELEMENTS = 5000
@@ -257,14 +275,19 @@ export async function PUT(req: NextRequest, { params }: { params: Promise<{ toke
     if (settings.edit_token !== token) throw notFound()
     const user = await currentUser()
     if (!user) throw new ShareError('Sign in to save your changes.', 401)
-
+    const { data: tree, root } = await loadBoardTree(admin, link.boardId)
+    if (root.owner_id !== user.id) {
+      const inviteRole = await recordEditor(admin, link.boardId, user.id, user.email)
+      if (inviteRole === 'viewer') {
+        throw new ShareError('Your access on this board is Viewer (read-only).', 403)
+      }
+    }
+    const known = new Set(tree.boards.map((b) => b.id))
     const body = (await req.json().catch(() => ({}))) as {
       boards?: { id?: unknown; title?: unknown; parentId?: unknown }[]
       upserts?: CanvasElement[]
       deletes?: unknown[]
     }
-    const { data: tree, root } = await loadBoardTree(admin, link.boardId)
-    const known = new Set(tree.boards.map((b) => b.id))
 
     // Boards: rename shared ones, add new ones inside the shared board
     const incomingBoards = (Array.isArray(body.boards) ? body.boards : []).filter(

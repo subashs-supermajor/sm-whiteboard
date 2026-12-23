@@ -234,6 +234,33 @@ export function ShareBoardModal({ isOpen, onClose, targetBoardId }: ShareBoardMo
     }
   }
 
+  const changeInviteRole = async (email: string, role: 'editor' | 'viewer') => {
+    setBusy(true)
+    setInviteMsg(null)
+    try {
+      const res = await fetch(`/api/share/boards/${boardId}/invites`, {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, role }),
+      })
+      const data = await res.json().catch(() => ({}))
+      if (!res.ok) throw new Error(data.error || 'Could not update role.')
+      setState((prev) =>
+        prev
+          ? {
+              ...prev,
+              invites: prev.invites.map((i) => (i.email === email ? { ...i, role } : i)),
+            }
+          : prev
+      )
+      setInviteMsg({ tone: 'ok', text: `Updated ${email} to ${role === 'viewer' ? 'Viewer' : 'Editor'}.` })
+    } catch (err) {
+      setInviteMsg({ tone: 'error', text: err instanceof Error ? err.message : 'Could not update role.' })
+    } finally {
+      setBusy(false)
+    }
+  }
+
   const removeInvite = async (email: string) => {
     setBusy(true)
     try {
@@ -370,7 +397,17 @@ export function ShareBoardModal({ isOpen, onClose, targetBoardId }: ShareBoardMo
                     {ed.email[0].toUpperCase()}
                   </span>
                   <span className="truncate flex-1">{ed.email}</span>
-                  <span className="text-[11px] text-milanote-muted">Editor · {ed.accepted ? 'joined' : 'pending'}</span>
+                  <span className="text-[11px] text-milanote-muted shrink-0">{ed.accepted ? 'joined' : 'pending'}</span>
+                  <select
+                    aria-label={`Role for ${ed.email}`}
+                    disabled={busy}
+                    value={ed.role ?? 'editor'}
+                    onChange={(e) => void changeInviteRole(ed.email, e.target.value as 'editor' | 'viewer')}
+                    className="rounded border border-milanote-border bg-gray-50 px-1.5 py-0.5 text-[11px] font-medium text-milanote-dark outline-none focus:border-milanote-blue cursor-pointer"
+                  >
+                    <option value="editor">Editor</option>
+                    <option value="viewer">Viewer</option>
+                  </select>
                   <button
                     type="button"
                     aria-label={`Remove ${ed.email}`}

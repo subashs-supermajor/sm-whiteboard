@@ -158,6 +158,31 @@ export async function POST(req: NextRequest, { params }: { params: Promise<{ boa
   }
 }
 
+export async function PATCH(req: NextRequest, { params }: { params: Promise<{ boardId: string }> }) {
+  try {
+    const { boardId } = await params
+    const { admin } = await authorise(boardId)
+    const body = (await req.json().catch(() => ({}))) as { email?: unknown; role?: unknown }
+    const email = typeof body.email === 'string' ? body.email.trim().toLowerCase() : ''
+    const role = body.role === 'viewer' || body.role === 'editor' ? body.role : null
+    if (!EMAIL_RE.test(email)) throw new ShareError('Unknown invitation.', 400)
+    if (!role) throw new ShareError('Role must be editor or viewer.', 400)
+
+    const { error } = await admin
+      .from('board_shares')
+      .update({ role })
+      .eq('board_id', boardId)
+      .eq('access_type', 'invite')
+      .eq('invited_email', email)
+      .is('revoked_at', null)
+    if (error) throw new ShareError(error.message, 500)
+    return NextResponse.json({ ok: true, email, role })
+  } catch (err) {
+    const { body, status } = shareErrorResponse(err)
+    return NextResponse.json(body, { status })
+  }
+}
+
 export async function DELETE(req: NextRequest, { params }: { params: Promise<{ boardId: string }> }) {
   try {
     const { boardId } = await params

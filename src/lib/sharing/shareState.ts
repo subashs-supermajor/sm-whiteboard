@@ -15,7 +15,7 @@ export interface ShareState {
   }
   editorLink: { enabled: boolean; token: string | null }
   notifyOnEdit: boolean
-  invites: { email: string; invitedAt: string; accepted: boolean }[]
+  invites: { email: string; role: 'editor' | 'viewer'; invitedAt: string; accepted: boolean }[]
 }
 
 /** Changes the dialog can send (PATCH) */

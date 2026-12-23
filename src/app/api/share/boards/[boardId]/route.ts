@@ -36,7 +36,7 @@ async function stateFor(admin: Admin, row: ShareSettingsRow): Promise<ShareState
   const [{ data: invites }, { data: viewerLogs }] = await Promise.all([
     admin
       .from('board_shares')
-      .select('invited_email, created_at, accepted_at')
+      .select('invited_email, role, created_at, accepted_at')
       .eq('board_id', row.board_id)
       .eq('access_type', 'invite')
       .is('revoked_at', null)
@@ -83,7 +83,12 @@ async function stateFor(admin: Admin, row: ShareSettingsRow): Promise<ShareState
     },
     editorLink: { enabled: !!row.edit_token, token: row.edit_token },
     notifyOnEdit: row.notify_on_edit,
-    invites: (invites ?? []).map((i) => ({ email: i.invited_email as string, invitedAt: i.created_at, accepted: !!i.accepted_at })),
+    invites: (invites ?? []).map((i) => ({
+      email: i.invited_email as string,
+      role: i.role === 'viewer' ? 'viewer' : 'editor',
+      invitedAt: i.created_at,
+      accepted: !!i.accepted_at,
+    })),
   }
 }
 

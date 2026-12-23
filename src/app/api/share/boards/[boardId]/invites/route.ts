@@ -43,8 +43,9 @@ export async function POST(req: NextRequest, { params }: { params: Promise<{ boa
   try {
     const { boardId } = await params
     const { admin, user } = await authorise(boardId)
-    const body = (await req.json().catch(() => ({}))) as { emails?: unknown; message?: unknown }
+    const body = (await req.json().catch(() => ({}))) as { emails?: unknown; message?: unknown; role?: unknown }
     const message = typeof body.message === 'string' ? body.message.trim().slice(0, 500) : ''
+    const inviteRole: 'editor' | 'viewer' = body.role === 'viewer' ? 'viewer' : 'editor'
     const emails = Array.from(
       new Set((Array.isArray(body.emails) ? body.emails : []).filter((e): e is string => typeof e === 'string').map((e) => e.trim().toLowerCase()))
     )
@@ -91,11 +92,16 @@ export async function POST(req: NextRequest, { params }: { params: Promise<{ boa
       if (!existing) {
         const { error } = await admin
           .from('board_shares')
-          .insert({ board_id: boardId, role: 'editor', access_type: 'invite', invited_email: email, invited_by: user.id })
+          .insert({ board_id: boardId, role: inviteRole, access_type: 'invite', invited_email: email, invited_by: user.id })
         if (error) {
           results.push({ email, status: 'failed', message: error.message })
           continue
         }
+      } else {
+        await admin
+          .from('board_shares')
+          .update({ role: inviteRole })
+          .eq('id', existing.id)
       }
 
       // Someone with an account also sees it at once in their notifications
@@ -106,7 +112,7 @@ export async function POST(req: NextRequest, { params }: { params: Promise<{ boa
           user_id: inviteeId as string,
           kind: 'board_invite',
           board_id: boardId,
-          title: `${inviter} invited you to edit ${boardTitle}`.slice(0, 200),
+          title: `${inviter} invited you to ${inviteRole === 'viewer' ? 'view' : 'edit'} ${boardTitle}`.slice(0, 200),
           body: message.slice(0, 300),
         }
         const { error: nErr } = await admin.from('user_notifications').insert(row)

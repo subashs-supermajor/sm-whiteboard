@@ -104,6 +104,7 @@ export function ShareBoardModal({ isOpen, onClose, targetBoardId }: ShareBoardMo
   const [busy, setBusy] = useState(false)
   const [actionError, setActionError] = useState('')
   const [inviteText, setInviteText] = useState('')
+  const [inviteRole, setInviteRole] = useState<'editor' | 'viewer'>('editor')
   const [inviteMsg, setInviteMsg] = useState<{ tone: 'ok' | 'error'; text: string } | null>(null)
   const [inviteNote, setInviteNote] = useState('')
   // The board link to send yourself (WhatsApp, Slack…), shown after inviting
@@ -204,7 +205,7 @@ export function ShareBoardModal({ isOpen, onClose, targetBoardId }: ShareBoardMo
       const res = await fetch(`/api/share/boards/${boardId}/invites`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ emails, message: inviteNote.trim() || undefined }),
+        body: JSON.stringify({ emails, message: inviteNote.trim() || undefined, role: inviteRole }),
       })
       const data = await res.json().catch(() => ({}))
       if (!res.ok) throw new Error(data.error || 'Invitations were not sent.')
@@ -359,6 +360,16 @@ export function ShareBoardModal({ isOpen, onClose, targetBoardId }: ShareBoardMo
               placeholder="Search people or enter email addresses"
               className="min-w-0 px-3 py-2 text-[13px] rounded-l-md border border-r-0 border-milanote-border bg-white outline-none focus:border-[#f4511e] disabled:bg-gray-50"
             />
+            <select
+              aria-label="Invite role"
+              disabled={disabledAll}
+              value={inviteRole}
+              onChange={(e) => setInviteRole(e.target.value as 'editor' | 'viewer')}
+              className="px-2 py-2 text-[13px] font-medium text-milanote-dark bg-white border border-r-0 border-milanote-border outline-none focus:border-[#f4511e] cursor-pointer shrink-0 disabled:bg-gray-50"
+            >
+              <option value="editor">Editor</option>
+              <option value="viewer">Viewer</option>
+            </select>
             <button
               type="button"
               onClick={() => void sendInvite()}
@@ -422,19 +433,6 @@ export function ShareBoardModal({ isOpen, onClose, targetBoardId }: ShareBoardMo
             </ul>
           )}
 
-          <div className="mt-6 flex items-center justify-between">
-            <span className="text-[14px] font-semibold text-milanote-dark">Invite editors with a link</span>
-            <Toggle
-              label="Invite editors with a link"
-              checked={!!state?.editorLink.enabled}
-              disabled={disabledAll}
-              onChange={(v) => void update({ editorLinkEnabled: v })}
-            />
-          </div>
-          <div className="mt-2">
-            <CopyField value={editUrl} disabled={!state?.editorLink.enabled} placeholder={`${origin}/share/e/…`} />
-          </div>
-
           <div className="mt-auto pt-8 flex items-center gap-2.5 text-[13px] text-milanote-dark">
             <Toggle
               label="Notify me when someone edits this board"
@@ -473,13 +471,7 @@ export function ShareBoardModal({ isOpen, onClose, targetBoardId }: ShareBoardMo
             )}
           </p>
 
-          <div className="mt-6 flex items-center justify-between">
-            <span className="text-[14px] font-semibold text-milanote-dark">Enable read-only link</span>
-            <Toggle label="Enable read-only link" checked={!!ro?.enabled} disabled={disabledAll} onChange={(v) => void update({ readOnlyEnabled: v })} />
-          </div>
-          <div className="mt-2 mb-3">
-            <CopyField value={viewUrl} disabled={roOff} placeholder={`${origin}/share/v/…`} />
-          </div>
+          <div className="mt-6" />
 
           {optionRow('Allow comments, reactions & drawing', !!ro?.allowComments, (v) => void update({ allowComments: v }))}
           {optionRow('Show download links on files', !!ro?.showDownloadLinks, (v) => void update({ showDownloadLinks: v }))}

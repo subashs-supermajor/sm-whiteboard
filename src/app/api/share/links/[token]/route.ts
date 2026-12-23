@@ -29,11 +29,29 @@ import type { CanvasElement } from '@/types/elements'
 
 const notFound = () => new ShareError('This link is no longer active. Ask the owner for a new one.', 404)
 
+async function resolveShareLink(admin: Admin, token: string): Promise<{ boardId: string; role: 'viewer' | 'editor' } | null> {
+  const direct = await resolveLink(admin, token)
+  if (direct) return direct
+  const { data: editRow } = await admin
+    .from('board_share_settings')
+    .select('board_id')
+    .eq('edit_token', token)
+    .maybeSingle()
+  if (editRow?.board_id) return { boardId: editRow.board_id, role: 'editor' }
+  const { data: readRow } = await admin
+    .from('board_share_settings')
+    .select('board_id')
+    .eq('read_token', token)
+    .maybeSingle()
+  if (readRow?.board_id) return { boardId: readRow.board_id, role: 'viewer' }
+  return null
+}
+
 export async function POST(req: NextRequest, { params }: { params: Promise<{ token: string }> }) {
   try {
     const { token } = await params
     const admin = adminOrThrow()
-    const link = await resolveLink(admin, token)
+    const link = await resolveShareLink(admin, token)
     if (!link) throw notFound()
     const settings = await loadSettings(admin, link.boardId)
     // A turned-off link may still have a row until the next change; settings decide
@@ -158,7 +176,7 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ toke
   try {
     const { token } = await params
     const admin = adminOrThrow()
-    const link = await resolveLink(admin, token)
+    const link = await resolveShareLink(admin, token)
     if (!link) throw notFound()
     const settings = await loadSettings(admin, link.boardId)
     const active = link.role === 'viewer' ? settings.read_token === token : settings.edit_token === token
@@ -269,7 +287,7 @@ export async function PUT(req: NextRequest, { params }: { params: Promise<{ toke
   try {
     const { token } = await params
     const admin = adminOrThrow()
-    const link = await resolveLink(admin, token)
+    const link = await resolveShareLink(admin, token)
     if (!link || link.role !== 'editor') throw notFound()
     const settings = await loadSettings(admin, link.boardId)
     if (settings.edit_token !== token) throw notFound()

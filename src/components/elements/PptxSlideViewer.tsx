@@ -659,6 +659,7 @@ function SlideStage({
                 </div>
               )
             }
+            const totalColW = item.colWidths.reduce((sum, w) => sum + w, 0)
             return (
               <div
                 key={idx}
@@ -667,21 +668,20 @@ function SlideStage({
                   left: item.box.x,
                   top: item.box.y,
                   width: item.box.w,
-                  height: item.box.h,
-                  overflow: 'hidden',
+                  minHeight: item.box.h,
                 }}
               >
-                <table className="w-full h-full border-collapse table-fixed">
-                  {item.colWidths.length > 0 && (
+                <table className="w-full border-collapse table-fixed">
+                  {item.colWidths.length > 0 && totalColW > 0 && (
                     <colgroup>
                       {item.colWidths.map((cw, cIdx) => (
-                        <col key={cIdx} style={{ width: cw }} />
+                        <col key={cIdx} style={{ width: `${(cw / totalColW) * 100}%` }} />
                       ))}
                     </colgroup>
                   )}
                   <tbody>
                     {item.rows.map((row, rIdx) => (
-                      <tr key={rIdx} style={{ height: row.height || undefined }}>
+                      <tr key={rIdx} style={{ minHeight: row.height || undefined }}>
                         {row.cells.map((cell, cIdx) => (
                           <td
                             key={cIdx}

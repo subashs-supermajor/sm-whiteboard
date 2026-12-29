@@ -393,10 +393,10 @@ export function ShareBoardModal({ isOpen, onClose, targetBoardId }: ShareBoardMo
               {inviteMsg.text}
             </p>
           )}
-          {sentLink && (
+          {(sentLink || (state && state.invites.length > 0 && editUrl)) && (
             <div className="mt-2">
               <p className="text-[12px] text-milanote-muted mb-1">Board link: you can also send it yourself</p>
-              <CopyField value={sentLink} disabled={false} placeholder="" />
+              <CopyField value={sentLink || editUrl} disabled={false} placeholder="" />
             </div>
           )}
 

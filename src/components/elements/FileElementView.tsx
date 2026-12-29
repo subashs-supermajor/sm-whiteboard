@@ -559,7 +559,7 @@ function FileViewerModal({
             </div>
           ) : isPpt && /\.pptx$/i.test(fileName) && (element.content.assetId || resolved || href) ? (
             <div className="w-full flex-1 min-h-[82vh] bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden">
-              <PptxSlideViewer assetId={element.content.assetId} src={resolved || href} />
+              <PptxSlideViewer assetId={element.content.assetId} src={resolved || href} fit="contain" />
             </div>
           ) : isWord && preview && preview.kind === 'text' ? (
             <div className="max-w-5xl w-full mx-auto bg-white rounded-xl shadow-md border border-gray-100 p-8 sm:p-14 min-h-[82vh] select-text">

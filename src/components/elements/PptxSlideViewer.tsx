@@ -532,39 +532,60 @@ async function parsePptx(buf: Uint8Array): Promise<ParsedPresentation | null> {
   return { width, height, slides, objectUrls }
 }
 
-function SlideStage({ slide, width, height }: { slide: ParsedSlide; width: number; height: number }) {
+function SlideStage({
+  slide,
+  width,
+  height,
+  fit = 'fill',
+}: {
+  slide: ParsedSlide
+  width: number
+  height: number
+  fit?: 'fill' | 'contain'
+}) {
   const wrapRef = useRef<HTMLDivElement>(null)
-  const [scale, setScale] = useState(0.4)
+  const [scale, setScale] = useState<{ x: number; y: number }>({ x: 0.4, y: 0.4 })
 
   useEffect(() => {
     const el = wrapRef.current
     if (!el) return
     const update = () => {
-      const rect = el.getBoundingClientRect()
-      if (rect.width > 0 && rect.height > 0) {
-        setScale(Math.min(rect.width / width, rect.height / height))
+      const cw = el.clientWidth
+      const ch = el.clientHeight
+      if (cw > 0 && ch > 0) {
+        if (fit === 'contain') {
+          const s = Math.min(cw / width, ch / height)
+          setScale({ x: s, y: s })
+        } else {
+          setScale({ x: cw / width, y: ch / height })
+        }
       }
     }
     update()
     const ro = new ResizeObserver(update)
     ro.observe(el)
     return () => ro.disconnect()
-  }, [width, height])
+  }, [width, height, fit])
 
   return (
-    <div ref={wrapRef} className="w-full h-full flex items-center justify-center overflow-hidden bg-[#f4f5f7]">
+    <div
+      ref={wrapRef}
+      className={`w-full h-full flex items-center justify-center overflow-hidden ${
+        fit === 'contain' ? 'bg-[#f4f5f7]' : ''
+      }`}
+    >
       <div
         style={{
-          width: width * scale,
-          height: height * scale,
+          width: width * scale.x,
+          height: height * scale.y,
         }}
-        className="relative shrink-0 overflow-hidden shadow-2xs"
+        className="relative shrink-0 overflow-hidden"
       >
         <div
           style={{
             width,
             height,
-            transform: `scale(${scale})`,
+            transform: `scale(${scale.x}, ${scale.y})`,
             transformOrigin: 'top left',
             backgroundColor: slide.background,
             backgroundImage: slide.bgImage ? `url(${slide.bgImage})` : undefined,
@@ -714,10 +735,12 @@ export function PptxSlideViewer({
   assetId,
   src,
   fallback,
+  fit = 'fill',
 }: {
   assetId?: string
   src: string | null
   fallback?: React.ReactNode
+  fit?: 'fill' | 'contain'
 }) {
   const [pres, setPres] = useState<ParsedPresentation | null>(null)
   const [loading, setLoading] = useState(true)
@@ -772,7 +795,7 @@ export function PptxSlideViewer({
   if (pres && total > 0) {
     return (
       <div className="relative w-full h-full group/pptx bg-white overflow-hidden">
-        <SlideStage slide={pres.slides[safeIdx]} width={pres.width} height={pres.height} />
+        <SlideStage slide={pres.slides[safeIdx]} width={pres.width} height={pres.height} fit={fit} />
         {total > 1 && (
           <>
             <div

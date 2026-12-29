@@ -77,24 +77,38 @@ async function inflateRaw(data: Uint8Array): Promise<Uint8Array> {
   return out
 }
 
-/** Text of one archive entry, or null when it is missing or unreadable */
-export async function readZipText(buf: Uint8Array, entryName: string): Promise<string | null> {
-  const entry = readEntries(buf).find((e) => e.name === entryName)
-  if (!entry) return null
-  return readEntryText(buf, entry)
+/** List all ZIP entries in an Office archive */
+export function listZipEntries(buf: Uint8Array): string[] {
+  return readEntries(buf).map((e) => e.name)
 }
 
-async function readEntryText(buf: Uint8Array, entry: ZipEntry): Promise<string | null> {
+/** Raw bytes of one archive entry, or null when missing/unreadable */
+export async function readZipBytes(buf: Uint8Array, entryName: string): Promise<Uint8Array | null> {
+  const entry = readEntries(buf).find((e) => e.name === entryName)
+  if (!entry) return null
+  return readEntryBytes(buf, entry)
+}
+
+async function readEntryBytes(buf: Uint8Array, entry: ZipEntry): Promise<Uint8Array | null> {
   const view = new DataView(buf.buffer, buf.byteOffset, buf.byteLength)
   const lp = entry.localOffset
   if (lp + 30 > buf.length || view.getUint32(lp, true) !== 0x04034b50) return null
   const start = lp + 30 + view.getUint16(lp + 26, true) + view.getUint16(lp + 28, true)
   const raw = buf.subarray(start, start + entry.compressedSize)
-  let bytes: Uint8Array
-  if (entry.method === 0) bytes = raw.subarray(0, MAX_ENTRY_BYTES)
-  else if (entry.method === 8) bytes = await inflateRaw(raw)
-  else return null
-  return new TextDecoder().decode(bytes)
+  if (entry.method === 0) return raw.subarray(0, MAX_ENTRY_BYTES)
+  if (entry.method === 8) return inflateRaw(raw)
+  return null
+}
+
+/** Text of one archive entry, or null when it is missing or unreadable */
+export async function readZipText(buf: Uint8Array, entryName: string): Promise<string | null> {
+  const bytes = await readZipBytes(buf, entryName)
+  return bytes ? new TextDecoder().decode(bytes) : null
+}
+
+async function readEntryText(buf: Uint8Array, entry: ZipEntry): Promise<string | null> {
+  const bytes = await readEntryBytes(buf, entry)
+  return bytes ? new TextDecoder().decode(bytes) : null
 }
 
 // ---------------------------------------------------------------- XML helpers

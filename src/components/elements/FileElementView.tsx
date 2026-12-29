@@ -11,6 +11,7 @@ import { officePreview } from '@/lib/officePreview'
 import { useCanvasStore } from '@/store/canvasStore'
 import { usePlayableUrl, EmbedArea } from './MediaElementViews'
 import { PdfPageOnePreview } from './PdfPageOnePreview'
+import { PptxSlideViewer } from './PptxSlideViewer'
 import { NO_DRAG } from './useCanEdit'
 import { useUploadingBy } from './NotUploadedBadge'
 
@@ -371,6 +372,14 @@ export function FileElementView({ element }: { element: FileElement }) {
             <div className="w-full h-full overflow-hidden bg-white select-none">
               <PdfPageOnePreview src={resolved} fileName={fileName} onAspectRatio={handlePdfAspectRatio} />
             </div>
+          ) : isPpt && /\.pptx$/i.test(fileName) && (assetId || resolved) && !isRemote ? (
+            <div className="w-full h-full overflow-hidden bg-white select-none">
+              <PptxSlideViewer
+                assetId={assetId}
+                src={resolved}
+                fallback={preview ? <PreviewBody preview={preview} family={info.family} /> : undefined}
+              />
+            </div>
           ) : preview ? (
             <PreviewBody preview={preview} family={info.family} />
           ) : (
@@ -465,6 +474,7 @@ function FileViewerModal({
   const { fileName, size, preview } = element.content
   const isWord = info.family === 'word'
   const isPdf = info.family === 'pdf'
+  const isPpt = info.family === 'powerpoint'
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -546,6 +556,10 @@ function FileViewerModal({
                 title={fileName}
                 className="w-full h-full min-h-[82vh] border-0 bg-white"
               />
+            </div>
+          ) : isPpt && /\.pptx$/i.test(fileName) && (element.content.assetId || resolved || href) ? (
+            <div className="w-full flex-1 min-h-[82vh] bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden">
+              <PptxSlideViewer assetId={element.content.assetId} src={resolved || href} />
             </div>
           ) : isWord && preview && preview.kind === 'text' ? (
             <div className="max-w-5xl w-full mx-auto bg-white rounded-xl shadow-md border border-gray-100 p-8 sm:p-14 min-h-[82vh] select-text">

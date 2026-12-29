@@ -393,10 +393,26 @@ export function ShareBoardModal({ isOpen, onClose, targetBoardId }: ShareBoardMo
               {inviteMsg.text}
             </p>
           )}
-          {(sentLink || (state && state.invites.length > 0 && editUrl)) && (
-            <div className="mt-2">
-              <p className="text-[12px] text-milanote-muted mb-1">Board link: you can also send it yourself</p>
-              <CopyField value={sentLink || editUrl} disabled={false} placeholder="" />
+          {(sentLink || (state && state.invites.length > 0)) && (
+            <div className="mt-3">
+              <div className="flex items-center justify-between mb-1.5">
+                <p className="text-[12px] text-milanote-muted">Board link: you can also send it yourself</p>
+                <Toggle
+                  label="Enable board link"
+                  checked={!!state?.editorLink.enabled}
+                  disabled={disabledAll}
+                  onChange={(v) => {
+                    if (!v) setSentLink('')
+                    void update({ editorLinkEnabled: v })
+                  }}
+                  size="sm"
+                />
+              </div>
+              <CopyField
+                value={state?.editorLink.enabled ? (sentLink || editUrl) : ''}
+                disabled={!state?.editorLink.enabled}
+                placeholder="Link is turned off"
+              />
             </div>
           )}
 

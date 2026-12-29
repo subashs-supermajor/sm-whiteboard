@@ -21,6 +21,7 @@ import { validateBoardImportPackage, remapAndPrepareImport } from '@/lib/import/
 import { planWorkspaceImport, validateWorkspaceBackup, type WorkspaceBackup } from '@/lib/import/workspaceBackup'
 import { base64ToBlob, saveMediaBlob } from '@/lib/imageStorage'
 import type { BoardRole } from '@/types/sharing'
+import type { SmartGuidesState } from '@/lib/smartGuides'
 import type { BoardComment, CommentAuthor, CommentDraft, CommentPermissionContext, CommentsMap } from '@/types/comments'
 import { COMMENT_CARD_WIDTH } from '@/types/comments'
 import * as commentService from '@/lib/comments/commentService'
@@ -242,6 +243,8 @@ export interface CanvasStoreState {
   panX: number
   panY: number
   zoom: number
+  smartGuides: SmartGuidesState | null
+  setSmartGuides: (guides: SmartGuidesState | null) => void
 
   // Access Control & Permissions State
   activeRole: BoardRole
@@ -681,6 +684,8 @@ export const useCanvasStore = create<CanvasStoreState>((set, get) => {
 
     past: [],
     future: [],
+    smartGuides: null,
+    setSmartGuides: (smartGuides) => set({ smartGuides }),
 
     // Selectors
     getActiveBoard: () => {

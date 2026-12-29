@@ -12,6 +12,7 @@ import { ElementType } from '@/types/elements'
 import { extractDroppedUrls, imageSrcFromHtml, isExternalDrag } from '@/lib/fileDrop'
 import { importDroppedFiles, importDroppedText, importDroppedUrls, type DropResult } from '@/lib/dropImport'
 import { CommentLayer } from './CommentLayer'
+import { SmartGuidesLayer } from './SmartGuidesLayer'
 import { DrawingLayer } from './DrawingLayer'
 import { CollaboratorCursors } from './CollaboratorCursors'
 import { CanvasContextMenu, ContextMenuState } from './CanvasContextMenu'
@@ -1232,6 +1233,9 @@ export function Canvas({ onOpenBoard }: CanvasProps) {
 
         {/* Comments (above cards, same world coordinates) */}
         <CommentLayer />
+
+        {/* Smart Guides (alignment lines & spacing badges while dragging) */}
+        <SmartGuidesLayer />
 
         {/* Marquee Drag Selection Box */}
         {marqueeStyle && (

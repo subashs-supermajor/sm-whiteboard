@@ -20,6 +20,7 @@ import { FileElementView } from './FileElementView'
 import { Trash2, Copy, Lock } from 'lucide-react'
 import { NotUploadedBadge } from './NotUploadedBadge'
 import { findColumnDropTarget, highlightColumn } from '@/lib/columnDropTarget'
+import { computeSmartGuides } from '@/lib/smartGuides'
 import { usePreferences } from '@/lib/preferences'
 import { pushDownForGrowth } from '@/lib/overlap'
 
@@ -56,6 +57,7 @@ export function ElementWrapper({ element, zoom, onOpenBoard }: ElementWrapperPro
   const moveElement = useCanvasStore((s) => s.moveElement)
   const moveElements = useCanvasStore((s) => s.moveElements)
   const resizeElement = useCanvasStore((s) => s.resizeElement)
+  const setSmartGuides = useCanvasStore((s) => s.setSmartGuides)
   const deleteElement = useCanvasStore((s) => s.deleteElement)
   const duplicateElement = useCanvasStore((s) => s.duplicateElement)
   const moveElementIntoColumn = useCanvasStore((s) => s.moveElementIntoColumn)
@@ -287,15 +289,44 @@ export function ElementWrapper({ element, zoom, onOpenBoard }: ElementWrapperPro
         }
         const dx = (e.clientX - dragStartRef.current.startX) / zoom
         const dy = (e.clientY - dragStartRef.current.startY) / zoom
+        const disableSnap = e.altKey || element.parentId !== null
+        const storeState = useCanvasStore.getState()
+        const boardEls = Object.values(storeState.elements).filter((el) => el.boardId === storeState.activeBoardId)
+
+        // Compute Smart Guides (alignment & margin/gap indicators)
+        let snappedDx = dx
+        let snappedDy = dy
+        if (element.parentId === null) {
+          const movingIds = new Set(start.groupInit.map((item) => item.id))
+          let minX = Infinity
+          let minY = Infinity
+          let maxR = -Infinity
+          let maxB = -Infinity
+          for (const item of start.groupInit) {
+            const el = storeState.elements[item.id]
+            const w = el?.width ?? element.width
+            const h = el?.height ?? element.height
+            minX = Math.min(minX, item.x + dx)
+            minY = Math.min(minY, item.y + dy)
+            maxR = Math.max(maxR, item.x + dx + w)
+            maxB = Math.max(maxB, item.y + dy + h)
+          }
+          const rawRect = { x: minX, y: minY, width: maxR - minX, height: maxB - minY }
+          const { snappedX, snappedY, guides } = computeSmartGuides(rawRect, movingIds, boardEls, zoom, disableSnap)
+          snappedDx = dx + (snappedX - rawRect.x)
+          snappedDy = dy + (snappedY - rawRect.y)
+          setSmartGuides(guides)
+        }
+
         // Free movement during drag (commitToHistory: false)
         if (start.groupInit.length > 1) {
           moveElements(
-            start.groupInit.map((item) => ({ id: item.id, x: item.x + dx, y: item.y + dy })),
+            start.groupInit.map((item) => ({ id: item.id, x: item.x + snappedDx, y: item.y + snappedDy })),
             false
           )
         } else {
-          const rawX = dragStartRef.current.initX + dx
-          const rawY = dragStartRef.current.initY + dy
+          const rawX = dragStartRef.current.initX + snappedDx
+          const rawY = dragStartRef.current.initY + snappedDy
           moveElement(element.id, rawX, rawY, false)
         }
       } else if (isResizing) {
@@ -334,13 +365,14 @@ export function ElementWrapper({ element, zoom, onOpenBoard }: ElementWrapperPro
         resizeElement(element.id, rawW, rawH, false)
       }
     },
-    [isDragging, isResizing, resizeDir, zoom, element.id, moveElement, moveElements, resizeElement, canEnterColumn]
+    [isDragging, isResizing, resizeDir, zoom, element.id, element.parentId, element.width, element.height, moveElement, moveElements, resizeElement, setSmartGuides, canEnterColumn]
   )
 
   const handleMouseUp = useCallback(() => {
     if (isDragging) {
       setIsDragging(false)
       setIsLifted(false)
+      setSmartGuides(null)
       // Only a real drag commits. A plain click
       // leaves the card exactly where it is: cards placed off the grid, such
       // as template columns, used to jump to the nearest grid point.
@@ -363,10 +395,12 @@ export function ElementWrapper({ element, zoom, onOpenBoard }: ElementWrapperPro
           moveElement(element.id, start.initX, start.initY, false)
           moveElementIntoColumn(element.id, target.columnId, target.index)
         } else if (start.groupInit.length > 1) {
-          const dx = (start.lastX - start.startX) / zoom
-          const dy = (start.lastY - start.startY) / zoom
+          const curEls = useCanvasStore.getState().elements
           moveElements(
-            start.groupInit.map((item) => ({ id: item.id, x: item.x + dx, y: item.y + dy })),
+            start.groupInit.map((item) => {
+              const cur = curEls[item.id]
+              return { id: item.id, x: cur ? cur.x : item.x, y: cur ? cur.y : item.y }
+            }),
             true,
             start.beforeElements ?? undefined
           )
@@ -393,7 +427,7 @@ export function ElementWrapper({ element, zoom, onOpenBoard }: ElementWrapperPro
       }
       resizeStartRef.current.beforeElements = null
     }
-  }, [isDragging, isResizing, zoom, element.id, element.x, element.y, element.width, element.height, moveElement, moveElements, resizeElement, selectElement, canEnterColumn, moveElementIntoColumn])
+  }, [isDragging, isResizing, zoom, element.id, element.x, element.y, element.width, element.height, moveElement, moveElements, resizeElement, selectElement, setSmartGuides, canEnterColumn, moveElementIntoColumn])
 
   useEffect(() => {
     if (isDragging || isResizing) {

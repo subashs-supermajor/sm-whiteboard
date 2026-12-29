@@ -328,6 +328,11 @@ export function NoteElementView({ element, isInsideColumn = false }: NoteElement
     large: 'text-[15px] leading-relaxed',
   }
 
+  const baseNotePx =
+    element.content.fontSize === 'small' ? 11 : element.content.fontSize === 'large' ? 15 : 13
+  const widthScale = Math.min(1.45, Math.max(0.78, (element.width || 240) / 240))
+  const responsiveFontPx = Math.round(baseNotePx * widthScale * 10) / 10
+
   // Initialize TipTap Editor
   const editor = useEditor({
     extensions: [
@@ -469,6 +474,7 @@ export function NoteElementView({ element, isInsideColumn = false }: NoteElement
       {/* Editor Content */}
       <div
         className="w-full h-full"
+        style={{ fontSize: `${responsiveFontPx}px`, lineHeight: 1.5 }}
         onMouseDown={(e) => {
           if (isEditing) {
             e.stopPropagation()

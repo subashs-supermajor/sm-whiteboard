@@ -1223,8 +1223,10 @@ export const useCanvasStore = create<CanvasStoreState>((set, get) => {
       const clampW = (v: number) => Math.min(Math.max(v, minW), maxW)
       const clampH = (v: number) => Math.min(Math.max(v, minH), maxH)
 
-      const finalW = commitToHistory ? clampW(isImage ? Math.round(width) : snapToGrid(width)) : clampW(width)
-      const finalH = commitToHistory ? clampH(isImage ? Math.round(height) : snapToGrid(height)) : clampH(height)
+      const isProportionalFile = isFile && /\.(pdf|pptx?)$/i.test((target.content as { fileName?: string }).fileName || '')
+      const preserveRatio = isImage || isProportionalFile
+      const finalW = commitToHistory ? clampW(preserveRatio ? Math.round(width) : snapToGrid(width)) : clampW(width)
+      const finalH = commitToHistory ? clampH(preserveRatio ? Math.round(height) : snapToGrid(height)) : clampH(height)
 
       const updated: CanvasElement = {
         ...target,

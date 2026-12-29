@@ -317,7 +317,7 @@ export function ElementWrapper({ element, zoom, onOpenBoard }: ElementWrapperPro
         const nextW = resizeStartRef.current.initW + dx
         let nextH = resizeStartRef.current.initH + dy
         const rawW = resizeDir === 'vertical' ? resizeStartRef.current.initW : Math.min(Math.max(nextW, minW), maxW)
-        const isPdfFile = isFile && /\.pdf$/i.test(element.content.fileName || '')
+        const isPdfOrPptx = isFile && /\.(pdf|pptx?)$/i.test(element.content.fileName || '')
         if (isImage && resizeDir === 'both' && resizeStartRef.current.initW > 0 && resizeStartRef.current.initH > 0) {
           const hasCaption = Boolean(element.content.showCaption && !element.content.backgroundRemoved)
           const captionH = hasCaption ? 40 : 0
@@ -326,7 +326,7 @@ export function ElementWrapper({ element, zoom, onOpenBoard }: ElementWrapperPro
               ? element.content.aspectRatio
               : resizeStartRef.current.initW / Math.max(40, resizeStartRef.current.initH - captionH)
           nextH = rawW / imgAspect + captionH
-        } else if (isPdfFile && resizeDir === 'both' && resizeStartRef.current.initW > 0 && resizeStartRef.current.initH > 0) {
+        } else if (isPdfOrPptx && resizeDir === 'both' && resizeStartRef.current.initW > 0 && resizeStartRef.current.initH > 0) {
           const ratio = resizeStartRef.current.initH / resizeStartRef.current.initW
           nextH = rawW * ratio
         }

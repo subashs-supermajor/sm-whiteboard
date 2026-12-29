@@ -7,6 +7,7 @@ import { useCanvasStore } from '@/store/canvasStore'
 import { DocumentIcon } from '@/components/sidebar/ToolIcons'
 import { NO_DRAG, useCanEdit } from './useCanEdit'
 import { DocumentEditorDialog, exportDocument } from './DocumentEditorDialog'
+import { ScaledPage } from './ScaledPage'
 
 /**
  * The card's page preview. The HTML is written only when the text changes, so
@@ -177,19 +178,21 @@ export function DocumentElementView({ element }: { element: DocumentElement }) {
         className="w-full h-full flex flex-col bg-white rounded-lg border border-milanote-border shadow-xs overflow-hidden relative group/doc"
         title="Double-click to open"
       >
-        {/* Top: Editorial Document Sheet matching Image (Page 1 Only, Responsive) */}
-        <div className="@container relative flex-1 min-h-0 bg-white px-7 pt-6 pb-8 overflow-hidden select-text flex flex-col justify-start">
-          <div className="max-h-[480px] w-full flex flex-col overflow-hidden">
-            {/* Document Title Header */}
-            <div className="border-b border-[#a8cbe0] pb-2 mb-3 shrink-0">
-              <h2 className="font-serif font-bold text-[13.5px] text-[#1e4e79] uppercase tracking-tight leading-snug">
-                {element.content.title || 'Untitled document'}
-              </h2>
-            </div>
+        {/* Top: Editorial Document Sheet (proportionally scaled with container) */}
+        <div className="relative flex-1 min-h-0 bg-white overflow-hidden select-text">
+          <ScaledPage baseWidth={element.content.orientation === 'landscape' || element.width > element.height ? 480 : 340}>
+            <div className="w-full h-full px-7 pt-6 pb-8 flex flex-col overflow-hidden">
+              {/* Document Title Header */}
+              <div className="border-b border-[#a8cbe0] pb-2 mb-3 shrink-0">
+                <h2 className="font-serif font-bold text-[13.5px] text-[#1e4e79] uppercase tracking-tight leading-snug">
+                  {element.content.title || 'Untitled document'}
+                </h2>
+              </div>
 
-            {/* Document Body with rich layout, line gaps and typography */}
-            <PreviewHtml html={currentHtml || '<p class="text-gray-400 italic">Empty document</p>'} />
-          </div>
+              {/* Document Body with rich layout, line gaps and typography */}
+              <PreviewHtml html={currentHtml || '<p class="text-gray-400 italic">Empty document</p>'} />
+            </div>
+          </ScaledPage>
 
           {pages.length > 1 && (
             <>

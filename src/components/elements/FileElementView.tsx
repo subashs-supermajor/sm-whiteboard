@@ -12,6 +12,7 @@ import { useCanvasStore } from '@/store/canvasStore'
 import { usePlayableUrl, EmbedArea } from './MediaElementViews'
 import { PdfPageOnePreview } from './PdfPageOnePreview'
 import { PptxSlideViewer } from './PptxSlideViewer'
+import { ScaledPage } from './ScaledPage'
 import { NO_DRAG } from './useCanEdit'
 import { useUploadingBy } from './NotUploadedBadge'
 
@@ -228,43 +229,45 @@ function PreviewBody({ preview, family }: { preview: FilePreview; family: string
     const otherLines = safeIdx === 0 ? currentLines.slice(1) : currentLines
 
     return (
-      <div className="@container relative h-full w-full overflow-hidden bg-white px-7 pt-5 pb-8 font-sans select-text flex flex-col justify-start">
-        <div className="max-h-[520px] w-full flex flex-col overflow-hidden">
-          <h3 className="font-serif font-bold text-[13px] leading-snug tracking-tight text-[#1e4e79] uppercase border-b border-[#a8cbe0] pb-1.5 mb-2.5 shrink-0 truncate">
-            {firstLine}
-          </h3>
-          <div className="overflow-hidden flex-1 flex flex-col justify-start">
-            {otherLines.map((line, idx) => {
-              const isMainRef = /^(Reference\s+\d+|Step\s+\d+|Chapter\s+\d+)/i.test(line)
-              const isSubHeading =
-                isMainRef ||
-                /^(Navbar|Hero Banner|Services|Industries|Regions|Live Jobs|Insights|Contact CTA|Footer|Overview|Summary|Key Features|Features|Details|Hero Section|Trusted Worldwide|What We Do)/i.test(
-                  line
-                ) ||
-                (line.length <= 40 && !line.includes(',') && !line.includes('.'))
+      <div className="relative h-full w-full overflow-hidden bg-white font-sans select-text">
+        <ScaledPage baseWidth={preview.orientation === 'landscape' ? 480 : 340}>
+          <div className="w-full h-full px-7 pt-5 pb-8 flex flex-col justify-start overflow-hidden">
+            <h3 className="font-serif font-bold text-[13px] leading-snug tracking-tight text-[#1e4e79] uppercase border-b border-[#a8cbe0] pb-1.5 mb-2.5 shrink-0 truncate">
+              {firstLine}
+            </h3>
+            <div className="overflow-hidden flex-1 flex flex-col justify-start">
+              {otherLines.map((line, idx) => {
+                const isMainRef = /^(Reference\s+\d+|Step\s+\d+|Chapter\s+\d+)/i.test(line)
+                const isSubHeading =
+                  isMainRef ||
+                  /^(Navbar|Hero Banner|Services|Industries|Regions|Live Jobs|Insights|Contact CTA|Footer|Overview|Summary|Key Features|Features|Details|Hero Section|Trusted Worldwide|What We Do)/i.test(
+                    line
+                  ) ||
+                  (line.length <= 40 && !line.includes(',') && !line.includes('.'))
 
-              if (isMainRef) {
+                if (isMainRef) {
+                  return (
+                    <div key={idx} className="font-bold text-[11px] text-[#2b6cb0] mt-0.5 mb-1 leading-snug">
+                      {line}
+                    </div>
+                  )
+                }
+                if (isSubHeading) {
+                  return (
+                    <div key={idx} className="font-bold text-[10.5px] text-[#2b6cb0] mt-1.5 first:mt-0 leading-tight">
+                      {line}
+                    </div>
+                  )
+                }
                 return (
-                  <div key={idx} className="font-bold text-[11px] text-[#2b6cb0] mt-0.5 mb-1 leading-snug">
+                  <p key={idx} className="text-[9.5px] text-[#2c3e50] leading-[1.35] break-words mb-0.5">
                     {line}
-                  </div>
+                  </p>
                 )
-              }
-              if (isSubHeading) {
-                return (
-                  <div key={idx} className="font-bold text-[10.5px] text-[#2b6cb0] mt-1.5 first:mt-0 leading-tight">
-                    {line}
-                  </div>
-                )
-              }
-              return (
-                <p key={idx} className="text-[9.5px] text-[#2c3e50] leading-[1.35] break-words mb-0.5">
-                  {line}
-                </p>
-              )
-            })}
+              })}
+            </div>
           </div>
-        </div>
+        </ScaledPage>
         <PageArrowControls
           page={safeIdx + 1}
           total={pages.length}
@@ -276,14 +279,16 @@ function PreviewBody({ preview, family }: { preview: FilePreview; family: string
   }
 
   return (
-    <div className="h-full overflow-hidden px-5 py-4 space-y-1 text-[11px] leading-snug text-milanote-dark bg-white">
-      <div className="max-h-[460px] overflow-hidden">
-        {preview.lines.slice(0, 16).map((line, i) => (
-          <p key={i} className={`whitespace-pre-wrap break-words ${i === 0 ? 'font-semibold' : ''}`}>
-            {line}
-          </p>
-        ))}
-      </div>
+    <div className="h-full overflow-hidden bg-white">
+      <ScaledPage baseWidth={280}>
+        <div className="px-5 py-4 space-y-1 text-[11px] leading-snug text-milanote-dark overflow-hidden">
+          {preview.lines.slice(0, 16).map((line, i) => (
+            <p key={i} className={`whitespace-pre-wrap break-words ${i === 0 ? 'font-semibold' : ''}`}>
+              {line}
+            </p>
+          ))}
+        </div>
+      </ScaledPage>
     </div>
   )
 }

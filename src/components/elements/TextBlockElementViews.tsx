@@ -41,15 +41,18 @@ export function HeadingElementView({ element }: { element: HeadingElement }) {
     if (next !== text) updateElement(element.id, { content: { ...element.content, text: next } })
   }
 
+  const baseHeadingPx = size === 'medium' ? 22 : 30
+  const headingScale = Math.min(1.6, Math.max(0.65, (element.width || 360) / 360))
+  const responsiveHeadingPx = Math.round(baseHeadingPx * headingScale * 10) / 10
   const textClass =
     size === 'medium'
-      ? 'text-[22px] leading-tight font-bold'
-      : 'text-[30px] leading-[1.15] font-bold tracking-tight'
+      ? 'leading-tight font-bold'
+      : 'leading-[1.15] font-bold tracking-tight'
 
   return (
     <div
       className="w-full px-1 py-1 text-milanote-dark"
-      style={{ fontFamily: 'Georgia, "Times New Roman", serif' }}
+      style={{ fontFamily: 'Georgia, "Times New Roman", serif', fontSize: `${responsiveHeadingPx}px` }}
       onDoubleClick={(e) => {
         if (!canEdit) return
         e.stopPropagation()

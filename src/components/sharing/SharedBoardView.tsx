@@ -100,7 +100,7 @@ export function SharedBoardView({ kind, token }: { kind: 'v' | 'e'; token: strin
           setPhase({ kind: 'error', message: data.error || 'This board could not be opened.' })
           return
         }
-        if ((kind === 'v') !== (data.role === 'viewer')) {
+        if (kind === 'v' && data.role !== 'viewer') {
           setPhase({ kind: 'error', message: 'This link is no longer active. Ask the owner for a new one.' })
           return
         }
